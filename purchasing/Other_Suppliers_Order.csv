@@ -1,25 +1,10 @@
-﻿Reference,Quantity,Board value / description,PCB footprint,Ownership evidence / action
-SW1,1,Key 0,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW2,1,Key 1,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW3,1,Key 2,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW4,1,Key 3,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW5,1,Key 4,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW6,1,Key 5,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW7,1,Key 6,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW8,1,Key 7,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW9,1,Key 8,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW10,1,Key 9,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW11,1,Key A,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW12,1,Key B,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW13,1,Key C,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW14,1,Key D,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW15,1,Key E,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW16,1,Key F,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW17,1,Key RESET,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW18,1,Key GO,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW19,1,Key STEP,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-SW20,1,Key EXAM,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
-"KEYCAPS 0-9,A-F,RESET,GO,STEP,EXAM",20,1u MX-compatible keycaps; custom legends may be required,Mechanical / case,Not shown as fitted PCB footprints; source from keyboard specialist and check case/plate fit
-H1-H4,4,"M3 x 8 mm screws, washers and M3 heat-set inserts",Enclosure hardware,Four case mounting points; buy compatible inserts/screws
-U10 heatsink,1,"Aavid 523002B00000G TO-220 heatsink, 13.6 C/W, 25.4 x 12.7 x 29.97 mm",Thermal accessory,"Separate thermal accessory; confirm manufacturer mounting hardware, actual dimensions and local availability before purchase"
-U10 mounting kit,1,Aavid 4880G TO-220 mounting kit; confirm whether the insulating washer is required for the grounded L7805 tab,Thermal accessory,Required by the 5230 heatsink family for device attachment; verify kit contents and exact fit before ordering
+Item,Quantity,Manufacturer / MPN,Description,Preferred supplier / route,Part number / URL,Status / action
+Key switches,20,CHERRY MX2A-11NW,5-pin PCB mount linear non-illuminated MX2A switches; 1U, DigiKey Singapore,1644-MX2A-11NW-ND | https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,PROVISIONAL: confirm linear feel and 5-pin PCB version before order
+Keycaps,20,MX-compatible 1U keycaps,Legends 0-9 A-F RESET GO STEP EXAM; standard MX cross stem,Keyboard specialist / custom set,No exact MPN selected,SELECT legend style/profile and confirm MX stem compatibility
+Case base,1,ASA FDM print,245.8 x 205.8 x 14.1 mm; print plate 1,Home printer or 3D print service,Use release/03_enclosure/base.stl or base.step,36 enclosure checks passed; confirm printer bed and ASA capability
+Case top,1,ASA FDM print,249.4 x 209.4 x 40.0 mm; print plate 2,Home printer or 3D print service,Use release/03_enclosure/top.stl or top.step,36 enclosure checks passed; confirm actual heatsink/display heights
+Heat-set inserts,4,M3 x 5.7 mm brass knurled,4.0 mm pocket; install with temperature-controlled soldering iron,Hardware supplier,Generic exact size,Verify outer knurl diameter against print notes
+Case screws,4,M3 x 8 mm button head ISO 7380,Stainless steel or black oxide; hex drive,Hardware supplier,Generic ISO 7380 M3x8,Check head diameter and driver clearance
+TO-220 heatsink,1,Aavid 523002B00000G,13.6 C/W channel-cut fin heatsink; 25.4 x 12.7 x 29.97 mm,DigiKey / electronics supplier,523002B00000G,Verify local stock and exact mounting orientation
+TO-220 mounting kit,1,Aavid 4880G (candidate),TO-220 mounting hardware; check included clip/insulator,Electronics supplier,4880G,Confirm fit with 523002B00000G and tab-to-heatsink grounding before order
+DC adapter,1,Regulated 8 V DC 1 A (preferred),5.5 x 2.0 mm barrel plug; centre-positive; regulated output,Electronics supplier,No exact MPN selected,Confirm plug dimensions and loaded output; 9 V is fallback, do not use 12 V
