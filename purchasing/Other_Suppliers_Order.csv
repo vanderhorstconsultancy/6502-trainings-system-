@@ -1,0 +1,24 @@
+﻿Reference,Quantity,Board value / description,PCB footprint,Ownership evidence / action
+SW1,1,Key 0,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW2,1,Key 1,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW3,1,Key 2,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW4,1,Key 3,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW5,1,Key 4,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW6,1,Key 5,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW7,1,Key 6,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW8,1,Key 7,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW9,1,Key 8,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW10,1,Key 9,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW11,1,Key A,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW12,1,Key B,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW13,1,Key C,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW14,1,Key D,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW15,1,Key E,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW16,1,Key F,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW17,1,Key RESET,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW18,1,Key GO,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW19,1,Key STEP,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+SW20,1,Key EXAM,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
+"KEYCAPS 0-9,A-F,RESET,GO,STEP,EXAM",20,1u MX-compatible keycaps; custom legends may be required,Mechanical / case,Not shown as fitted PCB footprints; source from keyboard specialist and check case/plate fit
+H1-H4,4,"M3 x 8 mm screws, washers and M3 heat-set inserts",Enclosure hardware,Four case mounting points; buy compatible inserts/screws
+U10 heatsink,1,"MC33282 or compatible TO-220 clip-on heatsink, approx. 21 C/W",Thermal accessory,Specified in regulator/case model; verify actual heatsink fit and thermal rating

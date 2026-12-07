@@ -1,0 +1,10 @@
+Current Rev P prototype Gerber/drill export, generated from the active root board on 7 December 2026.
+
+Download: https://pcbkit.io/api/downloads/f6adeb10-9f6d-473e-b54a-608cbf162703/board-fab.zip
+
+2 copper layers; 240 x 200 mm; closed outline; 10 Gerber files.
+Plated holes: 1,012 (includes three plated slots). Non-plated holes: 64.
+Placement list: 112 parts (109 top, 3 bottom). JLC-style BOM: 81 lines.
+47 of 112 parts have no JLCPCB/LCSC part number; this affects turnkey assembly, not bare PCB fabrication.
+
+PROTOTYPE ONLY — inspect the factory preview, hole/slot map, outline and all rotations before ordering. Do not order a production batch from this candidate. The download link is temporary; keep a local copy.

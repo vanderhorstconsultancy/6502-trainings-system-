@@ -1,38 +1,36 @@
-# 6502 Hexadecimal Microcomputer Trainer
+# 6502 Hexadecimal Microcomputer Trainer — Rev P
 
-Backup repository for the integrated 6502 Hexadecimal Microcomputer Trainer.
+Current engineering backup for the integrated 6502 trainer.
 
-## Agreed design baseline
+## Current design baseline
 
-- One integrated two-layer, through-hole board (target envelope about 240 x 200 mm).
-- 1.000 MHz oscillator drives the 6502 PHI0 directly. No divide-by-two stage.
-- Separate 1.8432 MHz oscillator retained for the ACIA serial clock chain; it is not the CPU clock.
-- DC barrel-jack input, series Schottky diode for reverse-polarity protection / voltage drop, and 7805 regulator. No USB-C power input.
-- Eight 0.56-inch seven-segment digits driven by MAX7219.
-- Mechanical MX-compatible matrix keypad.
-- Target load estimate around 400 mA; regulator thermal and input-headroom checks remain mandatory.
+- One integrated, two-layer, through-hole PCB, 240 × 200 mm.
+- User-owned 1.000 MHz oscillator Y2 drives 6502 PHI0 directly. There is no CPU divide-by-two stage.
+- Separate user-owned 1.8432 MHz oscillator Y1 is divided by U11 SN74LS74AN by four to 460.8 kHz for the MC68B50 ACIA.
+- 9 V DC barrel input → PTC → 1N5819 series reverse-polarity diode → L7805ABV 7805 regulator with clip-on heatsink. No USB-C power connector.
+- Eight 0.56-inch seven-segment displays driven by MAX7219; 4 × 5 MX-compatible keypad.
 
-## Repository status (snapshot audit: 2026-12-07)
+## Latest verified work
 
-The recoverable snapshot includes a Rev P KiCad candidate, schematic, BOM workbooks, supplier CSVs, a historical DRC report and design notes. The Rev P source is **not released for fabrication**.
+- Current KiCad guard passes; two layers, 240 × 200 mm, direct 1 MHz CPU clock, ACIA /4 clock and through-hole passives verified.
+- KiCad 10 DRC: no copper/design-rule errors and no unconnected pads; remaining warnings are project-local library configuration, explicit NC pins and intentional mounting holes.
+- Schematic ERC: zero errors; project-local footprint-link warnings remain.
+- Address decoder passes all 65,536 addresses.
+- Four firmware regression suites pass.
+- Enclosure passes 36 mechanical checks; STL, 3MF and STEP outputs are included in the release archive.
+- Current Gerber/drill export and a schematic-derived BOM are included in the release archive.
 
-### Confirmed blockers
+## Complete backup archive
 
-- The historical DRC report dated 2026-12-01 records 501 violations, including shorts and clearance errors. It is not a clean report for the loose 2026-12-03 board source.
-- The latest loose PCB and schematic have not yet been re-run through KiCad 10 ERC/DRC in this environment.
-- The recovered Rev P project notes identify unresolved differences in the power-input/regulator circuit versus the later agreed DC / diode / 7805 design.
-- Capacitor C29 remains unresolved: 1.5 nF C0G/NP0, 2.5 mm lead pitch. Do not order a 5.08 mm pitch substitute.
-- The supplier response CSV contains stale capacitor rows C31/C32 and a 19-piece 100 nF grouping that does not match the corrected Rev P BOM (18 pieces). Do not use it as the final purchase upload.
-- No final Gerber/Excellon set, matched enclosure STL, verified firmware source/HEX or hardware bring-up evidence is present in the snapshot.
+The full 7 December 2026 engineering package is stored in /releases as six binary parts. Reassemble it with the supplied script:
 
-## Ordering rule
+- Linux/macOS: run `releases/reassemble_package.sh`
+- Windows: run `releases/reassemble_package.bat`
 
-Do not order the PCB or enclosure from Rev P yet. PCB fabrication requires a same-revision KiCad 10 ERC/DRC-clean project, reviewed Gerbers and drills, and a frozen BOM. Enclosure ordering requires the final board outline, mounting holes, connector locations, display geometry and switch/keycap heights.
+Archive SHA256: `43b116c4a726380d5300f8099750de8750659b752bee6113da3f4d58312e0593`
 
-## Existing parts noted as owned
+## Ordering status
 
-6502 CPU, ACIA, SRAM, EEPROM, 6522 VIA, 1 MHz oscillator, 1.8432 MHz ACIA oscillator and ZIF socket. These should be excluded from purchase quantities unless ownership changes.
+**First-prototype candidate only; not production-qualified.** One prototype PCB may be ordered after factory Gerber-preview inspection. Thermal/PDN results are simulations, the board has not yet been assembled, and the complete SRAM-resident EEPROM updater remains unfinished. Do not order a production batch yet.
 
-## Release policy
-
-Keep candidate, historical and release files distinct. Only label a file `latest-verified` after its source revision and verification evidence are recorded. A backup commit is not a fabrication approval.
+See [the engineering audit](documentation/ENGINEERING_AUDIT_AND_TASK_REGISTER.md) and [the release archive instructions](releases/README.md).
