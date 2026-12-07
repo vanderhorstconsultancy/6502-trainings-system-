@@ -1,0 +1,406 @@
+ca65 V2.19 - Git 2fa92f9
+Main file   : /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/eeprom_updater.s
+Current file: /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/eeprom_updater.s
+
+000000r 1               ; Rev P SRAM-resident AT28C256E page programmer.
+000000r 1               ; Entry/bootstrap lives in ROM. The page engine is linked to run at $4000
+000000r 1               ; and copied to SRAM before any EEPROM write is attempted.
+000000r 1               .setcpu "6502"
+000000r 1               
+000000r 1               VIA_ORB   = $8000
+000000r 1               VIA_ORA   = $8001
+000000r 1               VIA_DDRB  = $8002
+000000r 1               VIA_DDRA  = $8003
+000000r 1               ACIA_DATA = $8011
+000000r 1               BIOS_PUTC = $F020
+000000r 1               BIOS_GETC = $F060
+000000r 1               BIOS_PUTS = $F120
+000000r 1               MONITOR   = $A000
+000000r 1               RESET     = $F000
+000000r 1               
+000000r 1               ; Reserved zero-page scratch, outside BASIC ($00-$8B), BIOS ($90-$9D)
+000000r 1               ; and monitor ($A0-$A8).
+000000r 1               UP_SRC       = $B0
+000000r 1               UP_SRC_HI    = $B1
+000000r 1               UP_DST       = $B2
+000000r 1               UP_DST_HI    = $B3
+000000r 1               UP_LEN       = $B4
+000000r 1               UP_LEN_HI    = $B5
+000000r 1               UP_CRC_HI    = $B6
+000000r 1               UP_CRC_LO    = $B7
+000000r 1               UP_PAGE_HI   = $B8
+000000r 1               UP_PAGE_LO   = $B9
+000000r 1               UP_RX_HI     = $BA
+000000r 1               UP_RX_LO     = $BB
+000000r 1               UP_PTR       = $BC
+000000r 1               UP_PTR_HI    = $BD
+000000r 1               UP_TIMEOUT   = $BE
+000000r 1               UP_TIMEOUT_HI= $BF
+000000r 1               UP_EXPECT    = $C0
+000000r 1               UP_SAVE_DDRA = $C1
+000000r 1               UP_SAVE_DDRB = $C2
+000000r 1               UP_RX_CRC_HI = $C3
+000000r 1               UP_RX_CRC_LO = $C4
+000000r 1               UP_MSG_PTR   = $C5
+000000r 1               UP_MSG_HI    = $C6
+000000r 1               UP_SAVE_ORA  = $C7
+000000r 1               
+000000r 1               BUFFER = $4F00
+000000r 1               
+000000r 1               .export EEPROM_ENTRY
+000000r 1               .import __EEPROM_UPDATER_LOAD__
+000000r 1               .import __EEPROM_UPDATER_RUN__
+000000r 1               .import __EEPROM_UPDATER_SIZE__
+000000r 1               
+000000r 1               .segment "EEPROM_BOOTSTRAP"
+000000r 1               EEPROM_ENTRY:
+000000r 1  78                   SEI
+000001r 1  D8                   CLD
+000002r 1  A2 FF                LDX #$FF
+000004r 1  9A                   TXS
+000005r 1  A9 rr                LDA #<__EEPROM_UPDATER_LOAD__
+000007r 1  85 B0                STA UP_SRC
+000009r 1  A9 rr                LDA #>__EEPROM_UPDATER_LOAD__
+00000Br 1  85 B1                STA UP_SRC_HI
+00000Dr 1  A9 rr                LDA #<__EEPROM_UPDATER_RUN__
+00000Fr 1  85 B2                STA UP_DST
+000011r 1  A9 rr                LDA #>__EEPROM_UPDATER_RUN__
+000013r 1  85 B3                STA UP_DST_HI
+000015r 1  A9 rr                LDA #<__EEPROM_UPDATER_SIZE__
+000017r 1  85 B4                STA UP_LEN
+000019r 1  A9 rr                LDA #>__EEPROM_UPDATER_SIZE__
+00001Br 1  85 B5                STA UP_LEN_HI
+00001Dr 1               EEPROM_COPY:
+00001Dr 1  A0 00                LDY #$00
+00001Fr 1  B1 B0                LDA (UP_SRC),Y
+000021r 1  91 B2                STA (UP_DST),Y
+000023r 1  E6 B0                INC UP_SRC
+000025r 1  D0 02                BNE EEPROM_COPY_SRC_OK
+000027r 1  E6 B1                INC UP_SRC_HI
+000029r 1               EEPROM_COPY_SRC_OK:
+000029r 1  E6 B2                INC UP_DST
+00002Br 1  D0 02                BNE EEPROM_COPY_DST_OK
+00002Dr 1  E6 B3                INC UP_DST_HI
+00002Fr 1               EEPROM_COPY_DST_OK:
+00002Fr 1  A5 B4                LDA UP_LEN
+000031r 1  D0 02                BNE EEPROM_COPY_DEC_LOW
+000033r 1  C6 B5                DEC UP_LEN_HI
+000035r 1               EEPROM_COPY_DEC_LOW:
+000035r 1  C6 B4                DEC UP_LEN
+000037r 1  A5 B4                LDA UP_LEN
+000039r 1  05 B5                ORA UP_LEN_HI
+00003Br 1  D0 E0                BNE EEPROM_COPY
+00003Dr 1  4C rr rr             JMP __EEPROM_UPDATER_RUN__
+000040r 1               
+000040r 1               .segment "EEPROM_UPDATER"
+000000r 1               EEPROM_UPDATER_START:
+000000r 1                       ; Keep writes inhibited until the user has started a valid session.
+000000r 1  AD 00 80             LDA VIA_ORB
+000003r 1  09 80                ORA #$80
+000005r 1  8D 00 80             STA VIA_ORB
+000008r 1  AD 02 80             LDA VIA_DDRB
+00000Br 1  85 C2                STA UP_SAVE_DDRB
+00000Dr 1  09 80                ORA #$80
+00000Fr 1  8D 02 80             STA VIA_DDRB
+000012r 1  AD 03 80             LDA VIA_DDRA
+000015r 1  85 C1                STA UP_SAVE_DDRA
+000017r 1  AD 01 80             LDA VIA_ORA
+00001Ar 1  85 C7                STA UP_SAVE_ORA
+00001Cr 1  A9 00                LDA #$00
+00001Er 1  8D 03 80             STA VIA_DDRA             ; ORA can be used as a data-bus latch only
+000021r 1  A9 00                LDA #$00
+000023r 1  85 B8                STA UP_PAGE_HI
+000025r 1  85 B9                STA UP_PAGE_LO
+000027r 1  A9 rr                LDA #<UP_READY_TEXT
+000029r 1  85 C5                STA UP_MSG_PTR
+00002Br 1  A9 rr                LDA #>UP_READY_TEXT
+00002Dr 1  85 C6                STA UP_MSG_HI
+00002Fr 1  20 rr rr             JSR UP_PUTS
+000032r 1               
+000032r 1               UP_PAGE_LOOP:
+000032r 1  A9 FF                LDA #$FF
+000034r 1  85 B6                STA UP_CRC_HI
+000036r 1  85 B7                STA UP_CRC_LO
+000038r 1  20 rr rr             JSR UP_GETC
+00003Br 1  85 BA                STA UP_RX_HI
+00003Dr 1  20 rr rr             JSR UP_CRC_BYTE
+000040r 1  20 rr rr             JSR UP_GETC
+000043r 1  85 BB                STA UP_RX_LO
+000045r 1  20 rr rr             JSR UP_CRC_BYTE
+000048r 1  A5 BA                LDA UP_RX_HI
+00004Ar 1  C5 B8                CMP UP_PAGE_HI
+00004Cr 1  F0 03                BEQ UP_PAGE_HI_OK
+00004Er 1  4C rr rr             JMP UP_SEQUENCE_ERROR
+000051r 1               UP_PAGE_HI_OK:
+000051r 1  A5 BB                LDA UP_RX_LO
+000053r 1  C5 B9                CMP UP_PAGE_LO
+000055r 1  F0 03                BEQ UP_PAGE_LO_OK
+000057r 1  4C rr rr             JMP UP_SEQUENCE_ERROR
+00005Ar 1               UP_PAGE_LO_OK:
+00005Ar 1               
+00005Ar 1  A0 00                LDY #$00
+00005Cr 1               UP_RX_DATA:
+00005Cr 1  20 rr rr             JSR UP_GETC
+00005Fr 1  99 00 4F             STA BUFFER,Y
+000062r 1  20 rr rr             JSR UP_CRC_BYTE
+000065r 1  C8                   INY
+000066r 1  C0 40                CPY #$40
+000068r 1  D0 F2                BNE UP_RX_DATA
+00006Ar 1               
+00006Ar 1  20 rr rr             JSR UP_GETC
+00006Dr 1  85 C3                STA UP_RX_CRC_HI
+00006Fr 1  20 rr rr             JSR UP_GETC
+000072r 1  85 C4                STA UP_RX_CRC_LO
+000074r 1  A5 B6                LDA UP_CRC_HI
+000076r 1  C5 C3                CMP UP_RX_CRC_HI
+000078r 1  F0 03                BEQ UP_CRC_HI_OK
+00007Ar 1  4C rr rr             JMP UP_CRC_ERROR
+00007Dr 1               UP_CRC_HI_OK:
+00007Dr 1  A5 B7                LDA UP_CRC_LO
+00007Fr 1  C5 C4                CMP UP_RX_CRC_LO
+000081r 1  F0 03                BEQ UP_CRC_OK
+000083r 1  4C rr rr             JMP UP_CRC_ERROR
+000086r 1               UP_CRC_OK:
+000086r 1               
+000086r 1                       ; The first 18 physical EEPROM addresses are overlaid by I/O.
+000086r 1                       ; They must remain erased ($FF); the remaining 46 bytes of page 0
+000086r 1                       ; are programmable. All other pages contain 64 writable bytes.
+000086r 1  A5 B8                LDA UP_PAGE_HI
+000088r 1  05 B9                ORA UP_PAGE_LO
+00008Ar 1  D0 11                BNE UP_PREFIX_OK
+00008Cr 1  A0 00                LDY #$00
+00008Er 1               UP_PREFIX_CHECK:
+00008Er 1  B9 00 4F             LDA BUFFER,Y
+000091r 1  C9 FF                CMP #$FF
+000093r 1  F0 03                BEQ UP_PREFIX_BYTE_OK
+000095r 1  4C rr rr             JMP UP_PREFIX_ERROR
+000098r 1               UP_PREFIX_BYTE_OK:
+000098r 1  C8                   INY
+000099r 1  C0 12                CPY #$12
+00009Br 1  D0 F1                BNE UP_PREFIX_CHECK
+00009Dr 1               UP_PREFIX_OK:
+00009Dr 1                       ; Compute page base = $8000 + page_number * 64.
+00009Dr 1  A5 B9                LDA UP_PAGE_LO
+00009Fr 1  85 BC                STA UP_PTR
+0000A1r 1  A5 B8                LDA UP_PAGE_HI
+0000A3r 1  85 BD                STA UP_PTR_HI
+0000A5r 1  06 BC                ASL UP_PTR
+0000A7r 1  26 BD                ROL UP_PTR_HI
+0000A9r 1  06 BC                ASL UP_PTR
+0000ABr 1  26 BD                ROL UP_PTR_HI
+0000ADr 1  06 BC                ASL UP_PTR
+0000AFr 1  26 BD                ROL UP_PTR_HI
+0000B1r 1  06 BC                ASL UP_PTR
+0000B3r 1  26 BD                ROL UP_PTR_HI
+0000B5r 1  06 BC                ASL UP_PTR
+0000B7r 1  26 BD                ROL UP_PTR_HI
+0000B9r 1  06 BC                ASL UP_PTR
+0000BBr 1  26 BD                ROL UP_PTR_HI
+0000BDr 1  18                   CLC
+0000BEr 1  A5 BD                LDA UP_PTR_HI
+0000C0r 1  69 80                ADC #$80
+0000C2r 1  85 BD                STA UP_PTR_HI
+0000C4r 1               
+0000C4r 1                       ; Page-mode write using CE-controlled pulses. PB7 holds /WE low.
+0000C4r 1                       ; For each byte, write the EEPROM address, then write the same data
+0000C4r 1                       ; byte to VIA ORA ($8001). DDRA=0, so this does not drive PA pins;
+0000C4r 1                       ; it raises ROM_CE while preserving the data bus value for the
+0000C4r 1                       ; AT28C256 page latch. A6-A14 remain on the same 64-byte page.
+0000C4r 1  AD 00 80             LDA VIA_ORB
+0000C7r 1  29 7F                AND #$7F
+0000C9r 1  8D 00 80             STA VIA_ORB
+0000CCr 1  A0 00                LDY #$00
+0000CEr 1  A5 B8                LDA UP_PAGE_HI
+0000D0r 1  05 B9                ORA UP_PAGE_LO
+0000D2r 1  D0 02                BNE UP_WRITE_START
+0000D4r 1  A0 12                LDY #$12
+0000D6r 1               UP_WRITE_START:
+0000D6r 1               UP_WRITE_BYTE:
+0000D6r 1  B9 00 4F             LDA BUFFER,Y
+0000D9r 1  91 BC                STA (UP_PTR),Y
+0000DBr 1  8D 01 80             STA VIA_ORA
+0000DEr 1  C8                   INY
+0000DFr 1  C0 40                CPY #$40
+0000E1r 1  D0 F3                BNE UP_WRITE_BYTE
+0000E3r 1               
+0000E3r 1                       ; End the page-load window. /WE rises while CE is inactive.
+0000E3r 1  AD 00 80             LDA VIA_ORB
+0000E6r 1  09 80                ORA #$80
+0000E8r 1  8D 00 80             STA VIA_ORB
+0000EBr 1               
+0000EBr 1                       ; Data polling on DQ7 of the last byte, with a bounded timeout.
+0000EBr 1  A0 3F                LDY #$3F
+0000EDr 1  B9 00 4F             LDA BUFFER,Y
+0000F0r 1  29 80                AND #$80
+0000F2r 1  85 C0                STA UP_EXPECT
+0000F4r 1  A9 00                LDA #$00
+0000F6r 1  85 BE                STA UP_TIMEOUT
+0000F8r 1  A9 08                LDA #$08
+0000FAr 1  85 BF                STA UP_TIMEOUT_HI
+0000FCr 1               UP_POLL:
+0000FCr 1  B1 BC                LDA (UP_PTR),Y
+0000FEr 1  29 80                AND #$80
+000100r 1  C5 C0                CMP UP_EXPECT
+000102r 1  F0 0B                BEQ UP_POLL_READY
+000104r 1  C6 BE                DEC UP_TIMEOUT
+000106r 1  D0 F4                BNE UP_POLL
+000108r 1  C6 BF                DEC UP_TIMEOUT_HI
+00010Ar 1  D0 F0                BNE UP_POLL
+00010Cr 1  4C rr rr             JMP UP_WRITE_ERROR
+00010Fr 1               
+00010Fr 1               UP_POLL_READY:
+00010Fr 1                       ; Read back the complete writable part of this page.
+00010Fr 1  A0 00                LDY #$00
+000111r 1  A5 B8                LDA UP_PAGE_HI
+000113r 1  05 B9                ORA UP_PAGE_LO
+000115r 1  D0 02                BNE UP_VERIFY_BYTE
+000117r 1  A0 12                LDY #$12
+000119r 1               UP_VERIFY_BYTE:
+000119r 1  B1 BC                LDA (UP_PTR),Y
+00011Br 1  D9 00 4F             CMP BUFFER,Y
+00011Er 1  D0 4A                BNE UP_VERIFY_ERROR
+000120r 1  C8                   INY
+000121r 1  C0 40                CPY #$40
+000123r 1  D0 F4                BNE UP_VERIFY_BYTE
+000125r 1               
+000125r 1  A9 2B                LDA #'+'
+000127r 1  20 rr rr             JSR UP_PUTC
+00012Ar 1  E6 B9                INC UP_PAGE_LO
+00012Cr 1  D0 02                BNE UP_NEXT_PAGE
+00012Er 1  E6 B8                INC UP_PAGE_HI
+000130r 1               UP_NEXT_PAGE:
+000130r 1  A5 B8                LDA UP_PAGE_HI
+000132r 1  C9 02                CMP #$02
+000134r 1  F0 03                BEQ UP_ALL_DONE
+000136r 1  4C rr rr             JMP UP_PAGE_LOOP
+000139r 1               
+000139r 1               UP_ALL_DONE:
+000139r 1                       ; All 512 pages accepted and read back.
+000139r 1  20 rr rr             JSR UP_RESTORE_PROTECTION
+00013Cr 1  A9 rr                LDA #<UP_DONE_TEXT
+00013Er 1  85 C5                STA UP_MSG_PTR
+000140r 1  A9 rr                LDA #>UP_DONE_TEXT
+000142r 1  85 C6                STA UP_MSG_HI
+000144r 1  20 rr rr             JSR UP_PUTS
+000147r 1  4C 00 F0             JMP RESET
+00014Ar 1               
+00014Ar 1               UP_CRC_ERROR:
+00014Ar 1  A9 4E                LDA #'N'                ; host may retransmit this page
+00014Cr 1  20 rr rr             JSR UP_PUTC
+00014Fr 1  4C rr rr             JMP UP_PAGE_LOOP
+000152r 1               UP_SEQUENCE_ERROR:
+000152r 1  A9 53                LDA #'S'
+000154r 1  20 rr rr             JSR UP_PUTC
+000157r 1  4C rr rr             JMP UP_ABORT
+00015Ar 1               UP_PREFIX_ERROR:
+00015Ar 1  A9 46                LDA #'F'
+00015Cr 1  20 rr rr             JSR UP_PUTC
+00015Fr 1  4C rr rr             JMP UP_ABORT
+000162r 1               UP_WRITE_ERROR:
+000162r 1  A9 45                LDA #'E'
+000164r 1  20 rr rr             JSR UP_PUTC
+000167r 1  4C rr rr             JMP UP_ABORT
+00016Ar 1               UP_VERIFY_ERROR:
+00016Ar 1  A9 56                LDA #'V'
+00016Cr 1  20 rr rr             JSR UP_PUTC
+00016Fr 1               UP_ABORT:
+00016Fr 1  20 rr rr             JSR UP_RESTORE_PROTECTION
+000172r 1  A9 rr                LDA #<UP_ABORT_TEXT
+000174r 1  85 C5                STA UP_MSG_PTR
+000176r 1  A9 rr                LDA #>UP_ABORT_TEXT
+000178r 1  85 C6                STA UP_MSG_HI
+00017Ar 1  20 rr rr             JSR UP_PUTS
+00017Dr 1  4C 00 A0             JMP MONITOR
+000180r 1               
+000180r 1               UP_RESTORE_PROTECTION:
+000180r 1  AD 00 80             LDA VIA_ORB
+000183r 1  09 80                ORA #$80
+000185r 1  8D 00 80             STA VIA_ORB
+000188r 1  A5 C7                LDA UP_SAVE_ORA
+00018Ar 1  8D 01 80             STA VIA_ORA
+00018Dr 1  A5 C2                LDA UP_SAVE_DDRB
+00018Fr 1  8D 02 80             STA VIA_DDRB
+000192r 1  A5 C1                LDA UP_SAVE_DDRA
+000194r 1  8D 03 80             STA VIA_DDRA
+000197r 1  60                   RTS
+000198r 1               
+000198r 1               
+000198r 1               ; Local UART routines: the updater must not call ROM BIOS code because it
+000198r 1               ; overwrites the BIOS page near the end of the EEPROM programming run.
+000198r 1               ; A=character for UP_PUTC; A=received byte for UP_GETC.
+000198r 1               UP_PUTC:
+000198r 1  48                   PHA
+000199r 1               UP_PUTC_WAIT:
+000199r 1  AD 10 80             LDA $8010
+00019Cr 1  29 02                AND #$02
+00019Er 1  F0 F9                BEQ UP_PUTC_WAIT
+0001A0r 1  68                   PLA
+0001A1r 1  8D 11 80             STA ACIA_DATA
+0001A4r 1  60                   RTS
+0001A5r 1               
+0001A5r 1               UP_GETC:
+0001A5r 1  AD 10 80             LDA $8010
+0001A8r 1  29 01                AND #$01
+0001AAr 1  F0 F9                BEQ UP_GETC
+0001ACr 1  AD 10 80             LDA $8010
+0001AFr 1  29 70                AND #$70
+0001B1r 1  F0 06                BEQ UP_GETC_GOOD
+0001B3r 1  AD 11 80             LDA ACIA_DATA
+0001B6r 1  4C rr rr             JMP UP_GETC
+0001B9r 1               UP_GETC_GOOD:
+0001B9r 1  AD 11 80             LDA ACIA_DATA
+0001BCr 1  60                   RTS
+0001BDr 1               
+0001BDr 1               ; NUL-terminated string at UP_MSG_PTR/UP_MSG_HI.
+0001BDr 1               UP_PUTS:
+0001BDr 1  A0 00                LDY #$00
+0001BFr 1               UP_PUTS_NEXT:
+0001BFr 1  B1 C5                LDA (UP_MSG_PTR),Y
+0001C1r 1  F0 0C                BEQ UP_PUTS_DONE
+0001C3r 1  20 rr rr             JSR UP_PUTC
+0001C6r 1  E6 C5                INC UP_MSG_PTR
+0001C8r 1  D0 F5                BNE UP_PUTS_NEXT
+0001CAr 1  E6 C6                INC UP_MSG_HI
+0001CCr 1  4C rr rr             JMP UP_PUTS_NEXT
+0001CFr 1               UP_PUTS_DONE:
+0001CFr 1  60                   RTS
+0001D0r 1               
+0001D0r 1               ; CRC-16/CCITT-FALSE: poly $1021, initial $FFFF, no reflection/xorout.
+0001D0r 1               ; Input A=byte; updates UP_CRC_HI:UP_CRC_LO. Preserves Y.
+0001D0r 1               UP_CRC_BYTE:
+0001D0r 1  45 B6                EOR UP_CRC_HI
+0001D2r 1  85 B6                STA UP_CRC_HI
+0001D4r 1  A2 08                LDX #$08
+0001D6r 1               UP_CRC_BIT:
+0001D6r 1  06 B7                ASL UP_CRC_LO
+0001D8r 1  26 B6                ROL UP_CRC_HI
+0001DAr 1  90 0C                BCC UP_CRC_NO_XOR
+0001DCr 1  A5 B6                LDA UP_CRC_HI
+0001DEr 1  49 10                EOR #$10
+0001E0r 1  85 B6                STA UP_CRC_HI
+0001E2r 1  A5 B7                LDA UP_CRC_LO
+0001E4r 1  49 21                EOR #$21
+0001E6r 1  85 B7                STA UP_CRC_LO
+0001E8r 1               UP_CRC_NO_XOR:
+0001E8r 1  CA                   DEX
+0001E9r 1  D0 EB                BNE UP_CRC_BIT
+0001EBr 1  60                   RTS
+0001ECr 1               
+0001ECr 1               UP_READY_TEXT:
+0001ECr 1  0D 0A 45 45          .byte 13,10,"EEPROM 28C256 PAGE PROGRAMMER",13,10
+0001F0r 1  50 52 4F 4D  
+0001F4r 1  20 32 38 43  
+00020Dr 1  53 65 6E 64          .byte "Send 512 blocks: page BE16 + 64 bytes + CRC16 CCITT-FALSE.",13,10
+000211r 1  20 35 31 32  
+000215r 1  20 62 6C 6F  
+000249r 1  52 45 41 44          .byte "READY",13,10,0
+00024Dr 1  59 0D 0A 00  
+000251r 1               UP_DONE_TEXT:
+000251r 1  0D 0A 44 4F          .byte 13,10,"DONE - EEPROM READBACK VERIFIED; RESETTING",13,10,0
+000255r 1  4E 45 20 2D  
+000259r 1  20 45 45 50  
+000280r 1               UP_ABORT_TEXT:
+000280r 1  0D 0A 50 52          .byte 13,10,"PROGRAM ABORTED - /WE RESTORED HIGH",13,10,0
+000284r 1  4F 47 52 41  
+000288r 1  4D 20 41 42  
+0002A7r 1

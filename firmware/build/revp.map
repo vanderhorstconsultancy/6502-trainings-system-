@@ -1,0 +1,80 @@
+Modules list:
+-------------
+monitor.o:
+    MONITOR           Offs=000000  Size=000327  Align=00001  Fill=0000
+msbasic.o:
+    CODE              Offs=000000  Size=00204A  Align=00001  Fill=0000
+    ZEROPAGE          Offs=000000  Size=00008C  Align=00001  Fill=0000
+bios.o:
+    BIOS_INIT         Offs=000000  Size=00001E  Align=00001  Fill=0000
+    BIOS_PUTC         Offs=000000  Size=000032  Align=00001  Fill=0000
+    BIOS_GETC         Offs=000000  Size=00003C  Align=00001  Fill=0000
+    BIOS_TRY_GETC     Offs=000000  Size=000042  Align=00001  Fill=0000
+    BIOS_CHECK_BREAK  Offs=000000  Size=000032  Align=00001  Fill=0000
+    BIOS_MISC         Offs=000000  Size=00001E  Align=00001  Fill=0000
+    VECTORS           Offs=000000  Size=000006  Align=00001  Fill=0000
+basic_stubs.o:
+    BASIC_STUBS       Offs=000000  Size=000004  Align=00001  Fill=0000
+eeprom_updater.o:
+    EEPROM_BOOTSTRAP  Offs=000000  Size=000040  Align=00001  Fill=0000
+    EEPROM_UPDATER    Offs=000000  Size=0002A8  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+ZEROPAGE              000000  00008B  00008C  00001
+EEPROM_UPDATER        004000  0042A7  0002A8  00001
+MONITOR               00A000  00A326  000327  00001
+CODE                  00C000  00E049  00204A  00001
+BIOS_INIT             00F000  00F01D  00001E  00001
+BIOS_PUTC             00F020  00F051  000032  00001
+BIOS_GETC             00F060  00F09B  00003C  00001
+BIOS_TRY_GETC         00F0A0  00F0E1  000042  00001
+BIOS_CHECK_BREAK      00F0E2  00F113  000032  00001
+BIOS_MISC             00F120  00F13D  00001E  00001
+EEPROM_BOOTSTRAP      00F140  00F17F  000040  00001
+BASIC_STUBS           00FFE4  00FFE7  000004  00001
+VECTORS               00FFFA  00FFFF  000006  00001
+
+
+Exports list by name:
+---------------------
+BIOS_GETC                 00F060 RLA    BIOS_PUTC                 00F020 RLA    
+BIOS_PUTS                 00F120 RLA    EEPROM_ENTRY              00F140 RLA    
+INIT                      00DF7A RLA    MONITOR                   00A000 RLA    
+__EEPROM_UPDATER_LOAD__   00F180 RLA    __EEPROM_UPDATER_RUN__    004000 RLA    
+__EEPROM_UPDATER_SIZE__   0002A8 REA    
+
+
+Exports list by value:
+----------------------
+__EEPROM_UPDATER_SIZE__   0002A8 REA    __EEPROM_UPDATER_RUN__    004000 RLA    
+MONITOR                   00A000 RLA    INIT                      00DF7A RLA    
+BIOS_PUTC                 00F020 RLA    BIOS_GETC                 00F060 RLA    
+BIOS_PUTS                 00F120 RLA    EEPROM_ENTRY              00F140 RLA    
+__EEPROM_UPDATER_LOAD__   00F180 RLA    
+
+
+Imports list:
+-------------
+BIOS_GETC (bios.o):
+    basic_stubs.o             /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/basic_stubs.s:4
+    monitor.o                 /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/monitor.s:15
+BIOS_PUTC (bios.o):
+    monitor.o                 /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/monitor.s:15
+BIOS_PUTS (bios.o):
+    monitor.o                 /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/monitor.s:15
+EEPROM_ENTRY (eeprom_updater.o):
+    monitor.o                 /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/monitor.s:17
+INIT (msbasic.o):
+    monitor.o                 /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/monitor.s:16
+MONITOR (monitor.o):
+    bios.o                    /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/bios.s:17
+__EEPROM_UPDATER_LOAD__ ([linker generated]):
+    eeprom_updater.o          /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/eeprom_updater.s:47
+__EEPROM_UPDATER_RUN__ ([linker generated]):
+    eeprom_updater.o          /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/eeprom_updater.s:48
+__EEPROM_UPDATER_SIZE__ ([linker generated]):
+    eeprom_updater.o          /home/pcbkit/projects/pvooy7m2oxmlqdp6v/firmware/src/eeprom_updater.s:49
