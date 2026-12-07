@@ -336,7 +336,7 @@ CRLF:
 
 BANNER:
         .byte 13,10,"REV P 6502 HEX MONITOR",13,10
-        .byte "57600 8N1  |  B=MICROSOFT BASIC",13,10,0
+        .byte "28800 8N1  |  B=MICROSOFT BASIC",13,10,0
 HELP_TEXT:
         .byte "Woz-style commands:",13,10
         .byte "AAAA       examine eight bytes",13,10

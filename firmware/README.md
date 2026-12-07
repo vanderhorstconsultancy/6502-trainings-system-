@@ -63,3 +63,7 @@ EEPROM addresses `$8012-$FFFF` are read-only and rejected by the monitor's depos
 - `docs/PROGRESS.md` — dated progress log.
 
 The monitor uses Woz-style hexadecimal examine (eight bytes), deposit and run behaviour, implemented clean-room because the historical Woz listing has no clear reuse licence. The current executable monitor/BASIC console is serial-only. The VIA keypad and MAX7219 are represented and tested in the simulator's register-level model, but keypad and display drivers remain future firmware work. No physical board has been assembled or bench-tested.
+
+## ROM outputs
+
+Run python3 build_revp.py to assemble the ROM, generate the 32 KiB binary at build/revp_ms_basic.bin, and produce an Intel HEX image loaded at EEPROM address $8000 as build/revp_ms_basic_8000.hex. The default serial console is 28,800 baud, 8N1 (460.8 kHz ACIA clock divided by 16).

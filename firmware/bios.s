@@ -1,5 +1,5 @@
 ; Rev P serial BIOS for R65C02 / MC68B50 ACIA.
-; ACIA clock: 921.6 kHz, async /16 = 57,600 baud, 8N1.
+; ACIA clock: 460.8 kHz, async /16 = 28,800 baud, 8N1.
 ; J3 is TTL only: pin 1 GND, pin 2 TX, pin 3 RX.
 .setcpu "6502"
 

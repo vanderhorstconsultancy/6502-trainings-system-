@@ -7,6 +7,7 @@ Current engineering backup for the integrated 6502 trainer.
 - One integrated, two-layer, through-hole PCB, 240 × 200 mm.
 - User-owned 1.000 MHz oscillator Y2 drives 6502 PHI0 directly. There is no CPU divide-by-two stage.
 - Separate user-owned 1.8432 MHz oscillator Y1 is divided by U11 SN74LS74AN by four to 460.8 kHz for the MC68B50 ACIA.
+- BIOS default serial: 28,800 baud, 8N1 (460.8 kHz ACIA clock divided by 16).
 - 9 V DC barrel input → PTC → 1N5819 series reverse-polarity diode → L7805ABV 7805 regulator with clip-on heatsink. No USB-C power connector.
 - Eight 0.56-inch seven-segment displays driven by MAX7219; 4 × 5 MX-compatible keypad.
 
@@ -16,18 +17,20 @@ Current engineering backup for the integrated 6502 trainer.
 - KiCad 10 DRC: no copper/design-rule errors and no unconnected pads; remaining warnings are project-local library configuration, explicit NC pins and intentional mounting holes.
 - Schematic ERC: zero errors; project-local footprint-link warnings remain.
 - Address decoder passes all 65,536 addresses.
-- Four firmware regression suites pass.
+- Four firmware regression suites pass. The 32 KiB ROM binary and Intel HEX image are checksum-verified and byte-for-byte identical.
 - Enclosure passes 36 mechanical checks; STL, 3MF and STEP outputs are included in the release archive.
 - Current Gerber/drill export and a schematic-derived BOM are included in the release archive.
 
 ## Complete backup archive
 
-The full 7 December 2026 engineering package is stored in /releases as six binary parts. Reassemble it with the supplied script:
+The full 7 December 2026 engineering package is stored in /releases as seven binary parts. Reassemble it with the supplied script:
 
 - Linux/macOS: run `releases/reassemble_package.sh`
 - Windows: run `releases/reassemble_package.bat`
 
-Archive SHA256: `43b116c4a726380d5300f8099750de8750659b752bee6113da3f4d58312e0593`
+Archive SHA256: `9614f37d17b3eaadce6c6bbdf35b184ba3ea7824e3bfec65d1e173f5bc51bb26`
+
+ROM SHA256: `5addd921c149dd96db030844bffd711a003b9893daf073b04e15e1635683382f`
 
 ## Ordering status
 

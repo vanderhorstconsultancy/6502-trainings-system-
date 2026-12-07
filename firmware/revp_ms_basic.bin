@@ -8,7 +8,7 @@
 i7L ği0L ğ©  ğ©
 L ğ
 REV P 6502 HEX MONITOR
-57600 8N1  |  B=MICROSOFT BASIC
+28800 8N1  |  B=MICROSOFT BASIC
  Woz-style commands:
 AAAA       examine eight bytes
 AAAA:DD... deposit bytes

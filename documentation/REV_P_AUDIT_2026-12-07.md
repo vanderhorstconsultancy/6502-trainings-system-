@@ -31,7 +31,7 @@ A current Gerber/drill package has been exported from the root board. It is suit
 ### Firmware
 
 - Four firmware regression suites pass: ROM map/vectors and write protection; ACIA BIOS TX/RX edge cases; VIA keypad scan and MAX7219 serial register writes; EEPROM write interlock.
-- ROM image: 32,768 bytes. SHA256: 5bacdfdaf7fd45c7dd2986b758b74beb10ee0bae45d31b865171ec1e8a0f0f1b.
+- ROM image: 32,768 bytes. SHA256: 5addd921c149dd96db030844bffd711a003b9893daf073b04e15e1635683382f. The Intel HEX image at $8000-$FFFF passes checksum validation and decodes byte-for-byte to the same binary.
 - BIOS assembler source, monitor source, generated MS BASIC source, build scripts, listings, map and Intel HEX image are included in the package.
 - The EEPROM write-protection interlock is present and tested. The complete SRAM-resident serial EEPROM updater, transfer integrity, programming timing and full-image readback are not yet complete; initial EEPROM loading still requires an external programmer.
 
