@@ -1,0 +1,1081 @@
+{
+ "version": 1,
+ "name": "board",
+ "process": {
+  "name": "FDM",
+  "material": "ASA",
+  "bed": [
+   256,
+   256,
+   256
+  ]
+ },
+ "materials": {
+  "ASA": {
+   "kind": "plastic",
+   "density": 1.07,
+   "conductivity": 0.18,
+   "limit": 95,
+   "limit_text": "softens: a part under load starts to give way",
+   "finish": "fdm"
+  },
+  "aluminium": {
+   "kind": "metal",
+   "density": 2.7,
+   "conductivity": 205.0,
+   "finish": "machined"
+  },
+  "brass": {
+   "kind": "metal",
+   "density": 8.5,
+   "conductivity": 110.0,
+   "finish": "brass"
+  },
+  "stainless": {
+   "kind": "metal",
+   "density": 7.9,
+   "conductivity": 16.0,
+   "finish": "machined"
+  }
+ },
+ "board": {
+  "file": "board.kicad_pcb",
+  "width": 240.0,
+  "height": 200.0,
+  "thickness": 1.6,
+  "x0": 0.0,
+  "y1": 200.0
+ },
+ "parts": [
+  {
+   "id": "base",
+   "name": "base",
+   "kind": "printed",
+   "colour": "#343a40",
+   "material": "ASA",
+   "finish": "fdm",
+   "glb": "base.glb",
+   "count": 1,
+   "mass": 136.11,
+   "step": "base.step",
+   "stl": "print/base.stl",
+   "volume": 127.2,
+   "size": [
+    245.8,
+    205.8,
+    14.1
+   ],
+   "supports": false,
+   "print": {
+    "up": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "layer": 0.2
+   }
+  },
+  {
+   "id": "top",
+   "name": "top",
+   "kind": "printed",
+   "colour": "#59636e",
+   "material": "ASA",
+   "finish": "fdm",
+   "glb": "top.glb",
+   "count": 1,
+   "mass": 162.34,
+   "step": "top.step",
+   "stl": "print/top.stl",
+   "volume": 151.72,
+   "size": [
+    249.4,
+    209.4,
+    40.0
+   ],
+   "supports": false,
+   "print": {
+    "up": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "layer": 0.2
+   }
+  },
+  {
+   "id": "board-inserts",
+   "name": "board_inserts",
+   "kind": "hardware",
+   "colour": "#c8a24b",
+   "material": "brass",
+   "finish": "brass",
+   "glb": "board-inserts.glb",
+   "count": 4,
+   "mass": 0.51,
+   "hardware": {
+    "id": "insert-m3x5.7",
+    "name": "M3 heat-set insert, 5.7 long",
+    "standard": "brass, knurled"
+   }
+  },
+  {
+   "id": "board-screws",
+   "name": "board_screws",
+   "kind": "hardware",
+   "colour": "#b9bdc2",
+   "material": "stainless",
+   "finish": "machined",
+   "glb": "board-screws.glb",
+   "count": 4,
+   "mass": 0.75,
+   "hardware": {
+    "id": "screw-m3x8-button",
+    "name": "M3 \u00d7 8 button head screw (ISO 7380)",
+    "standard": "ISO 7380"
+   }
+  },
+  {
+   "id": "fitted-aavid-523002b00000g-13-6-c-w-to-220-heatsink",
+   "name": "Aavid 523002B00000G 13.6 C/W TO-220 heatsink",
+   "kind": "fitted",
+   "colour": "#b8b8b8",
+   "material": "aluminium",
+   "finish": "machined",
+   "glb": "fitted-aavid-523002b00000g-13-6-c-w-to-220-heatsink.glb",
+   "count": 1,
+   "mass": 6.89,
+   "size": [
+    25.4,
+    12.7,
+    29.97
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "name": "base",
+   "part": "base",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     -52.5,
+     0.0,
+     1.0,
+     0.0,
+     -430.3,
+     0.0,
+     0.0,
+     1.0,
+     7.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "top",
+   "part": "top",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     50.57,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -1.0,
+     0.0,
+     -16.7,
+     0.0,
+     0.0,
+     -1.0,
+     21.8,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_inserts H1",
+   "part": "board-inserts",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     293.1,
+     0.0,
+     1.0,
+     0.0,
+     -430.9,
+     0.0,
+     0.0,
+     1.0,
+     -6.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_inserts H2",
+   "part": "board-inserts",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     271.9,
+     0.0,
+     1.0,
+     0.0,
+     -430.9,
+     0.0,
+     0.0,
+     1.0,
+     -6.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_inserts H3",
+   "part": "board-inserts",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     282.5,
+     0.0,
+     1.0,
+     0.0,
+     -430.9,
+     0.0,
+     0.0,
+     1.0,
+     -6.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_inserts H4",
+   "part": "board-inserts",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -3.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     261.3,
+     0.0,
+     1.0,
+     0.0,
+     -430.9,
+     0.0,
+     0.0,
+     1.0,
+     -6.6,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_screws H1",
+   "part": "board-screws",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     198.05,
+     0.0,
+     1.0,
+     0.0,
+     -430.35,
+     -1.0,
+     0.0,
+     0.0,
+     -3.75,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_screws H2",
+   "part": "board-screws",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     6.0,
+     0.0,
+     0.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     213.7,
+     0.0,
+     1.0,
+     0.0,
+     -430.35,
+     -1.0,
+     0.0,
+     0.0,
+     -3.75,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_screws H3",
+   "part": "board-screws",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     6.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     229.35,
+     0.0,
+     1.0,
+     0.0,
+     -430.35,
+     -1.0,
+     0.0,
+     0.0,
+     -3.75,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "board_screws H4",
+   "part": "board-screws",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     229.0,
+     0.0,
+     -1.0,
+     0.0,
+     194.0,
+     0.0,
+     0.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     245.0,
+     0.0,
+     1.0,
+     0.0,
+     -430.35,
+     -1.0,
+     0.0,
+     0.0,
+     -3.75,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "name": "Aavid 523002B00000G 13.6 C/W TO-220 heatsink",
+   "part": "fitted-aavid-523002b00000g-13-6-c-w-to-220-heatsink",
+   "poses": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "name": "EEPROM ZIF lever and service access",
+   "why": "leave the AT28C256E ZIF lever accessible for EEPROM replacement",
+   "box": [
+    14.0,
+    35.0,
+    17.0,
+    57.0,
+    66.0,
+    28.5
+   ]
+  },
+  {
+   "name": "DS1 display sight line picture",
+   "why": "nothing covers DS1 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    86.45,
+    107.28,
+    15.24,
+    99.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS2 display sight line picture",
+   "why": "nothing covers DS2 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    104.45,
+    107.28,
+    15.24,
+    117.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS3 display sight line picture",
+   "why": "nothing covers DS3 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    122.45,
+    107.28,
+    15.24,
+    135.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS4 display sight line picture",
+   "why": "nothing covers DS4 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    140.45,
+    107.28,
+    15.24,
+    153.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS5 display sight line picture",
+   "why": "nothing covers DS5 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    158.45,
+    107.28,
+    15.24,
+    171.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS6 display sight line picture",
+   "why": "nothing covers DS6 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    176.45,
+    107.28,
+    15.24,
+    189.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS7 display sight line picture",
+   "why": "nothing covers DS7 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    194.45,
+    107.28,
+    15.24,
+    207.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "DS8 display sight line picture",
+   "why": "nothing covers DS8 display sight line's picture (13.10 x 19.45 mm)",
+   "box": [
+    212.45,
+    107.28,
+    15.24,
+    225.55,
+    126.72,
+    45.24
+   ]
+  },
+  {
+   "name": "J3 top-side access",
+   "why": "leave room to insert and remove J3",
+   "box": [
+    219.23,
+    94.23,
+    8.4,
+    235.85,
+    105.77,
+    45.0
+   ]
+  },
+  {
+   "name": "J4 top-side access",
+   "why": "leave room to insert and remove J4",
+   "box": [
+    219.23,
+    48.68,
+    8.4,
+    230.77,
+    62.77,
+    45.0
+   ]
+  },
+  {
+   "name": "JP1 top-side access",
+   "why": "leave room to insert and remove JP1",
+   "box": [
+    209.23,
+    -0.85,
+    8.4,
+    220.77,
+    15.77,
+    45.0
+   ]
+  },
+  {
+   "name": "20 MX 1U keycap envelopes",
+   "why": "leave 1 mm clearance around standard 18 mm 1U keycaps",
+   "box": [
+    110.0,
+    5.8,
+    14.0,
+    187.15,
+    102.0,
+    32.0
+   ]
+  },
+  {
+   "name": "J1 barrel plug body and cable approach",
+   "why": "clear the right-hand side for the 5.5 mm barrel plug body and cable",
+   "box": [
+    223.0,
+    16.0,
+    1.0,
+    254.7,
+    32.9,
+    14.0
+   ]
+  },
+  {
+   "name": "SW21 pin",
+   "why": "a 2.4 mm pin reaches SW21 from outside",
+   "box": [
+    12.05,
+    161.55,
+    6.05,
+    14.45,
+    163.95,
+    40.0
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "name": "Together",
+   "text": "The device, closed.",
+   "parts": []
+  },
+  {
+   "name": "Step 2",
+   "text": "Lower the removable top shell over the assembled tray until its locating lip seats. The four driver wells remain open so the board screws can be checked after the shell is fitted.",
+   "parts": [
+    "top"
+   ]
+  },
+  {
+   "name": "Laid out",
+   "text": "Every part on one plane: what is printed lies as it prints.",
+   "parts": []
+  }
+ ],
+ "steps": [
+  {
+   "name": "Step 1",
+   "text": "Set the lower tray on the bench. Heat-set the four M3 inserts through the 4.6 mm access bores into the 4.0 mm post pockets, then lower the populated PCB onto the four support shoulders and align its mounting holes. Fit four M3 x 8 button-head screws through the PCB and into the inserts; tighten gently.",
+   "parts": [
+    "base",
+    "board_inserts H1",
+    "board_inserts H2",
+    "board_inserts H3",
+    "board_inserts H4",
+    "board_screws H1",
+    "board_screws H2",
+    "board_screws H3",
+    "board_screws H4",
+    "Aavid 523002B00000G 13.6 C/W TO-220 heatsink"
+   ],
+   "board": true,
+   "stage": 1
+  },
+  {
+   "name": "Step 2",
+   "text": "Lower the removable top shell over the assembled tray until its locating lip seats. The four driver wells remain open so the board screws can be checked after the shell is fitted.",
+   "parts": [
+    "top"
+   ],
+   "board": false,
+   "stage": 1
+  }
+ ],
+ "hardware": [
+  {
+   "id": "insert-m3x5.7",
+   "name": "M3 heat-set insert, 5.7 long",
+   "count": 4
+  },
+  {
+   "id": "screw-m3x8-button",
+   "name": "M3 \u00d7 8 button head screw (ISO 7380)",
+   "count": 4
+  }
+ ],
+ "plates": [
+  {
+   "file": "print/plate-1.3mf",
+   "parts": [
+    "base"
+   ]
+  },
+  {
+   "file": "print/plate-2.3mf",
+   "parts": [
+    "top"
+   ]
+  }
+ ],
+ "source": {
+  "board": "aabbb9731f09f333112d3d6bbeb38aaf2ebc8dd52990d4973101e5c5166cdd76",
+  "program": "2b2c58a97af60bec5510970acef091cc7aabb982322121591c4e4a5b3f3f95d2"
+ },
+ "checks": {
+  "passed": 36,
+  "failed": 0
+ }
+}

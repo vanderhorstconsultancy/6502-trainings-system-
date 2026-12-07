@@ -1,0 +1,305 @@
+{
+ "ok": true,
+ "findings": [
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "base: one closed solid, 245.8 x 205.8 x 14.1 mm as it prints, 127.2 cm3",
+   "names": [
+    "base"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "base: fits the printer's 256 x 256 x 256 mm",
+   "names": [
+    "base"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "base: its surface is one closed skin a slicer can fill",
+   "names": [
+    "base"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "top: one closed solid, 249.4 x 209.4 x 40.0 mm as it prints, 151.7 cm3",
+   "names": [
+    "top"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "top: fits the printer's 256 x 256 x 256 mm",
+   "names": [
+    "top"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "top: its surface is one closed skin a slicer can fill",
+   "names": [
+    "top"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "The parts",
+   "text": "every board part has a known height (135 solids)",
+   "names": []
+  },
+  {
+   "ok": true,
+   "group": "Nothing is inside anything else",
+   "text": "10 placed parts against 135 board solids: largest overlap 0.0000 mm3",
+   "names": []
+  },
+  {
+   "ok": true,
+   "group": "Nothing is inside anything else",
+   "text": "placed parts against each other (13 near pairs): largest overlap 0.0000 mm3",
+   "names": []
+  },
+  {
+   "ok": true,
+   "group": "Clearances (the smallest gaps, mm)",
+   "text": "no printed part is closer than 0.1 mm to a board part's courtyard (270 near pairs)",
+   "names": []
+  },
+  {
+   "ok": true,
+   "group": "Clearances (the smallest gaps, mm)",
+   "text": "the board rests on base",
+   "names": []
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "leave the AT28C256E ZIF lever accessible for EEPROM replacement",
+   "names": [
+    "EEPROM ZIF lever and service access"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS1 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS1 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS2 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS2 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS3 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS3 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS4 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS4 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS5 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS5 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS6 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS6 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS7 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS7 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "nothing covers DS8 display sight line's picture (13.10 x 19.45 mm)",
+   "names": [
+    "DS8 display sight line picture"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "leave room to insert and remove J3",
+   "names": [
+    "J3 top-side access"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "leave room to insert and remove J4",
+   "names": [
+    "J4 top-side access"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "leave room to insert and remove JP1",
+   "names": [
+    "JP1 top-side access"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "leave 1 mm clearance around standard 18 mm 1U keycaps",
+   "names": [
+    "20 MX 1U keycap envelopes"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "clear the right-hand side for the 5.5 mm barrel plug body and cable",
+   "names": [
+    "J1 barrel plug body and cable approach"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Things that must reach outside",
+   "text": "a 2.4 mm pin reaches SW21 from outside",
+   "names": [
+    "SW21 pin"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 heat-set insert, 5.7 long: each has its 4.0 mm hole, 5.7 deep",
+   "names": [
+    "board_inserts H1",
+    "board_inserts H2",
+    "board_inserts H3",
+    "board_inserts H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 heat-set insert, 5.7 long: each has plastic round it (100 % of a 1.2 mm wall)",
+   "names": [
+    "board_inserts H1",
+    "board_inserts H2",
+    "board_inserts H3",
+    "board_inserts H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 heat-set insert, 5.7 long: each can be pressed in",
+   "names": [
+    "board_inserts H1",
+    "board_inserts H2",
+    "board_inserts H3",
+    "board_inserts H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 \u00d7 8 button head screw (ISO 7380): each has a hole all along it",
+   "names": [
+    "board_screws H1",
+    "board_screws H2",
+    "board_screws H3",
+    "board_screws H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 \u00d7 8 button head screw (ISO 7380): each has 4.4 mm of thread in its board_inserts (at least 3.0)",
+   "names": [
+    "board_screws H1",
+    "board_screws H2",
+    "board_screws H3",
+    "board_screws H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 \u00d7 8 button head screw (ISO 7380): each sits with its head on its seat",
+   "names": [
+    "board_screws H1",
+    "board_screws H2",
+    "board_screws H3",
+    "board_screws H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "Screws, inserts, nuts",
+   "text": "4 x M3 \u00d7 8 button head screw (ISO 7380): each gets in from outside, with its driver",
+   "names": [
+    "board_screws H1",
+    "board_screws H2",
+    "board_screws H3",
+    "board_screws H4"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "It goes together",
+   "text": "step 1, base, board_inserts, board, board_screws: Set the lower tray on the bench. Heat-set the four M3 inserts through the 4.6 mm access bores into the 4.0 mm post pockets, then lower the populated PCB onto the four support shoulders and align its mounting holes. Fit four M3 x 8 button-head screws through the PCB and into the inserts; tighten gently.",
+   "names": [
+    "base",
+    "board_inserts",
+    "board",
+    "board_screws"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "It goes together",
+   "text": "step 2, top: goes in straight (it would come off towards the front). Lower the removable top shell over the assembled tray until its locating lip seats. The four driver wells remain open so the board screws can be checked after the shell is fitted.",
+   "names": [
+    "top"
+   ]
+  },
+  {
+   "ok": true,
+   "group": "It goes together",
+   "text": "every part has its step",
+   "names": []
+  }
+ ]
+}
