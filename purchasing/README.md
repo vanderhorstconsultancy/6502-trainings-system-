@@ -1,5 +1,12 @@
 # Rev P purchasing files
 
-The current 112-reference PCB BOM, inventory checklist, grouped Mouser search and preferred-supplier CSVs are stored directly in this folder. The workbook is compressed in the GitHub backup at `purchasing/6502_RevP_Order_and_Inventory.xlsx.xz.part000` (see `purchasing/reassemble_workbook.sh`).
+The current workbook and CSVs are generated from the active root KiCad 10 schematic and cross-checked against the root PCB. The current workbook backup is stored in two XZ parts as `6502_RevP_Order_and_Inventory_2026-12-07.xlsx.xz.part000` and `.part001`; reassemble with `reassemble_workbook_2026-12-07.sh` and verify against `SHA256_2026-12-07.txt`.
 
-The supplier lists are MPN/search lists, not live stock or price quotes. Confirm ownership, package, pin pitch, availability and price before ordering. The Aavid 523002B00000G heatsink requires a TO-220 mounting kit; the Aavid 4880G kit is listed as a candidate and must be checked for the grounded L7805 tab.
+- `Inventory_Checklist.csv` — owned items and items to source.
+- `Full_BOM_with_Sourcing.csv` — per-reference MPN, manufacturer, preferred supplier and ownership.
+- `Mouser_Order_Search.csv` — grouped MPN/search list; stock and price are not live-verified.
+- `Supplier_Order_List.csv` — grouped preferred-source order list.
+
+The user owns U1–U5 (CPU, SRAM, EEPROM, VIA, ACIA), Y1 1.8432 MHz oscillator, Y2 1.000 MHz oscillator and the 28-pin ZIF socket. R11 is the only purchase item without an exact MPN; select a 10 kΩ 1% axial THT resistor after checking body and lead pitch. Twenty MX2A-11NW switches remain provisional; confirm feel and keycap fit before buying. Four M3 x 5.7 mm inserts and four M3 x 8 mm button-head screws are required for the case.
+
+This is a sourcing list, not a live stock/price quote. The current JLCPCB pre-review reports 47/112 parts without LCSC/JLCPCB numbers; treat the PCB quote as bare-board fabrication, not turnkey assembly.
