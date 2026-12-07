@@ -20,7 +20,7 @@ C25,1,100nF local decoupling for U14,parts:CAP-TH_L3.6-W2.3-P2.50-D0.5,K104K10X7
 C26,1,100nF local decoupling for U15,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,K104K15X7RF5TH5V,Vishay,RS Components,736-8839P,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839,PLAN TO BUY / VERIFY,
 C27,1,100nF local decoupling for U16,parts:CAP-TH_L3.6-W2.3-P2.50-D0.5,K104K10X7RF5UL2,Vishay,LCSC / JLCPCB,C1620058,,PLAN TO BUY / VERIFY,
 C28,1,100nF local bypass for 1.8432MHz oscillator Y1,parts:CAP-TH_L3.6-W2.3-P2.50-D0.5,K104K10X7RF5UL2,Vishay,LCSC / JLCPCB,C1620058,,PLAN TO BUY / VERIFY,
-C29,1,3.3nF 50V C0G/NP0 THT high-frequency bypass,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,FA18C0G1H332JNU06,TDK,DigiKey,,https://product.tdk.com/en/search/capacitor/ceramic/lead-mlcc/info?part_no=FA18C0G1H332JNU06,PLAN TO BUY / VERIFY,
+C29,1,3.9nF 50V C0G/NP0 THT high-frequency bypass,parts:C_Disc_D5.0mm_W2.5mm_P2.50mm_Pad1p2,FA18C0G1H222JNU06,TDK,DigiKey,445-180461-1-ND,https://product.tdk.com/en/search/capacitor/ceramic/lead-mlcc/info?part_no=FA18C0G1H222JNU06,PLAN TO BUY / VERIFY,
 C30,1,100nF,parts:CAP-TH_L3.6-W2.3-P2.50-D0.5,K104K10X7RF5UL2,Vishay,LCSC / JLCPCB,C1620058,,PLAN TO BUY / VERIFY,
 C31,1,330nF 50V THT local 7805 input bypass,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,K334K20X7RF53H5,Vishay,,,,PLAN TO BUY / VERIFY,
 C32,1,100nF 50V THT local 7805 output bypass,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,K104K15X7RF5TH5V,Vishay,RS Components,736-8839P,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839,PLAN TO BUY / VERIFY,
