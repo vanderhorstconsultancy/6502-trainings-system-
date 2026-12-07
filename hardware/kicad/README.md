@@ -1,9 +1,5 @@
-# KiCad source backup
+# Rev P KiCad source
 
-The full KiCad 10 project is in the reconstructed release archive under releases/.
+The current editable KiCad PCB and schematic are stored under `hardware/kicad/source/` as XZ-compressed multipart files. Follow `hardware/kicad/source/README.md` or run `hardware/kicad/source/reassemble_sources.sh` from the repository root to reconstruct `board.kicad_pcb`, `board.kicad_sch` and `DESIGN.md`.
 
-After reconstructing and extracting the archive, open 04_design/board.kicad_pro in KiCad 10. The active files are board.kicad_pcb and board.kicad_sch, accompanied by the project-local fp-lib-table, sym-lib-table, parts.kicad_sym and parts.pretty library.
-
-The 7 December baseline uses the user's 1.000 MHz oscillator directly on 6502 PHI0. The separate 1.8432 MHz oscillator is divided by four to 460.8 kHz for the MC68B50 ACIA. Do not use historical 2 MHz / CPU divide-by-two notes.
-
-See REV_P_STATUS.md and the engineering audit for verification and open prototype risks.
+The project is an engineering candidate, not a manufacturing approval. Check `hardware/kicad/REV_P_STATUS.md` for DRC/ERC, PDN, thermal and physical validation status.

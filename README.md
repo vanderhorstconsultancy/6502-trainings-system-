@@ -1,6 +1,6 @@
 # 6502 Hexadecimal Trainer — Rev P engineering backup
 
-This repository is the versioned engineering backup for the integrated 6502 trainer. Current source, the latest ROM binary and Intel HEX, manufacturing notes, procurement CSVs and verification status are stored directly in this repository. The complete assembled engineering ZIP is also generated in the project workspace; its SHA-256 is recorded in `documentation/SHA256SUMS_2026-12-07.txt`.
+Versioned engineering backup for the integrated 6502 trainer. This repository now contains the current firmware source and ROM, procurement CSVs, status/audit notes, plus the current manufacturing, KiCad and enclosure files in compressed multipart form.
 
 ## Current design baseline
 - Single integrated 240 × 200 mm, two-layer through-hole PCB.
@@ -11,13 +11,16 @@ This repository is the versioned engineering backup for the integrated 6502 trai
 - EEPROM `/WE` is controlled by VIA PB7 with a 10 kΩ pull-up interlock.
 - ASA two-piece enclosure; 36/36 mechanical checks pass; Aavid 523002B00000G 13.6 °C/W heatsink envelope is included.
 
-## Firmware
-The BIOS, monitor, Microsoft BASIC build, SRAM-resident EEPROM updater and host serial flasher are included. The latest 32 KiB ROM SHA-256 is `7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026`. Six firmware regression tests and Intel HEX verification pass. The updater has been tested in simulation, not on a physical EEPROM.
+## Where the current files are
+- `firmware/`: BIOS, monitor, Microsoft BASIC, SRAM EEPROM updater, host serial flasher, regression tests, current 32 KiB ROM binary and Intel HEX.
+- `hardware/kicad/source/`: compressed current KiCad PCB, schematic and DESIGN note; see its README and reassembly script.
+- `manufacturing/`: current Gerber/drill ZIP split into 44 parts; see README and reassembly script.
+- `enclosure/`: current ASA base/top STL and STEP models in compressed parts; see README and reassembly script.
+- `purchasing/`: current PCB BOM, inventory checklist and supplier order CSVs.
+- `documentation/`: current status, release manifest and SHA-256 register.
 
-## Manufacturing and procurement
-- Current Gerber/drill package: `release/01_manufacturing/board-fab.zip`.
-- Current schematic, PCB, BOM, inventory checklist, supplier lists and workbook are in `release/`.
-- Enclosure STEP, STL and 3MF files are in `release/03_enclosure/`.
+## Firmware verification
+The latest 32 KiB ROM SHA-256 is `7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026`. Six firmware regression tests and Intel HEX verification pass. The SRAM updater has been tested in simulation: 512 CRC-checked pages, all 32,750 writable EEPROM bytes read back, PB7 write protection restored. Physical EEPROM timing is not yet verified.
 
 ## Release status — prototype only
-The board is **not approved for manufacture or production ordering**. The +5 V PDN peak at the MAX7219 remains above the target (2.52 Ω at 100 MHz vs 1.64 Ω). The thermal solver still flags the board under U10 at 111 °C under its 50 °C still-air assumptions. Physical first-article checks are still required for CPU/ACIA clocks, UART, keypad, display, EEPROM page-write timing and readback, 5 V ripple and regulator/case temperatures. Review the dated status and audit before ordering.
+The board is **not approved for manufacture or production ordering**. The +5 V PDN peak at the MAX7219 remains above target (2.52 Ω at 100 MHz vs 1.64 Ω). The thermal solver flags the board under U10 at 111 °C under its 50 °C still-air assumptions. Physical first-article checks are still required for CPU/ACIA clocks, UART, keypad, display, EEPROM page-write timing/readback, 5 V ripple and regulator/case temperatures. Review `hardware/kicad/REV_P_STATUS.md` before ordering.
