@@ -61,7 +61,7 @@ The active hardware uses Y2 1.000 MHz directly on CPU PHI0 and a separate Y1 1.8
 - Verified U5 register wiring and datasheet control bits. Corrected the historical `$1D` mistake: final BIOS writes `$03` master reset then `$15` (async `/16`, 8N1, interrupts disabled), yielding 57,600 baud from 921.6 kHz. `BIOS_API.md`, `HARDWARE_MAP.md`, `TERMINAL.md` and generated map now agree.
 - Moved BIOS error/pushback scratch away from Microsoft's `$0096` `CQSTAT` reservation: error `$9A`, pending `$9B`, RX byte `$9C`, TX scratch `$9D`.
 - Patched both Microsoft BASIC `ISCNTC` call sites to route Ctrl-C into the interpreter's native `STOPC`/BREAK path; added an integrated `LIST` Ctrl-C regression test.
-- Added monitor protection against false EEPROM deposits: addresses `$8012-$FFFF` now return `ROM`; RAM and I/O remain available. The py65 bus model now enforces U3 `/WE` tied high and the integrated CPU test attempts a machine-code write to ROM and verifies it is ignored.
+- Added monitor protection against false EEPROM deposits: addresses `$8012-$FFFF` now return `ROM`; RAM and I/O remain available. The py65 bus model enforces the actual PB7-controlled /WE interlock: reset/input/high inhibits writes, output-low permits writes. Ordinary monitor deposits remain blocked.
 - Expanded tests for IF/THEN, stored INPUT, GET, Ctrl-C, RAM `$7FFF`, ROM write protection, and FE/OVRN/PE receive errors. The VIA model also covers diode-isolated simultaneous key presses and MAX7219 16-bit register latching.
 - Reworked `package_rom.py` to derive memory-map ranges from the actual linker map, so monitor/BASIC end addresses and INIT cannot become stale. Added cross-platform Python build wrapper and Windows batch entry point.
 - Added `DATASHEET_AUDIT.md` and `PROGRAMMING.md`; updated BIOS, hardware, simulator and terminal instructions. Preserved Microsoft source, cc65 conversion source, converter/formatter and both MIT licence notices.
@@ -94,3 +94,16 @@ Next: the reproducible serial monitor/BASIC baseline is ready for software use. 
 - The authoritative PCB and schematic were not edited. Their current SHA-256 values remain recorded in the run notes: PCB `a5053a3b2d7037c890345d18c5709fe64931c9c0f0407c066017e97855658c43`; schematic `c4e0579fa063fff8a27f11770706ddd6bd51cddb0f5765e22704ea9adbf9db0f`.
 - Files changed in this pass: `firmware/src/bios.s`, `firmware/tests/test_bios_edgecases.py`, `firmware/docs/BIOS_API.md`, `firmware/docs/HARDWARE_MAP.md`, `firmware/docs/PROVENANCE.md`, `firmware/package_firmware.py`, `firmware/revp_firmware_simulator.zip`, regenerated `firmware/build/*`, `firmware/archive/bios_pre_puts_timeout_20261202.s`, and this progress log.
 - Baseline status: reproducible, software-tested serial monitor + Microsoft BASIC ROM is ready for the first hardware bench session. Not verified: real ACIA UART, oscillator and E timing, power rail under load, EEPROM programming/readback, reset waveform, and thermal behaviour. The keypad and MAX7219 have tested simulator models but no executable front-panel drivers in this baseline. The bench procedure is in `docs/PROGRAMMING.md`; do not treat emulator success as physical validation.
+
+
+## 7 December 2026 — SRAM EEPROM updater
+
+- Added a ROM bootstrap at $F140 that copies the 680-byte page engine from $F180 into SRAM at $4000 before any EEPROM write.
+- Added monitor command P. The page engine uses only SRAM code and local ACIA polling routines, so it can rewrite the BIOS, monitor and its own ROM image safely.
+- Added a 512-page serial protocol: big-endian page index, 64 data bytes and CRC-16/CCITT-FALSE. Page 0 requires the first 18 I/O-overlay bytes to remain $FF.
+- Added CE-controlled AT28C256 page writes using VIA PB7 as /WE, DDRA input mode and the same data byte on VIA ORA to make each CE-high latch pulse. PB7 is restored high and VIA directions restored on success or abort.
+- Added bounded DQ7 polling and full readback comparison of every writable byte before ACK.
+- Added host utility tools/flash_eeprom.py; it waits for the monitor prompt, sends P, transfers all pages and retries CRC NAKs.
+- End-to-end py65 test PASS: all 512 pages transferred; 32,750 writable EEPROM bytes accepted and read back; PB7 write protection restored; reset completed.
+- Host CRC test PASS against the standard 0x29B1 test vector.
+- Not physically verified: CE/WE/OE waveforms, tBLC/tWC timing, real EEPROM data polling, serial adapter compatibility and full-image bench readback still require the first assembled board.

@@ -21,4 +21,5 @@ SW19,1,Key STEP,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
 SW20,1,Key EXAM,SW_Cherry_MX_1.00u_PCB,No explicit ownership confirmation found
 "KEYCAPS 0-9,A-F,RESET,GO,STEP,EXAM",20,1u MX-compatible keycaps; custom legends may be required,Mechanical / case,Not shown as fitted PCB footprints; source from keyboard specialist and check case/plate fit
 H1-H4,4,"M3 x 8 mm screws, washers and M3 heat-set inserts",Enclosure hardware,Four case mounting points; buy compatible inserts/screws
-U10 heatsink,1,"MC33282 or compatible TO-220 clip-on heatsink, approx. 21 C/W",Thermal accessory,Specified in regulator/case model; verify actual heatsink fit and thermal rating
+U10 heatsink,1,"Aavid 523002B00000G TO-220 heatsink, 13.6 C/W, 25.4 x 12.7 x 29.97 mm",Thermal accessory,"Separate thermal accessory; confirm manufacturer mounting hardware, actual dimensions and local availability before purchase"
+U10 mounting kit,1,Aavid 4880G TO-220 mounting kit; confirm whether the insulating washer is required for the grounded L7805 tab,Thermal accessory,Required by the 5230 heatsink family for device attachment; verify kit contents and exact fit before ordering

@@ -53,10 +53,13 @@ def main():
          ROOT / "src" / "basic_stubs.s"])
     run([ca65, "-g", "-l", BUILD / "monitor.lst", "-o", BUILD / "monitor.o",
          ROOT / "src" / "monitor.s"])
+    run([ca65, "-g", "-l", BUILD / "eeprom_updater.lst", "-o", BUILD / "eeprom_updater.o",
+         ROOT / "src" / "eeprom_updater.s"])
     run([ld65, "-C", ROOT / "revp.cfg", "-m", BUILD / "revp.map",
          "-Ln", BUILD / "revp.lbl", "--dbgfile", BUILD / "revp.dbg",
          "-o", BUILD / "revp_rom_payload.bin", BUILD / "monitor.o",
-         BUILD / "msbasic.o", BUILD / "bios.o", BUILD / "basic_stubs.o"])
+         BUILD / "msbasic.o", BUILD / "bios.o", BUILD / "basic_stubs.o",
+         BUILD / "eeprom_updater.o"])
     run([sys.executable, ROOT / "tools" / "package_rom.py"])
     run([sys.executable, ROOT / "tools" / "bin_to_ihex.py"])
     run([sys.executable, ROOT / "tools" / "verify_ihex.py"])

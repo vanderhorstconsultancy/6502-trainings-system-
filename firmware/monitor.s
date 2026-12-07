@@ -14,6 +14,7 @@ MON_TMP   = $A8
 .export MONITOR
 .import BIOS_PUTC, BIOS_GETC, BIOS_PUTS
 .import INIT
+.import EEPROM_ENTRY
 
 .segment "MONITOR"
 MONITOR:
@@ -34,6 +35,8 @@ MON_PROMPT:
         BEQ MON_PROMPT
         CMP #'B'
         BEQ ENTER_BASIC
+        CMP #'P'
+        BEQ ENTER_PROGRAMMER
         CMP #'?'
         BEQ MON_HELP
         CMP #'H'
@@ -73,6 +76,9 @@ DOT_COMMAND:
 
 ENTER_BASIC:
         JMP INIT
+
+ENTER_PROGRAMMER:
+        JMP EEPROM_ENTRY
 
 RUN_ADDRESS:
         JMP (MON_ADDR)
@@ -343,6 +349,7 @@ HELP_TEXT:
         .byte "AAAA:DD... deposit bytes",13,10
         .byte "AAAA.R     run at address",13,10
         .byte "B          enter Microsoft BASIC",13,10
+        .byte "P          SRAM EEPROM programmer",13,10
         .byte "? or H     help",13,10,0
 ROM_TEXT:   .byte "ROM",0
 OK_TEXT:    .byte "OK",0

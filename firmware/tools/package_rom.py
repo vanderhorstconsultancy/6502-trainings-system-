@@ -41,8 +41,16 @@ bios_getc = segment("BIOS_GETC")
 bios_try = segment("BIOS_TRY_GETC")
 bios_break = segment("BIOS_CHECK_BREAK")
 bios_misc = segment("BIOS_MISC")
+eeprom_bootstrap = segment("EEPROM_BOOTSTRAP")
 basic_stubs = segment("BASIC_STUBS")
 vectors = segment("VECTORS")
+updater_load = key.get("__EEPROM_UPDATER_LOAD__")
+updater_run = key.get("__EEPROM_UPDATER_RUN__")
+updater_size = key.get("__EEPROM_UPDATER_SIZE__")
+if None in (updater_load, updater_run, updater_size):
+    raise SystemExit("EEPROM updater load/run/size symbols are missing")
+updater_load_end = updater_load + updater_size - 1
+updater_run_end = updater_run + updater_size - 1
 init_addr = key.get("INIT")
 if init_addr is None or not (basic_start <= init_addr <= basic_end):
     raise SystemExit("Microsoft BASIC INIT symbol is missing or outside CODE")
@@ -53,7 +61,7 @@ mem = [
     "CPU: Rockwell R65C02P3 at nominal 1.000 MHz; MC68B50 ACIA at 28,800 baud, 8N1.",
     "ACIA control sequence: $03 master reset, then $15 (async /16, 8 data bits, no parity, 1 stop, IRQs disabled).",
     "ROM image: 32,768 bytes; first $12 bytes are $FF because I/O overlays $8000-$8011.",
-    "Visible EEPROM: $8012-$FFFF = 32,750 bytes; U3 /WE is tied high on the PCB.",
+    "Visible EEPROM: $8012-$FFFF = 32,750 bytes; U3 /WE is controlled by VIA PB7 through EEPROM_WE_N and pulled high by R11.",
     "",
     "SRAM and zero page:",
     "  $0000-$008B  Microsoft BASIC zero-page workspace (140 bytes)",
@@ -69,10 +77,14 @@ mem = [
     "  $009D        BIOS I/O scratch / preserved accumulator",
     "  $009E-$009F  spare zero page",
     "  $00A0-$00A8  monitor parser workspace",
+    "  $00B0-$00C7  SRAM updater bootstrap/CRC/page-pointer scratch (used only during monitor P command)",
     "  $0100-$01FF  hardware stack; BASIC sets SP=$FB at INIT",
     "  $0200-$02FF  BASIC input buffer at $0200",
     "  $0300-$033F  monitor command line buffer",
-    "  $0400-$7FFF  BASIC program, variables, arrays and string heap; RAM probe stops at $8000",
+    "  $0400-$3FFF  BASIC program, variables, arrays and string heap",
+    f"  ${updater_run:04X}-${updater_run_end:04X}  SRAM-resident EEPROM page updater, copied from ROM at entry",
+    "  $4F00-$4F3F  64-byte page buffer for the serial updater",
+    "  $4F40-$7FFF  remaining BASIC program/variable/heap RAM; BASIC RAM probe stops at $8000",
     "",
     "Memory-mapped I/O (EEPROM hidden at these addresses):",
     "  $8000-$800F  W65C22 VIA",
@@ -91,11 +103,14 @@ mem = [
     f"  ${bios_try[0]:04X}-${bios_try[1]:04X}  BIOS_TRY_GETC",
     f"  ${bios_break[0]:04X}-${bios_break[1]:04X}  BIOS_CHECK_BREAK (also BASIC ISCNTC vector)",
     f"  ${bios_misc[0]:04X}-${bios_misc[1]:04X}  BIOS_PUTS, BIOS_STATUS, NMI/IRQ RTI stubs",
+    f"  ${eeprom_bootstrap[0]:04X}-${eeprom_bootstrap[1]:04X}  EEPROM updater copy-to-SRAM bootstrap (monitor P command)",
+    f"  ${updater_load:04X}-${updater_load_end:04X}  EEPROM updater image; copied to ${updater_run:04X}",
     f"  ${basic_stubs[0]:04X}-${basic_stubs[1]:04X}  BASIC GET serial input and CLOSE ALL no-op",
     f"  ${vectors[0]:04X}-${vectors[1]:04X}  NMI, RESET, IRQ vectors",
     f"",
     f"Microsoft BASIC cold-start INIT entry: ${init_addr:04X}; monitor command B jumps through the linked INIT symbol.",
-    "EEPROM writes are disabled by the board (/WE tied high); monitor rejects deposits at $8012 and above.",
+    "EEPROM /WE is pulled high by R11 and controlled by VIA PB7; monitor rejects ordinary deposits at $8012 and above.",
+    "Monitor command P copies the updater from ROM to SRAM before programming. It receives 512 CRC-16 page packets, writes the AT28C256 in 64-byte pages, polls DQ7 and reads every writable byte back.",
     "",
     "Linker map:",
     map_text,

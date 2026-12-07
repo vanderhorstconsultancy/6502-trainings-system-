@@ -39,7 +39,7 @@ python3 firmware/sim/run_revp.py
 - Build manifest: `firmware/build/build_manifest.txt`.
 - Portable source/test package: `firmware/revp_firmware_simulator.zip` (recreate with `python3 firmware/package_firmware.py`).
 
-The first 18 ROM bytes are `$FF` because `$8000-$8011` are I/O overlays. The EEPROM `/WE` pin is tied high on the PCB; see `docs/PROGRAMMING.md` before programming U3.
+The first 18 ROM bytes are erased because the I/O decoder overlays those addresses. EEPROM write-enable is controlled by VIA PB7 through a 10 kΩ pull-up interlock. The monitor rejects ordinary ROM deposits; command P launches the SRAM-resident page updater. See the programming guide before using it.
 
 ## Monitor commands
 

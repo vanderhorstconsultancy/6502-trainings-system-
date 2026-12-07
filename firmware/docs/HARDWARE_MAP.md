@@ -46,7 +46,7 @@ U4 is the W65C22 VIA at `$8000-$800F`:
 - PB0-PB3 read keypad columns `KEY_COL0..KEY_COL3`; RP1-RP4 provide 10 kΩ pull-ups.
 - Each of the 20 matrix keys has a 1N4148 diode, oriented from the pulled-up column toward the selected low row to isolate simultaneous key presses.
 - PB4 -> MAX7219 DIN, PB5 -> MAX7219 CLK, PB6 -> MAX7219 LOAD.
-- PB7 (U4 pin 17) drives U3 `/WE` (pin 27), active low; R11=10 kΩ pull-up to +5 V is fitted. PCB routing and DRC validation are in progress.
+- PB7 (U4 pin 17) drives U3 /WE (pin 27), active low; R11=10 kΩ pull-up to +5 V is fitted. PB7 is high-impedance during reset, so writes are inhibited by default. Monitor command P copies the page updater into SRAM before enabling PB7 writes.
 - U6 is the MAX7219; its DIN/CLK/LOAD serial interface is modelled as 16-bit, MSB-first shift data latched on LOAD rising.
 
 The simulator contains a register-level VIA/keypad/MAX7219 model and tests the pin assignments, diode-isolated row scan and MAX7219 register writes. The current executable monitor/BASIC console remains serial-only; keypad and display drivers are a later firmware feature, not silently claimed as implemented.

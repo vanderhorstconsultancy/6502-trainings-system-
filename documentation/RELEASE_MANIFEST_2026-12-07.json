@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-07",
+  "status": "engineering candidate; not approved for fabrication",
+  "archive_sha256": "ff5cfa32ee1e4643fc5d9ce2a759b1648cbb50691705782eac0d5f0a2eb62376",
+  "firmware_sha256": "7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026",
+  "enclosure_checks": "36/36 pass",
+  "pcb_drc": "0 unconnected pads; 21 local footprint-library warnings; zero copper/clearance/short errors",
+  "schematic_erc": "22 local footprint-library warnings; no functional ERC errors reported",
+  "open_items": [
+    "+5 V PDN peak at MAX7219: 2.52 ohm at 100 MHz vs 1.64 ohm target",
+    "7805 thermal solver warning at U10 under 50 C still-air assumptions",
+    "physical first-article verification",
+    "verify Aavid 4880G mounting kit and isolation arrangement"
+  ],
+  "files": [
+    {
+      "path": "release/01_manufacturing/6502_RevP_Order_and_Inventory.xlsx",
+      "bytes": 26010,
+      "sha256": "63a410863150a2826670e63bc767a78ec30fb03c3d68b091f77389528e5cf7eb"
+    },
+    {
+      "path": "release/01_manufacturing/BOM_from_current_PCB.csv",
+      "bytes": 19734,
+      "sha256": "f8666be41d32ee37d86140fdfae3bfc5c5afb820bc449c90beb178985ef0a85a"
+    },
+    {
+      "path": "release/01_manufacturing/Full_BOM_with_Sourcing.csv",
+      "bytes": 19734,
+      "sha256": "f8666be41d32ee37d86140fdfae3bfc5c5afb820bc449c90beb178985ef0a85a"
+    },
+    {
+      "path": "release/01_manufacturing/GERBER_DOWNLOAD.txt",
+      "bytes": 873,
+      "sha256": "e9777719c1b3022b1a34318c557074df2dc37d6c32aaa1d8ad18c5ba94a4611e"
+    },
+    {
+      "path": "release/01_manufacturing/GERBER_DRILL_README.md",
+      "bytes": 658,
+      "sha256": "cc92c600ef32db7d20cc708770e0ae9184169d9062ce6c9066d35617b9f542c4"
+    },
+    {
+      "path": "release/01_manufacturing/Inventory_Checklist.csv",
+      "bytes": 12468,
+      "sha256": "4d9c7b68e93d47b9f850a4d99f256d61b8376b2d8ee10bff65c0ce3ca5cd2103"
+    },
+    {
+      "path": "release/01_manufacturing/Mouser_Order_Search.csv",
+      "bytes": 8850,
+      "sha256": "5c849cff8af0f66a5822950cb56dcd2333cca49a9119e20e1fa87506bbb7381a"
+    },
+    {
+      "path": "release/01_manufacturing/Other_Suppliers_Order.csv",
+      "bytes": 2232,
+      "sha256": "84cc1bf89a02bbb458ad15f54d113dea40603171add10c337dcd41cf8e2dea43"
+    },
+    {
+      "path": "release/01_manufacturing/Supplier_Order_List.csv",
+      "bytes": 8700,
+      "sha256": "518beab3ec5c82571074a29fb8d55d1bf0f5daff96adfdd4240f39a70596feda"
+    },
+    {
+      "path": "release/01_manufacturing/board-fab.zip",
+      "bytes": 864143,
+      "sha256": "2e71ba3a9e0a4b22599f0e436f2e132fe1e380bc539813a0db1e3534799be39d"
+    },
+    {
+      "path": "release/02_firmware/README.md",
+      "bytes": 3308,
+      "sha256": "aac16e8eef600f8c418e472f826db8516f49285a1ac878022184a0d8f287b825"
+    },
+    {
+      "path": "release/02_firmware/build/basic_stubs.lst",
+      "bytes": 725,
+      "sha256": "6782b891340422a466e81f6d90363d55a733147ac99b6e9097653ebb4180d192"
+    },
+    {
+      "path": "release/02_firmware/build/bios.lst",
+      "bytes": 10870,
+      "sha256": "cbffe20dea373b83270acbc5f6c202d640ba492a7d2b2204f66d98f203f1c8bc"
+    },
+    {
+      "path": "release/02_firmware/build/build_manifest.txt",
+      "bytes": 470,
+      "sha256": "c05d45b7cb1a78ebb44668270f655c93da40c31e5e92c2764ba9d96af8cb7dc5"
+    },
+    {
+      "path": "release/02_firmware/build/eeprom_updater.lst",
+      "bytes": 18834,
+      "sha256": "fadfe32aa88d0024f9945e1ad7393062bab21eb7720d504b7f562ec2b1931ed8"
+    },
+    {
+      "path": "release/02_firmware/build/memory_map.txt",
+      "bytes": 32126,
+      "sha256": "6e368531dce1198999465e36d21faa741ea7276abfe5eb77fdab795dfacf5280"
+    },
+    {
+      "path": "release/02_firmware/build/monitor.lst",
+      "bytes": 16358,
+      "sha256": "eaed6b49f4231847361e4e5637f817b56ff6d07efd470e3742b87fdf0d3ea695"
+    },
+    {
+      "path": "release/02_firmware/build/msbasic.lst",
+      "bytes": 350317,
+      "sha256": "51dfa5104383868106ad03cdab5a78bdcf2948e5c76090f351aed357d872011f"
+    },
+    {
+      "path": "release/02_firmware/build/revp.dbg",
+      "bytes": 555384,
+      "sha256": "f0375a093decd0b32bd66c4ca3e24865c37787a1312fb3d5c662162259d7205b"
+    },
+    {
+      "path": "release/02_firmware/build/revp.lbl",
+      "bytes": 17412,
+      "sha256": "60be0cd81c101dadf0942769e5e15d01b3924318580bb413d1e906a7fd487f78"
+    },
+    {
+      "path": "release/02_firmware/build/revp.map",
+      "bytes": 3930,
+      "sha256": "9d668d42068ec8ed17aab5960d682e18cea74439e00decd2ed64cb6e499d5540"
+    },
+    {
+      "path": "release/02_firmware/build/revp_ms_basic.bin",
+      "bytes": 32768,
+      "sha256": "7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026"
+    },
+    {
+      "path": "release/02_firmware/build/revp_ms_basic.sha256",
+      "bytes": 84,
+      "sha256": "0e5cf99e79ef4eb6425619e369c7226f405d98676f430faceda15497ad810d1b"
+    },
+    {
+      "path": "release/02_firmware/build/revp_ms_basic_8000.hex",
+      "bytes": 90124,
+      "sha256": "dd563421e4e2b3857c9bbd7d290de1b2ff7042a403d22c983891c8814c329218"
+    },
+    {
+      "path": "release/02_firmware/build/revp_rom_payload.bin",
+      "bytes": 32750,
+      "sha256": "fdc3e2d1e3a461f1a77a261a8d375de044b83be6e2b7fc4101084020944b8bb4"
+    },
+    {
+      "path": "release/02_firmware/build_revp.py",
+      "bytes": 269,
+      "sha256": "5b2a04e4c1c44412ce492a1f4f86caefd4e56ac710e08b1ca912deaf3a3bdd08"
+    },
+    {
+      "path": "release/02_firmware/build_rom.bat",
+      "bytes": 165,
+      "sha256": "f8218b84df6cefb85061f2433e887bbad64b79b3509619d82dbfcc4b759e6dcb"
+    },
+    {
+      "path": "release/02_firmware/build_rom.py",
+      "bytes": 2622,
+      "sha256": "063c14d7a3a5f9675883e330bdb2a0c03ab824bcd400ada053bd826b6cfc6370"
+    },
+    {
+      "path": "release/02_firmware/build_rom.sh",
+      "bytes": 60,
+      "sha256": "0a8b2d70e28c6baf413a303fc9def91dee654fb285d6e54a0a85c2bd5bd7b88c"
+    },
+    {
+      "path": "release/02_firmware/docs/BIOS_API.md",
+      "bytes": 4368,
+      "sha256": "6f80e7d16429c1d60900989a19dee735501cb513fde58fe3f49dd0e02c4f166e"
+    },
+    {
+      "path": "release/02_firmware/docs/DATASHEET_AUDIT.md",
+      "bytes": 2055,
+      "sha256": "18cb62cf284e86975f540e4f10306e69039d74040b6f5636bd51bdce62953194"
+    },
+    {
+      "path": "release/02_firmware/docs/HARDWARE_MAP.md",
+      "bytes": 5281,
+      "sha256": "56ea18c146a843103512eb29ffbc5f15f8b9cc399d5d32c8d0ceaa20986076bf"
+    },
+    {
+      "path": "release/02_firmware/docs/PROGRAMMING.md",
+      "bytes": 6915,
+      "sha256": "bc297a68a5fe7d8959343adc848a077a8af70797d6359e75fa400976b6943c16"
+    },
+    {
+      "path": "release/02_firmware/docs/PROGRESS.md",
+      "bytes": 17218,
+      "sha256": "5c1bc0d0092e1acc418e48061aba430327dd165b5f3054bd59db1dc29c2ac622"
+    },
+    {
+      "path": "release/02_firmware/docs/PROVENANCE.md",
+      "bytes": 4212,
+      "sha256": "9c2748d4adad33440bf494f8e30d48d9f3d7e810222f6c2d1f689ab7797e23d7"
+    },
+    {
+      "path": "release/02_firmware/docs/SIMULATOR.md",
+      "bytes": 3715,
+      "sha256": "e5496704ac715214e923b5b995e16f983083b8715aed7b467984a1f82c5a3aa0"
+    },
+    {
+      "path": "release/02_firmware/docs/TERMINAL.md",
+      "bytes": 2524,
+      "sha256": "4bc02393c754043953c92f9b209b4c7d02f59a84ce62c644a115a83f224c5f88"
+    },
+    {
+      "path": "release/02_firmware/package_firmware.py",
+      "bytes": 2199,
+      "sha256": "e268937e86b017a0a49b4cfb65225bc9b95c35bf4e41adffa786f8f643606e1c"
+    },
+    {
+      "path": "release/02_firmware/prepare_msbasic.py",
+      "bytes": 3658,
+      "sha256": "aa8d728c1119963459343ef09a99e5fc38b1c83b0f294c28500026ad9fd5a989"
+    },
+    {
+      "path": "release/02_firmware/revp.cfg",
+      "bytes": 1002,
+      "sha256": "2aefaf6567989e83a9a3718134861c31a4824dddcb0e4db693c4ca730ffedd02"
+    },
+    {
+      "path": "release/02_firmware/revp_firmware_simulator.zip",
+      "bytes": 660536,
+      "sha256": "d2ab1e679c73344947ecceb8cc3bc6e1da446fd39fc358630379cfb2184c1632"
+    },
+    {
+      "path": "release/02_firmware/revp_ms_basic.bin",
+      "bytes": 32768,
+      "sha256": "7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026"
+    },
+    {
+      "path": "release/02_firmware/revp_ms_basic.sha256",
+      "bytes": 84,
+      "sha256": "0e5cf99e79ef4eb6425619e369c7226f405d98676f430faceda15497ad810d1b"
+    },
+    {
+      "path": "release/02_firmware/revp_ms_basic_8000.hex",
+      "bytes": 90124,
+      "sha256": "dd563421e4e2b3857c9bbd7d290de1b2ff7042a403d22c983891c8814c329218"
+    },
+    {
+      "path": "release/02_firmware/src/basic_stubs.s",
+      "bytes": 344,
+      "sha256": "15c7fc61a63a9e7cd83839efbc84e9b4b9e5aa4a0d152af755ae550faa2f16a4"
+    },
+    {
+      "path": "release/02_firmware/src/bios.s",
+      "bytes": 5079,
+      "sha256": "7239ef067d940b5a4001821c5b0515653a0a68588881c6bb54d0da7abee093c3"
+    },
+    {
+      "path": "release/02_firmware/src/eeprom_updater.s",
+      "bytes": 8982,
+      "sha256": "dc7f2635e2ede958543c9a009a718c44938e2cb12416b038fd5827fcc2e16fc2"
+    },
+    {
+      "path": "release/02_firmware/src/monitor.s",
+      "bytes": 7159,
+      "sha256": "31ff82747a2545ba5a7c3678bb062108d7fec95fec962df8fb361941c8bc64c0"
+    },
+    {
+      "path": "release/02_firmware/src/msbasic_revp.s",
+      "bytes": 207321,
+      "sha256": "e1db6e40bcf3be923d0e8eb9be52ae3f89b32dec2e3003a1acee3aaf99f1b77a"
+    },
+    {
+      "path": "release/02_firmware/tests/test_bios.py",
+      "bytes": 327,
+      "sha256": "35f0c5d1d2a4f6c906140d1e6141e54cbe5578b72f88ccf8e944186d0e7e6204"
+    },
+    {
+      "path": "release/02_firmware/tests/test_bios_edgecases.py",
+      "bytes": 4779,
+      "sha256": "883d66aa331a7eb81c9a2cec850ee90ebcf76beff95fb7f9494ed3f4ab8778ee"
+    },
+    {
+      "path": "release/02_firmware/tests/test_eeprom_updater.py",
+      "bytes": 2661,
+      "sha256": "e1e72785197401aec23f2e0cfffa4459fec5790c5134d7409ba72ab1c8177a8b"
+    },
+    {
+      "path": "release/02_firmware/tests/test_flash_protocol.py",
+      "bytes": 678,
+      "sha256": "2baf34f7a6ec50ea953483aae3ba6b067b70b26acec4bce0960842acf86edf7e"
+    },
+    {
+      "path": "release/02_firmware/tests/test_io_peripherals.py",
+      "bytes": 2751,
+      "sha256": "e4c1d70c83f48ba3dc6b3831987a850c1117a661903b7a26e133cf4eb627d89f"
+    },
+    {
+      "path": "release/02_firmware/tests/test_revp_rom.py",
+      "bytes": 6360,
+      "sha256": "100e5d7c13e0ef78472475dfeae2e543297a86fe478f9d3fe0947f7be2fca34c"
+    },
+    {
+      "path": "release/02_firmware/tools/bin_to_ihex.py",
+      "bytes": 893,
+      "sha256": "0505be93b5d0dfbf087e03e2d30535ebf8b18208388ed4d18a71a8c7c261bad7"
+    },
+    {
+      "path": "release/02_firmware/tools/build_cc65.sh",
+      "bytes": 154,
+      "sha256": "c0f77fed9467af8d2a267e08a422e13122998845cf8e58f839d5f667d4be505d"
+    },
+    {
+      "path": "release/02_firmware/tools/flash_eeprom.py",
+      "bytes": 4355,
+      "sha256": "b3c637bfa571e48bfea81695572aeafbe100c40c2c58953a4d145da7354c6834"
+    },
+    {
+      "path": "release/02_firmware/tools/package_rom.py",
+      "bytes": 7152,
+      "sha256": "f9715e9d49211af37e9bda8b7c56d062472b7573ad150a12e47ce34ea23a92f7"
+    },
+    {
+      "path": "release/02_firmware/tools/verify_ihex.py",
+      "bytes": 1296,
+      "sha256": "f999ba0c03e08ac2841f83e8d06072f2548fd7cb60d2b2b859ace5433e60ee2e"
+    },
+    {
+      "path": "release/03_enclosure/PRINT_NOTES_reference.md",
+      "bytes": 2341,
+      "sha256": "589557a9e2b5e24dc90b88c1d6430982a28f2e92afe002d27c0533d545ca36f1"
+    },
+    {
+      "path": "release/03_enclosure/base.step",
+      "bytes": 268982,
+      "sha256": "92b88f314f630d45c1da597759742d0dd1e73b1020d280d8593ed50e415f2de9"
+    },
+    {
+      "path": "release/03_enclosure/base.stl",
+      "bytes": 364884,
+      "sha256": "650b0f1c658286a04241f45b19c0d91b319be119d20cebdb69799f773413f108"
+    },
+    {
+      "path": "release/03_enclosure/build.json",
+      "bytes": 4292,
+      "sha256": "776976888596129f43099a39d6bda7743c72644ee4506530c009e0e1edcb3622"
+    },
+    {
+      "path": "release/03_enclosure/enclosure.py",
+      "bytes": 13277,
+      "sha256": "37e7384399405f989f8d5ea87c030f5b423da9f819b654d0bacd489682156860"
+    },
+    {
+      "path": "release/03_enclosure/manifest.json",
+      "bytes": 14625,
+      "sha256": "0015569b5511523b3b35d39e338ce95a6a7a431f1379131b9833b3f8a640f01f"
+    },
+    {
+      "path": "release/03_enclosure/plate-1.3mf",
+      "bytes": 68432,
+      "sha256": "e8be8f016180ea7e25c875c78612ef1f035686bd31f135cc0def2ff657c03c05"
+    },
+    {
+      "path": "release/03_enclosure/plate-2.3mf",
+      "bytes": 50803,
+      "sha256": "20210caae0763e8054546f37250c96655719a1cd94262600efdaebd7db51c905"
+    },
+    {
+      "path": "release/03_enclosure/print/base.stl",
+      "bytes": 364884,
+      "sha256": "650b0f1c658286a04241f45b19c0d91b319be119d20cebdb69799f773413f108"
+    },
+    {
+      "path": "release/03_enclosure/print/plate-1.3mf",
+      "bytes": 68432,
+      "sha256": "e8be8f016180ea7e25c875c78612ef1f035686bd31f135cc0def2ff657c03c05"
+    },
+    {
+      "path": "release/03_enclosure/print/plate-2.3mf",
+      "bytes": 50805,
+      "sha256": "fc7a38dca740f0511e4af25204472cdd94333c36f35c8e7522ae881c25035979"
+    },
+    {
+      "path": "release/03_enclosure/print/top.stl",
+      "bytes": 253084,
+      "sha256": "c26efda9743b84db4a14de0087f9b490bcd1322937a1529b8340db7c2d35c862"
+    },
+    {
+      "path": "release/03_enclosure/report.json",
+      "bytes": 7468,
+      "sha256": "504863ce128dc8b3683ed3e12e44eab78c5aa50619f8b684feadc69d2229d973"
+    },
+    {
+      "path": "release/03_enclosure/top.step",
+      "bytes": 482778,
+      "sha256": "62e94aa4ad1c7102503c83f007fa543ddd2a2613bad4f8ff5d34dd5da0d3b2dd"
+    },
+    {
+      "path": "release/03_enclosure/top.stl",
+      "bytes": 252884,
+      "sha256": "d08a948dae8c5658b4c2f8acb2f369ec11995eed75eb4b95ba10735803a13347"
+    },
+    {
+      "path": "release/04_design/6502_RevP_Schematic.pdf",
+      "bytes": 497339,
+      "sha256": "ba5f838319bb8d3734f1405f2509d69bbaf41e24624220bb0875525e5e58fdd1"
+    },
+    {
+      "path": "release/04_design/DESIGN.md",
+      "bytes": 56966,
+      "sha256": "aceb01295133828f129ba5754e2c79c852604f7f63ea4e6070b6bd99d9ef6f9c"
+    },
+    {
+      "path": "release/04_design/REV_P_STATUS.md",
+      "bytes": 3115,
+      "sha256": "018c460e0e69d380b6aa00bbe279c01268258664d8ecaa9e010b810845f5a73a"
+    },
+    {
+      "path": "release/04_design/board.kicad_pcb",
+      "bytes": 4274666,
+      "sha256": "2a8f25c6f959685362d5cc34a8e766e3950b49e48b506a180a5a4a83d4c66207"
+    },
+    {
+      "path": "release/04_design/board.kicad_pro",
+      "bytes": 17355,
+      "sha256": "75b1bff0f4d9a59e61087b37a990a66a9bd99e8a021419c24d57ac3fba83dc3e"
+    },
+    {
+      "path": "release/04_design/board.kicad_sch",
+      "bytes": 667562,
+      "sha256": "4068963b0975245a91b610cb8badcaaa74766acdf48b5cce5b86053db4676723"
+    },
+    {
+      "path": "release/04_design/fp-lib-table",
+      "bytes": 25357,
+      "sha256": "d1d5772136ac3766fd640977673ffece36ad06d3fbebd497cbd9832581e4a0a0"
+    },
+    {
+      "path": "release/04_design/parts.kicad_sym",
+      "bytes": 57860,
+      "sha256": "d69c9a4dfddd4615e00d4b6c6c404c9543f0259db69baddb2eb21835997d1f1f"
+    },
+    {
+      "path": "release/04_design/parts.pretty/BarrelJack_Pin2mm_PJ-102A.kicad_mod",
+      "bytes": 11958,
+      "sha256": "15c4bd3bd3df1dafc90da6f7802a0eaf1d564fc4c8c05d44b95689c01035547a"
+    },
+    {
+      "path": "release/04_design/parts.pretty/CAP-TH_L3.6-W2.3-P2.50-D0.5.kicad_mod",
+      "bytes": 4031,
+      "sha256": "95efc1eec6c3ccfbf88107c5b1f2ebd0d14ff1d8ea6656da2278e1dde196c70c"
+    },
+    {
+      "path": "release/04_design/parts.pretty/Crystal_SMD_5032-4Pin_5.0x3.2mm.kicad_mod",
+      "bytes": 2615,
+      "sha256": "9478b2f1d28884a0db292764be0fced194f8265cd75b67022fd3fa500e782f2d"
+    },
+    {
+      "path": "release/04_design/parts.pretty/Crystal_SMD_7050-4Pin_7.0x5.0mm.kicad_mod",
+      "bytes": 2620,
+      "sha256": "380bd790fa4ef0c001da9032709f295a994eebf22ed1c9ed2448d5040e7a3e8e"
+    },
+    {
+      "path": "release/04_design/parts.pretty/DIP-24_W7.62mm_Socket.kicad_mod",
+      "bytes": 5608,
+      "sha256": "772a3e156e9177926c15e95c78b99bf9da4cb73c711d4b7c8c0a414db4a6861d"
+    },
+    {
+      "path": "release/04_design/parts.pretty/FUSE-TH_L10.2-W3.0-P5.10-D0.8-S1.20.kicad_mod",
+      "bytes": 2613,
+      "sha256": "25533fdc03cc6eb2a66c50603907e0eaaf637ca7b2032276d994a3adab9eb4eb"
+    },
+    {
+      "path": "release/04_design/parts.pretty/FUSE-TH_L11.0-W3.0-P5.1-D0.5.kicad_mod",
+      "bytes": 3171,
+      "sha256": "b705aa2f2accf2cf4b1791769876cc20e067176ce27a4b47c310b6156535796e"
+    },
+    {
+      "path": "release/04_design/parts.pretty/FUSE-TH_L12.8-W3.0-P5.80-D1.2-S2.20.kicad_mod",
+      "bytes": 3221,
+      "sha256": "986303d4f70fc9613fff928469686608f27f1a2f65cfe5660e0682d33a8be59a"
+    },
+    {
+      "path": "release/04_design/parts.pretty/Fuse_1812_4532Metric.kicad_mod",
+      "bytes": 1489,
+      "sha256": "b5dbe1226ce5dac70caa2bc9aebcf70331bf306a6e0e61deb2f8f839353e766e"
+    },
+    {
+      "path": "release/04_design/parts.pretty/IND-TH_BD7.5-P3.00-D0.6.kicad_mod",
+      "bytes": 1759,
+      "sha256": "46e3c85e1b565bcfeba3847352c91688fd2579453227e2510ffeaf03411e8e0c"
+    },
+    {
+      "path": "release/04_design/parts.pretty/PB_OMRON_B3F-1000.kicad_mod",
+      "bytes": 4498,
+      "sha256": "35fe4485c118e021ed95b3c81a167afbe6faeaf2e90e693360dc36215aafdbd3"
+    },
+    {
+      "path": "release/04_design/parts.pretty/SC56-11EWA_THT.kicad_mod",
+      "bytes": 2025,
+      "sha256": "bd796ace95628580bcc1f1ef28a9ebe5db14b986a4713074a8164e0b5ccac157"
+    },
+    {
+      "path": "release/04_design/parts.pretty/SC56-11EWA_THT.kicad_mod.pre_3d_model",
+      "bytes": 1889,
+      "sha256": "23b8b2b00e2d1ae563befa61858c11664023ecbc9fbfbf225f4e69cd39d54ad9"
+    },
+    {
+      "path": "release/04_design/parts.pretty/SW-TH_500ASSP1M6QE.kicad_mod",
+      "bytes": 4463,
+      "sha256": "60ffc63d3a79cc369dc4a8f6b2d308bfa5fa2b6b4d3334651122af9937f70a3b"
+    },
+    {
+      "path": "release/04_design/parts.pretty/TO-220-v.kicad_mod",
+      "bytes": 2084,
+      "sha256": "93b33670abde415246c7d9c4bd80c4d617b6c9c0c064fc685ad67ec46c4b5a9c"
+    },
+    {
+      "path": "release/04_design/parts.pretty/TO-263-5_TabPin3.kicad_mod",
+      "bytes": 4853,
+      "sha256": "491bd17664c94cb124f878036445af4a9a53e82a555c9a2fe77d0162a65ffe82"
+    },
+    {
+      "path": "release/04_design/parts.pretty/ZIF28_DIP600.kicad_mod",
+      "bytes": 6671,
+      "sha256": "97bad967c32edbf17c711d6fcd2d3cf39975094a48330588ba9b58ab8e0df681"
+    },
+    {
+      "path": "release/04_design/sym-lib-table",
+      "bytes": 34041,
+      "sha256": "56736e7c5bc33f79f8dc7a7cffaa2c51152a649beb3e4553c0a38488432ed5e1"
+    },
+    {
+      "path": "release/05_purchasing/6502_RevP_Order_and_Inventory.xlsx",
+      "bytes": 26151,
+      "sha256": "c7397dba1bceb41a9042c7e82e65b13184e3e41de20f99fb8daf1041f8c804aa"
+    },
+    {
+      "path": "release/05_purchasing/Full_BOM_with_Sourcing.csv",
+      "bytes": 19734,
+      "sha256": "f8666be41d32ee37d86140fdfae3bfc5c5afb820bc449c90beb178985ef0a85a"
+    },
+    {
+      "path": "release/05_purchasing/Inventory_Checklist.csv",
+      "bytes": 12468,
+      "sha256": "4d9c7b68e93d47b9f850a4d99f256d61b8376b2d8ee10bff65c0ce3ca5cd2103"
+    },
+    {
+      "path": "release/05_purchasing/Mouser_Order_Search.csv",
+      "bytes": 8850,
+      "sha256": "5c849cff8af0f66a5822950cb56dcd2333cca49a9119e20e1fa87506bbb7381a"
+    },
+    {
+      "path": "release/05_purchasing/Other_Suppliers_Order.csv",
+      "bytes": 2490,
+      "sha256": "09ee12b7013763e9cbf94a3dc79565f938de11decf544d5310f67b0ab773f7f2"
+    },
+    {
+      "path": "release/05_purchasing/Supplier_Order_List.csv",
+      "bytes": 8700,
+      "sha256": "518beab3ec5c82571074a29fb8d55d1bf0f5daff96adfdd4240f39a70596feda"
+    },
+    {
+      "path": "release/06_assembly/ASSEMBLY_CHECKLIST.md",
+      "bytes": 3408,
+      "sha256": "75de79889f63fce7dc9157a2f93efcc28f0e6a42b095e05299cc5ef70bf36307"
+    },
+    {
+      "path": "release/07_reports/PCB_DRC_2026-12-07.rpt",
+      "bytes": 4113,
+      "sha256": "631b78482c153fe7837a064a3e2f5e2c27f20aa67645272e002f59a4c01b41b5"
+    },
+    {
+      "path": "release/07_reports/REV_P_AUDIT_2026-12-07.md",
+      "bytes": 8003,
+      "sha256": "dfd5e79cd4e22e9d58a574cf1c487d1791708e9aa00dfd8f25bf35bc6550ad15"
+    },
+    {
+      "path": "release/07_reports/REV_P_POWER_ESTIMATE_2026-12-07.txt",
+      "bytes": 1286,
+      "sha256": "2a925e93c6ed991e292c0761655815297bbd19e2d2f7d92746f71074c9b56b61"
+    },
+    {
+      "path": "release/07_reports/SCHEMATIC_ERC_2026-12-07.rpt",
+      "bytes": 3892,
+      "sha256": "ef5fb36cfd348f10eb6b85e585df582acbb4d1d47fd8bfccb8b7928fba5fbd01"
+    },
+    {
+      "path": "release/07_reports/Schematic_ERC_2026-12-07.rpt",
+      "bytes": 3892,
+      "sha256": "e383c385c26045b9c102cb70274b3233c661b0406f6b1ada6b02b78e90d9fa35"
+    },
+    {
+      "path": "release/07_reports/check_decode.py",
+      "bytes": 1379,
+      "sha256": "f5bc67f08b92c62d639f79c5c4e92304da2b639e8a307be592023b5188bd9724"
+    },
+    {
+      "path": "release/07_reports/check_power_budget.py",
+      "bytes": 1805,
+      "sha256": "a23531b54f4dee1c03b372e1f953077b33471f1bb1fa8aa6678d8e15402a4c78"
+    },
+    {
+      "path": "release/07_reports/check_schematic_pcb_parity.py",
+      "bytes": 3006,
+      "sha256": "31ffda98d5abe8c3351e0f461257bff8baaa377ba4a3456ff61af4e3aa90ed5a"
+    },
+    {
+      "path": "release/07_reports/export_bom_from_current_schematic.py",
+      "bytes": 11155,
+      "sha256": "f8d390a08db5c4d77ffb85fbb9774e3c6eb679dc10da6a9ec2fcd27ad0f954ed"
+    },
+    {
+      "path": "release/07_reports/verify_rev_p_current.py",
+      "bytes": 3422,
+      "sha256": "ee1e82da9290b6318f28f0e3e635ca70dbab60067b01fd1c38d6e7edf38ab170"
+    },
+    {
+      "path": "release/6502_RevP_Engineering_Package.tar.xz",
+      "bytes": 2508300,
+      "sha256": "9614f37d17b3eaadce6c6bbdf35b184ba3ea7824e3bfec65d1e173f5bc51bb26"
+    },
+    {
+      "path": "release/6502_RevP_Engineering_Package.zip",
+      "bytes": 3284809,
+      "sha256": "160aaf8dc593d958d4bc5181c62b37ce5a38deb7b6c341284f8fe08b79128af8"
+    },
+    {
+      "path": "release/MANIFEST.md",
+      "bytes": 768,
+      "sha256": "5b3f3c33f5ad5dc127dfa4cceac3d55c2d0157e47cd315fb5678c68bd63d810b"
+    },
+    {
+      "path": "release/README.md",
+      "bytes": 2611,
+      "sha256": "ab0aa6c098ca048c6f956e81661c6de97824030d67b71b731f96c1607c97f342"
+    },
+    {
+      "path": "release/SHA256SUMS.txt",
+      "bytes": 1170,
+      "sha256": "af44df5c219336f62c96e12d6abf2d5df152d070eee48636776d23fcb577f0eb"
+    }
+  ],
+  "archive_sha256_local_workspace_copy": "ff5cfa32ee1e4643fc5d9ce2a759b1648cbb50691705782eac0d5f0a2eb62376",
+  "github_note": "Latest text source, ROM binary and Intel HEX are committed directly. Large full-package, Gerber ZIP and enclosure binary artifacts remain in the project workspace and are listed by SHA-256."
+}
