@@ -1,18 +1,12 @@
-# ASA enclosure model parts
+# Rev P enclosure — 7 December 2026
 
-The current Rev P ASA case exports are XZ-compressed and split into GitHub-safe parts. From the repository root, concatenate the matching parts in lexical order, test the XZ archive, then decompress:
+Current active-board enclosure is a two-piece ASA FDM case. PCBKit's latest mechanical check reports **36 checks passed, 0 failed**.
 
-```sh
-cat enclosure/base.stl.xz.part* > base.stl.xz && xz -t base.stl.xz && xz -dc base.stl.xz > base.stl
-cat enclosure/top.stl.xz.part* > top.stl.xz && xz -t top.stl.xz && xz -dc top.stl.xz > top.stl
-cat enclosure/base.step.xz.part* > base.step.xz && xz -t base.step.xz && xz -dc base.step.xz > base.step
-cat enclosure/top.step.xz.part* > top.step.xz && xz -t top.step.xz && xz -dc top.step.xz > top.step
-```
+- Base: 245.8 x 205.8 x 14.1 mm; one closed solid.
+- Top: 249.4 x 209.4 x 40.0 mm; one closed solid.
+- Both fit individually on a 256 x 256 x 256 mm bed; separate print plates are provided.
+- 2.4 mm shell walls/roof; 0.2 mm layer height; no supports in the generated orientation.
+- Hardware: 4 x M3 x 5.7 mm heat-set inserts and 4 x M3 x 8 mm button-head screws.
+- Heatsink: Aavid 523002B00000G; minimum top clearance in the latest check is 2.50 mm.
 
-Compressed-file SHA-256:
-- base.stl.xz: `9db43bafee28c693b1916f00e60e67c7fecd019cb5f2e0ae633a8ba6235ca9b1`
-- top.stl.xz: `e733588c52f8098c0dfc1e4488c2fc81a87f53e8fb4e5208a0e691ec1032dca6`
-- base.step.xz: `0b2efb219d813e85728fb7f85eee7d4efd4d2f51c7b1d8650c6f1407c2c61c0c`
-- top.step.xz: `829f5b3c8d6b7bd5d12ff5a7bdc51d26c4d69364ca5ede530a7e6760f6521b7e`
-
-36/36 enclosure checks pass. Prototype only; measure the real heatsink and mounting hardware before printing the final case.
+Before a full print, verify actual heatsink, mounting-kit and display heights against the purchased parts. ASA printing on a large bed needs an enclosed printer and controlled cooling; use PA12 service printing if the home printer cannot reliably handle ASA.
