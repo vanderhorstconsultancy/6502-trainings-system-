@@ -1,16 +1,16 @@
 {
   "date": "2026-12-07",
   "status": "engineering candidate; not approved for fabrication",
-  "archive_sha256": "ff5cfa32ee1e4643fc5d9ce2a759b1648cbb50691705782eac0d5f0a2eb62376",
+  "archive_sha256_local_workspace_copy": "c18f7b67680536a38d3c6eace18ec568cae0a766db89ff9fadfca6636649acb1",
   "firmware_sha256": "7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026",
   "enclosure_checks": "36/36 pass",
-  "pcb_drc": "0 unconnected pads; 21 local footprint-library warnings; zero copper/clearance/short errors",
+  "pcb_drc": "21 local footprint-library warnings; zero unconnected pads; zero copper/clearance/short errors",
   "schematic_erc": "22 local footprint-library warnings; no functional ERC errors reported",
   "open_items": [
     "+5 V PDN peak at MAX7219: 2.52 ohm at 100 MHz vs 1.64 ohm target",
     "7805 thermal solver warning at U10 under 50 C still-air assumptions",
     "physical first-article verification",
-    "verify Aavid 4880G mounting kit and isolation arrangement"
+    "confirm Aavid 4880G mounting kit and isolation arrangement"
   ],
   "files": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "path": "release/01_manufacturing/GERBER_DOWNLOAD.txt",
-      "bytes": 873,
-      "sha256": "e9777719c1b3022b1a34318c557074df2dc37d6c32aaa1d8ad18c5ba94a4611e"
+      "bytes": 941,
+      "sha256": "3b88185f329d7dc7d2fd9c36f8453b5761254c2bbf751bed6a504749734d8e66"
     },
     {
       "path": "release/01_manufacturing/GERBER_DRILL_README.md",
@@ -315,8 +315,8 @@
     },
     {
       "path": "release/03_enclosure/PRINT_NOTES_reference.md",
-      "bytes": 2341,
-      "sha256": "589557a9e2b5e24dc90b88c1d6430982a28f2e92afe002d27c0533d545ca36f1"
+      "bytes": 2462,
+      "sha256": "9b2e81bba9b5a6852f0be136ac04b8809562ffd093a27d4efac41cf7f565389a"
     },
     {
       "path": "release/03_enclosure/base.step",
@@ -560,8 +560,8 @@
     },
     {
       "path": "release/07_reports/REV_P_AUDIT_2026-12-07.md",
-      "bytes": 8003,
-      "sha256": "dfd5e79cd4e22e9d58a574cf1c487d1791708e9aa00dfd8f25bf35bc6550ad15"
+      "bytes": 7620,
+      "sha256": "58b5cc9efbd997e815d4ac18fa303150bae6c055cabab18775e71335f5d0338b"
     },
     {
       "path": "release/07_reports/REV_P_POWER_ESTIMATE_2026-12-07.txt",
@@ -628,7 +628,5 @@
       "bytes": 1170,
       "sha256": "af44df5c219336f62c96e12d6abf2d5df152d070eee48636776d23fcb577f0eb"
     }
-  ],
-  "archive_sha256_local_workspace_copy": "ff5cfa32ee1e4643fc5d9ce2a759b1648cbb50691705782eac0d5f0a2eb62376",
-  "github_note": "Latest text source, ROM binary and Intel HEX are committed directly. Large full-package, Gerber ZIP and enclosure binary artifacts remain in the project workspace and are listed by SHA-256."
+  ]
 }

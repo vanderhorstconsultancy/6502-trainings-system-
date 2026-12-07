@@ -1,0 +1,81 @@
+** Drc report for board.kicad_pcb **
+** Created on 2026-12-07T11:35:53 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 21 DRC violations **
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(129.0000 mm, 83.0000 mm): Footprint DS3
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(147.0000 mm, 83.0000 mm): Footprint DS4
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(201.0000 mm, 83.0000 mm): Footprint DS7
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(195.0000 mm, 165.0000 mm): Footprint U10
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(219.0000 mm, 83.0000 mm): Footprint DS8
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(48.0000 mm, 172.3800 mm): Footprint C25
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(200.0000 mm, 190.0000 mm): Footprint F1
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(13.2500 mm, 37.2500 mm): Footprint SW21
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(156.0000 mm, 36.0000 mm): Footprint C28
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(90.0000 mm, 157.3800 mm): Footprint C27
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(111.0000 mm, 83.0000 mm): Footprint DS2
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(225.0000 mm, 175.0000 mm): Footprint J1
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(127.0000 mm, 14.0000 mm): Footprint C30
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(232.0000 mm, 119.4000 mm): Footprint C15
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(93.0000 mm, 83.0000 mm): Footprint DS1
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(165.0000 mm, 83.0000 mm): Footprint DS5
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(18.0000 mm, 160.0000 mm): Footprint U3
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(183.0000 mm, 83.0000 mm): Footprint DS6
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(218.0000 mm, 157.0000 mm): Footprint F2
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(131.0000 mm, 31.6000 mm): Footprint C20
+[lib_footprint_issues]: The footprint library 'parts' is not enabled in the current configuration
+    Local override; warning
+    @(225.0000 mm, 65.0000 mm): Footprint C14
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

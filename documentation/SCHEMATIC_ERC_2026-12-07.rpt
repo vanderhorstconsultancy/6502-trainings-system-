@@ -1,0 +1,78 @@
+ERC report (2026-12-07T11:35:22, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(22.86 mm, 33.02 mm): Symbol J1 [PJ-102A]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(35.56 mm, 622.30 mm): Symbol DS1 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(35.56 mm, 657.86 mm): Symbol DS3 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(35.56 mm, 693.42 mm): Symbol DS5 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(35.56 mm, 728.98 mm): Symbol DS7 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(127.00 mm, 622.30 mm): Symbol DS2 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(127.00 mm, 657.86 mm): Symbol DS4 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(127.00 mm, 693.42 mm): Symbol DS6 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(127.00 mm, 728.98 mm): Symbol DS8 [Conn_01x10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(146.05 mm, 33.02 mm): Symbol F1 [Polyfuse]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(149.86 mm, 302.26 mm): Symbol SW21 [PB SPST 12NO-34NO]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(210.82 mm, 613.41 mm): Symbol C30 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(271.78 mm, 648.97 mm): Symbol C14 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(274.32 mm, 232.41 mm): Symbol R11 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(287.02 mm, 648.97 mm): Symbol C15 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(320.04 mm, 351.79 mm): Symbol C28 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(363.22 mm, 648.97 mm): Symbol C20 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(415.29 mm, 33.02 mm): Symbol F2 [Polyfuse]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(599.44 mm, 170.18 mm): Symbol U3 [28C256]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(655.32 mm, 478.79 mm): Symbol C25 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(741.68 mm, 478.79 mm): Symbol C27 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'parts'
+    ; warning
+    @(1008.38 mm, 30.48 mm): Symbol U10 [L7805]
+
+ ** ERC messages: 22  Errors 0  Warnings 22
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
