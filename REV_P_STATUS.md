@@ -22,6 +22,11 @@
 - BOM regenerated from active schematic and cross-checked against PCB: 112 fitted parts, one missing purchase MPN (R11). Seven board IC/oscillator parts and the ZIF socket are marked user-owned.
 - JLCPCB bare-board pre-review generated: 2-layer 240 x 200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers, so this is a bare-board quote, not a turnkey assembly package.
 
+## Confirmed keypad keycap legends
+- User-confirmed 4×5 legend order: `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`.
+- Use ordinary 1U Cherry-MX-compatible number/alphabet keycaps, with single-letter R, G, S and X caps in the final row. Do not source custom full-word RESET/GO/STEP/EXAM caps.
+- This is a keycap legend/procurement clarification only; the switch matrix, electrical design and PCB are unchanged.
+
 ## First-prototype follow-up
 - 5 V PDN model still flags MAX7219 U6 at 2.52 ohm / 100 MHz versus 1.64 ohm target. Measure 5 V ripple under full display load on the first board.
 - Use regulated 8 V DC adapter to reduce 7805 dissipation; 9 V is fallback. Verify 5 V rail and temperature during first-article testing.
