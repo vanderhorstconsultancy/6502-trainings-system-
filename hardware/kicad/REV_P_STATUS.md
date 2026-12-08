@@ -25,6 +25,14 @@
 ## Confirmed keypad keycap legends
 - User confirmed standard number/alphabet legends: 0–9, A–F, plus single-letter function legends R, G, S and X. The 4×5 order is `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`. Source ordinary 1U Cherry-MX-compatible caps; no custom RESET/GO/STEP/EXAM text caps are required. This is a legend/procurement clarification only; switch matrix wiring and PCB remain unchanged.
 
+## Independent active-file audit (8 Dec 2026, KiCad 10.0.8)
+- Active PCB file: `board.kicad_pcb` (modified 8 Dec 02:11 UTC); active schematic: `board.kicad_sch` (modified 8 Dec 04:20 UTC). The active PCB is two copper layers, 240.1 x 200.1 mm by board-edge bounding box, 116 footprints, 117 nets and 2 zones.
+- Fresh `kicad-cli sch erc`: exit 0, 0 errors, 23 warnings. All 23 are local `parts` footprint-library configuration/link warnings; no electrical errors.
+- Fresh `kicad-cli pcb drc`: exit 0, 0 unconnected pads, 0 footprint errors, 22 warnings. All 22 are local overrides because the `parts` footprint library is not enabled in the machine's global KiCad configuration; no other DRC finding was reported.
+- Fresh enclosure check against explicit active board `board.kicad_pcb`: **36/36 checks pass**. Two closed printable solids fit a 256 x 256 mm bed; 135 board solids have known heights; no overlaps; minimum roof-to-heatsink clearance 2.50 mm; M3 insert/screw and access checks pass. Actual heatsink mounting and purchased component heights still require physical confirmation.
+- **Manufacturing archive is stale:** `release/01_manufacturing/board-fab.zip` timestamps 7 Dec 11:36–11:38 UTC, while the active PCB was modified 8 Dec 02:11 UTC. Do not order from this ZIP. Regenerate Gerbers, drills, BOM and CPL from the active board after the full schematic/PCB comparison and factory-rule review.
+- PCBKit's automated schematic-to-PCB comparison did not complete in this run. The manual KiCad ERC/DRC results above do not establish pin-by-pin schematic/PCB equivalence.
+
 ## User decisions for first prototype (8 Dec 2026)
 - User accepts the current 2.50 mm CAD clearance from the enclosure roof to the Aavid 523002B00000G heatsink for the first prototype; no further clearance redesign is requested. Verify the physical heatsink/mounting hardware before assembly.
 - User accepts the modelled 5 V distribution concern for first-prototype evaluation; do not hold up the prototype solely for the 2.52 ohm / 100 MHz PDN model result. Measure 5 V ripple at U6 under full display load and record it during bring-up. This is not a production sign-off.
