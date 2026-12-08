@@ -7,7 +7,7 @@ Versioned engineering backup for the integrated 6502 trainer. This repository no
 - Owner-supplied 1.000 MHz oscillator drives the 6502 clock directly; no divide-by-two stage.
 - Separate 1.8432 MHz oscillator divided by four for the 460.8 kHz ACIA clock.
 - Eight 0.56-inch displays driven by MAX7219; 4 × 5 mechanical keypad.
-- 9 V DC input, fuse, TVS, series reverse-polarity diode and L7805 regulator; optional protected 5 V TTL input selected separately.
+- Regulated 8 V DC input preferred (9 V fallback only after headroom/thermal review), fuse, TVS, series reverse-polarity diode and L7805 regulator; optional protected 5 V TTL input selected separately. J1 requires a 5.5 mm OD / 2.0 mm ID centre-positive plug; do not assume a 2.1 mm plug fits.
 - EEPROM `/WE` is controlled by VIA PB7 with a 10 kΩ pull-up interlock.
 - ASA two-piece enclosure; 36/36 mechanical checks pass; Aavid 523002B00000G 13.6 °C/W heatsink envelope is included.
 
