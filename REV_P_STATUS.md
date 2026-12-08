@@ -16,21 +16,24 @@
 - Host serial flasher `firmware/tools/flash_eeprom.py` included in firmware package.
 
 ## Latest PCB and enclosure verification
-- KiCad PCB check: no syntax problems, no DRC violations and nothing unconnected. Schematic/PCB comparison reports only four intentional board-only mounting-hole footprints H1–H4.
-- KiCad schematic ERC: no syntax problems and no electrical-rule violations.
-- Enclosure recheck: all 36 checks pass. Base 245.8×205.8×14.1 mm and top 249.4×209.4×40.0 mm fit a 256×256 mm bed; minimum top-to-heatsink clearance 2.50 mm. Mechanical model still needs real display/heatsink confirmation before printing.
-- BOM contains 112 fitted parts. R11 remains the only purchase item without an exact MPN. Seven IC/oscillator parts and the ZIF socket are user-owned.
-- JLCPCB bare-board pre-review: 2-layer 240×200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers; this is not a turnkey assembly package.
+- KiCad 10 DRC: exit 0, zero unconnected pads, zero footprint errors; 22 custom footprint-library configuration warnings only.
+- KiCad 10 ERC: exit 0, zero errors; 23 local footprint-link configuration warnings only.
+- Enclosure rebuilt from current board: all 36 mechanical checks PASS; two-piece ASA case fits 256 x 256 mm bed; minimum top-to-heatsink clearance 2.50 mm.
+- BOM regenerated from active schematic and cross-checked against PCB: 112 fitted parts, one missing purchase MPN (R11). Seven board IC/oscillator parts and the ZIF socket are marked user-owned.
+- JLCPCB bare-board pre-review generated: 2-layer 240 x 200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers, so this is a bare-board quote, not a turnkey assembly package.
 
 ## Confirmed keypad keycap legends
-- User-confirmed 4×5 order: `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`.
-- Use ordinary 1U Cherry-MX-compatible cross-stem number/alphabet caps. Single-letter R/G/S/X function legends are required; no full-word custom caps. Exact set/profile/supplier remain unselected.
+- User confirmed standard number/alphabet legends: 0–9, A–F, plus single-letter function legends R, G, S and X. The 4×5 order is `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`. Source ordinary 1U Cherry-MX-compatible caps; no custom RESET/GO/STEP/EXAM text caps are required. This is a legend/procurement clarification only; switch matrix wiring and PCB remain unchanged.
+
+## User decisions for first prototype (8 Dec 2026)
+- User accepts the current 2.50 mm CAD clearance from the enclosure roof to the Aavid 523002B00000G heatsink for the first prototype; no further clearance redesign is requested. Verify the physical heatsink/mounting hardware before assembly.
+- User accepts the modelled 5 V distribution concern for first-prototype evaluation; do not hold up the prototype solely for the 2.52 ohm / 100 MHz PDN model result. Measure 5 V ripple at U6 under full display load and record it during bring-up. This is not a production sign-off.
+- User wants to proceed soon with PCB fabrication and an ASA case print. No order or paid print job has been submitted.
 
 ## First-prototype follow-up
 - 5 V PDN model still flags MAX7219 U6 at 2.52 ohm / 100 MHz versus 1.64 ohm target. Measure 5 V ripple under full display load on the first board.
-- Adapter SKU remains unresolved: J1 is CUI PJ-102A, requiring 5.5 mm OD / 2.00 mm ID, centre-positive. Regulated 8 V DC, 1 A is the preferred target; 9 V is fallback only after loaded-headroom and thermal review. Do not assume a 5.5×2.1 mm plug fits.
-- Confirm actual heatsink mounting kit and display heights before final case printing.
+- Adapter SKU remains unresolved: J1 is CUI PJ-102A, requiring 5.5 mm OD / 2.0 mm ID, centre-positive. Regulated 8 V DC, 1 A is the preferred target; 9 V is fallback after headroom/thermal review. Do not assume a 5.5 x 2.1 mm plug fits.
+- Confirm actual heatsink mounting kit and display heights before final case printing. Keycap legends are fixed (0–9, A–F, R/G/S/X); exact 1U MX-cross cap set/profile remains to be selected.
 - Physical checks remain: CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM page timing/CE/WE/OE waveforms, full-image readback, 5 V ripple and temperature.
-- The workbook and compressed source/manufacturing archives have not yet been regenerated from the latest design changes. Treat the checked-in workbook/XZ parts as a 7 Dec snapshot, not the current order workbook.
 
-**Disposition: first-prototype candidate; not production-ready or approved for production batch.**
+**Disposition: first-prototype order candidate; not approved for production batch.**

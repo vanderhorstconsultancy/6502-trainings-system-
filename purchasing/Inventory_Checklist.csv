@@ -89,10 +89,10 @@ SW13,Key C,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW14,Key D,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW15,Key E,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW16,Key F,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW17,Key RESET,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW18,Key GO,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW19,Key STEP,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW20,Key EXAM,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW17,Key R,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW18,Key G,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW19,Key S,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW20,Key X,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU
 U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM

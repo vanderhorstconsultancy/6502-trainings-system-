@@ -1,0 +1,114 @@
+﻿Reference,Board requirement,Quantity,Status,Evidence / action
+C1,680uF 25V input bulk after reverse protection,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C2,220uF 35V 5V output bulk,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C3,100nF system 5V rail bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C10,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C11,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C12,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C13,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C14,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C15,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C16,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C17,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C18,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C19,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C20,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C22,10uF 16V reset delay capacitor (~100ms with R7),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C23,10uF 16V local bulk for MAX7219,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C24,100nF local decoupling for U13,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C25,100nF local decoupling for U14,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C26,100nF local decoupling for U15,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C27,100nF local decoupling for U16,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C28,100nF local bypass for 1.8432MHz oscillator Y1,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C29,2.2nF 50V C0G/NP0 THT high-frequency bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C30,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C31,330nF 50V THT local 7805 input bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C32,100nF 50V THT local 7805 output bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+D1,"STMicroelectronics 1N5819 1A 40V Schottky reverse-polarity protection, DO-41 THT",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK1,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS1,Kingbright SC56-11EWA 0.56in red single digit 1 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK2,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS2,Kingbright SC56-11EWA 0.56in red single digit 2 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+D3,"Littelfuse 1.5KE18A unidirectional axial TVS, 15.3V standoff, 25.2V clamp, 1500W DO-201",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK3,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS3,Kingbright SC56-11EWA 0.56in red single digit 3 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK4,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS4,Kingbright SC56-11EWA 0.56in red single digit 4 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK5,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS5,Kingbright SC56-11EWA 0.56in red single digit 5 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK6,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS6,Kingbright SC56-11EWA 0.56in red single digit 6 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK7,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS7,Kingbright SC56-11EWA 0.56in red single digit 7 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK8,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DS8,Kingbright SC56-11EWA 0.56in red single digit 8 (common cathode),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK9,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK10,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK11,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK12,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK13,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK14,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK15,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK16,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK17,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK18,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK19,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+DK20,1N4148 key isolation,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+F1,"Littelfuse RXEF110 72V PTC, 1.1A hold / 2.2A trip, radial THT",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+F2,"Littelfuse RXEF090 72V PTC, 900mA hold / 1.8A trip, radial THT",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+J1,"CUI PJ-102A 5.5mm OD / 2.0mm ID DC jack, 2.5A, 24V; pin 3 switched contact unused",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+JP1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+J3,TTL UART GND TX RX — no VCC,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+J4,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+RP1,10k keypad column pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+RP2,10k keypad column pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R3,63.4k 1% MAX7219 ISET (~10mA at 2.0V LED Vf),1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+RP3,10k keypad column pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R4,3.3k RDY pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+RP4,10k keypad column pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R5,10k NMI pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R6,10k SO pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R7,10k RESET_N pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R8,10k pull-up for MC68B50 open-collector IRQ output,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R9,10k W65C22S CB1 input pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R10,10k W65C22S CA1 input pull-up,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+R11,10k,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+SW1,Key 0,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW2,Key 1,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW3,Key 2,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW4,Key 3,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW5,Key 4,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW6,Key 5,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW7,Key 6,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW8,Key 7,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW9,Key 8,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW10,Key 9,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW11,Key A,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW12,Key B,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW13,Key C,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW14,Key D,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW15,Key E,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW16,Key F,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW17,Key R,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW18,Key G,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW19,Key S,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW20,Key X,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
+SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU
+U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM
+U3,AT28C256E 32K EEPROM,1,CONFIRMED OWNED,User-owned 32K EEPROM
+U4,W65C22S VIA,1,CONFIRMED OWNED,User-owned 6522 VIA
+U5,MC68B50CP ACIA,1,CONFIRMED OWNED,User-owned ACIA
+U6,MAX7219CNG,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U7,74LS138 address decoder,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U8,74LS00 glue logic,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U9,74LS04 inverter,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U10,"ST L7805ABV 5V 2% linear regulator, TO-220 with Aavid 523002B00000G 13.6C/W TO-220 heatsink",1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U11,SN74LS74AN ACIA divide-by-four clock stages,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U13,SN74LS138N I/O register 3-to-8 decoder,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U14,SN74LS688N 8-bit address equality comparator,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U15,SN74LS08N AND gates for VIA and I/O select,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+U16,SN74LS32N OR gates for I/O and ACIA decode,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+Y1,MXO45HS-3C-1M843200,1,CONFIRMED OWNED,User-owned 1.8432 MHz oscillator
+Y2,1.000 MHz TTL CPU oscillator (user-owned),1,CONFIRMED OWNED,User-owned 1.000 MHz CPU oscillator; exact MPN not recorded
+U3 SOCKET,28-pin DIP-28 ZIF socket,1,CONFIRMED OWNED,User previously confirmed the ZIF socket is already owned; verify lever orientation and footprint fit.

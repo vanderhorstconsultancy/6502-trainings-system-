@@ -1,12 +1,12 @@
-# Rev P KiCad source archive — refreshed 7 December 2026
+# Rev P KiCad source archive — refreshed 8 December 2026
 
-The active editable KiCad sources are stored as XZ-compressed multipart files in this folder. From the repository root, run `hardware/kicad/source/reassemble_sources.sh` to reconstruct the PCB, schematic and design notes.
+The editable KiCad sources were regenerated from live PCBKit project `pvooy7m2oxmlqdp6v` and are stored as direct XZ-compressed files in this folder. From the repository root, run `hardware/kicad/source/reassemble_sources.sh` to reconstruct `board.kicad_pcb`, `board.kicad_sch` and `DESIGN.md`.
 
-Current source checksums (SHA-256 of the complete XZ stream):
-- `board.kicad_pcb.xz`: `dc105656506c1fc6baa5c0e0f53ef0217cb33bb6547e763aa4c15b8873be5228` (board source unchanged)
-- `board.kicad_sch.xz`: `e05cea3462d12f80b065b97184b6f28cfd412ed603404c671f8ad33f08d9369e`
-- `DESIGN.md.xz`: `3e344d992d99cd3feb8453672878c1f2c6ff8ceba1b2bb8169a028e454cab203`
+The current board has the user's confirmed keypad labels in 4×5 order `0123 / 4567 / 89AB / CDEF / RGSX`. The active schematic specifies C29 = 2.2 nF. This refresh replaces the older backup that still showed RESET/GO/STEP/EXAM and C29 = 3.9 nF. The old `.partNNN` files are retained as historical archive pieces only; use the direct `.xz` files as authoritative.
 
-The schematic text note now recommends a regulated 8 V DC adapter (9 V fallback) to reduce L7805 dissipation; no electrical nets or PCB copper were changed by this documentation update. The active ACIA clock remains Y1 1.8432 MHz divided by four to 460.8 kHz, and the 1 MHz CPU oscillator drives PHI0 directly.
+SHA-256 of complete XZ streams:
+- `board.kicad_pcb.xz`: `6643dfdee73187341a291caa91b9f1c54bf018bddd79dde1cbd4ae06344b05bb`
+- `board.kicad_sch.xz`: `c572e84a126e8b090328922e1dcbe9d4c1d150feea1a2c8d641e659a31c63c9e`
+- `DESIGN.md.xz`: `637e08aa29d2c09ea1d266dbda12364e41966d19ddaa80dbeca1cdf81d77c4db`
 
-This remains a first-prototype engineering candidate, not a production release. See `manufacturing/RELEASE_STATUS.md` for current DRC/ERC, PDN and first-article checks.
+This source refresh does not imply production approval. See `hardware/kicad/REV_P_STATUS.md` and `manufacturing/PROTOTYPE_ORDER_READINESS_2026-12-08.md`.

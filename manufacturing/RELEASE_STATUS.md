@@ -1,45 +1,27 @@
-# Rev P release and order status — 7 December 2026
+# Rev P release and order status — 8 December 2026
 
-**Disposition: prototype-order candidate; not a production release.** The active source is the root `board.kicad_pcb` and `board.kicad_sch`. Archived 2-layer/4-layer trials and 1 December release notes are not authoritative.
+**Disposition: ready to prepare one first-article PCB fabrication and one ASA case print after the factory Gerber preview is checked; not production-approved. No order or paid print job has been submitted.**
 
-## Current design
+## Current source and board verification
+- Authoritative KiCad source is the live PCBKit project `pvooy7m2oxmlqdp6v`; the GitHub source archive was refreshed on 8 Dec 2026. The earlier GitHub backup was stale (function labels RESET/GO/STEP/EXAM and C29=3.9 nF); the current source is 0–9, A–F, R/G/S/X and C29=2.2 nF.
+- Integrated two-layer through-hole PCB, 240 × 200 mm, 1.6 mm FR-4. CPU Y2 1 MHz directly clocks PHI0; separate 1.8432 MHz Y1 divided by four to 460.8 kHz for ACIA.
+- KiCad 10 DRC: zero errors, zero unconnected pads and zero footprint errors; 22 warnings are custom `parts` library configuration only. ERC: zero errors; 23 local footprint-link configuration warnings for the same custom library setup.
+- Schematic/PCB parity: zero connected-pad net mismatches; 34 explicit NC pins and four intentional PCB-only mounting holes. Address decoder passes all 65,536 addresses.
+- Current PCBKit Gerber export: 10 Gerber files, closed outline, 1,012 plated holes (including three slots), 64 non-plated holes, 112 placements (109 top / 3 bottom), 81 BOM lines. 47/112 parts lack LCSC/JLCPCB codes; this is bare-board fabrication, not turnkey assembly.
+- Current one-week PCB fabrication download is in `manufacturing/GERBER_DOWNLOAD.txt`. Inspect the factory preview before submitting any order.
 
-- Integrated two-layer through-hole PCB, 240 x 200 mm, 1.6 mm FR-4.
-- CPU: user's 1.000 MHz oscillator Y2 drives R65C02 PHI0 directly; no CPU divide-by-two.
-- ACIA: separate user's 1.8432 MHz Y1 divided by four through U11 to 460.8 kHz.
-- Power: regulated 8 V DC adapter preferred (9 V fallback), J1 → PTC → 1N5819 series Schottky → ST L7805ABV 5 V regulator. Optional 5 V USB-TTL input is selected separately by JP1; never parallel the sources. Do not use 12 V as the default.
-- J3 is TTL UART GND/TX/RX only, with no VCC; it is not a true RS-232 interface.
-- Eight 0.56-inch Kingbright SC56-11EWA common-cathode displays driven by MAX7219; 4 x 5 Cherry MX-compatible keypad.
-- Four board mounting holes at (6,6), (229,6), (6,194), (229,194) mm.
+## Enclosure
+- Current board-derived ASA case: 36 mechanical checks passed, zero failed. Base 245.8 × 205.8 × 14.1 mm; top 249.4 × 209.4 × 40.0 mm; both fit a 256 mm bed separately.
+- Displays, ZIF lever, connectors, barrel plug access, 1U MX keycap envelope, four M3 × 5.7 mm heat-set inserts and four M3 × 8 mm screws pass CAD checks.
+- User accepts 2.50 mm roof-to-heatsink CAD clearance for the first prototype. Verify actual heatsink and mounting hardware before assembly.
+- Current case package: `release/03_enclosure/RevP_ASA_Case_2026-12-08.zip.xz`; run `release/03_enclosure/reassemble_case.sh` to recover the ZIP and verify its SHA-256.
 
-## Current CAD and mechanical checks
+## User decisions and remaining procurement
+- User accepts the modelled 5 V PDN concern for first-prototype evaluation; do not delay the prototype solely for the 2.52 Ω / 100 MHz model result. Measure ripple at MAX7219 U6 under full display load; this is not production sign-off.
+- Key legends confirmed: `0 1 2 3 / 4 5 6 7 / 8 9 A B / C D E F / R G S X`. Use standard 1U MX-cross-stem caps; exact profile/supplier remains open.
+- Switches provisionally CHERRY MX2A-11NW linear 5-pin PCB mount; confirm feel before buying, but it does not block bare-board fabrication.
+- Adapter target: regulated 8 V DC, 1 A, centre-positive 5.5 mm OD × 2.00 mm ID plug for CUI PJ-102A. No exact SKU confirmed; 5.5 × 2.1 and 5.5 × 2.5 mm plugs are not approved substitutes. J4 offers separate regulated 5 V bring-up input via JP1.
+- R11 is the only BOM purchase item without an exact MPN: 10 kΩ, 1%, axial THT, DIN0207, 10.16 mm pitch.
 
-- Direct KiCad 10 CLI DRC on the active root PCB: exit 0, zero unconnected pads, zero footprint errors; 22 warnings, all custom `parts` footprint-library configuration warnings.
-- Direct KiCad 10 CLI ERC on the active root schematic: exit 0, zero errors; 23 warnings, all footprint-library-link configuration warnings for the local `parts` library.
-- Enclosure check against active root PCB: 36 checks passed, 0 failed. ASA base 245.8 x 205.8 x 14.1 mm; top 249.4 x 209.4 x 40.0 mm. Each fits separately on a 256 x 256 x 256 mm printer bed. Minimum top-to-heatsink clearance 2.50 mm.
-- Case hardware: four M3 x 5.7 mm heat-set inserts and four M3 x 8 mm button-head screws.
-- Current BOM regenerated from the active schematic and checked against PCB population: 112 fitted parts. Only missing purchase MPN is R11 (10 kΩ axial THT); user-owned CPU, SRAM, EEPROM, VIA, ACIA, 1 MHz oscillator, 1.8432 MHz oscillator and ZIF socket are excluded from buy quantities.
-
-## Fabrication quote prepared
-
-- JLCPCB bare-board pre-review generated from `board.kicad_pcb`: 2 copper layers, 240 x 200 mm, closed outline, separate plated and non-plated drills, 112 placements, 81 BOM lines.
-- 47 of 112 parts have no JLCPCB/LCSC part number. This is not a turnkey assembly-ready BOM; treat the quote as bare PCB fabrication and hand-assemble or source components separately.
-- Upload the generated `board-fab.zip` on JLCPCB's quote page and review the Gerber preview, outline and drill map before checkout.
-
-## Purchasing package
-
-- `release/05_purchasing/6502_RevP_Order_and_Inventory.xlsx` — workbook.
-- `release/05_purchasing/Full_BOM_with_Sourcing.csv` — 112 per-reference parts.
-- `release/05_purchasing/Mouser_Order_Search.csv` and `Supplier_Order_List.csv` — grouped search/order lines; prices and stock are not live-verified.
-- `release/05_purchasing/Other_Suppliers_Order.csv` — 20 provisional Cherry MX2A-11NW switches, 20 MX 1U keycaps, case hardware, heatsink/mounting kit and regulated 8 V adapter.
-
-## First prototype validation (after fabrication)
-
-1. Inspect solder joints, shorts and input polarity before power.
-2. Use a current-limited regulated 8 V supply; verify 5 V rail before inserting the CPU/other ICs.
-3. Verify 1 MHz CPU PHI0 and 460.8 kHz ACIA clock.
-4. Test reset, UART, keypad, display, EEPROM CE/OE/WE and write-protection interlock.
-5. Measure +5 V ripple at MAX7219 U6 under full-display load and record current draw.
-6. Measure regulator/heatsink and case temperature with the preferred 8 V adapter.
-
-The 5 V PDN model still flags a peak of 2.52 Ω at 100 MHz versus the 1.64 Ω target. This is a known prototype validation item, not a claim that the board has been bench-tested. Do not order a production batch until first-article measurements and the factory preview are reviewed.
+## First-article tests
+Measure 5 V ripple, regulator/heatsink temperature, CPU/ACIA clocks, UART levels, keypad, MAX7219 and EEPROM CE/OE/WE timing and full-image readback. Do not describe the design as production-ready until physical validation is complete.

@@ -1,10 +1,8 @@
-Rev P prototype Gerber/drill export regenerated from the active root board.kicad_pcb on 7 December 2026.
+CURRENT REV P PROTOTYPE GERBER EXPORT — 8 DECEMBER 2026
 
-GitHub backup: manufacturing/board-fab-2026-12-07.zip.part000 through part043. Reassemble with manufacturing/reassemble_gerbers.sh or follow manufacturing/README.md.
-Expected ZIP SHA-256: 2e71ba3a9e0a4b22599f0e436f2e132fe1e380bc539813a0db1e3534799be39d
+PCBKit download (valid for one week):
+https://pcbkit.io/api/downloads/12c66cf4-6fc5-473e-bd31-4e039c0dc52f/board-fab.zip
 
-Contains front/back copper, soldermask, paste, silkscreen, Edge.Cuts, Gerber job, separate PTH/NPTH Excellon drill files, drill-map PDFs, BOM and CPL. Board: 2 copper layers; 240 x 200 mm; 1.6 mm nominal thickness.
+Generated from the live PCBKit project pvooy7m2oxmlqdp6v and active board.kicad_pcb. Two copper layers, 240 x 200 mm, closed outline, 10 Gerber files, separate plated/non-plated Excellon drills, 1,012 plated holes (including three slots), 64 NPTH, 112 placements (109 top / 3 bottom), 81 BOM lines. 47/112 parts lack LCSC/JLCPCB codes, so this is bare-board fabrication, not turnkey assembly.
 
-DRC: zero unconnected pads; 21 local footprint-library configuration warnings only. No copper/clearance/short errors in the current report.
-
-PROTOTYPE ONLY — inspect factory preview, hole/slot map, outline, drill map, BOM and rotations before ordering. The +5 V PDN peak and 7805 thermal analysis remain open. Do not order a production batch from this candidate.
+IMPORTANT: the 7 Dec 2026 archived board-fab ZIP is historical and must not be used for this order. Inspect the factory-generated Gerber preview before submitting the order. No order has been placed.
