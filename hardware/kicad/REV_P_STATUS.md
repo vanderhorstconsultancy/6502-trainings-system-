@@ -45,3 +45,13 @@
 - Physical checks remain: CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM page timing/CE/WE/OE waveforms, full-image readback, 5 V ripple and temperature.
 
 **Disposition: first-prototype order candidate; not approved for production batch.**
+
+
+## Fresh independent KiCad CLI run — 8 Dec 2026, 21:14 Singapore time
+- Re-read active PCBKit root files before checks. Active PCB `board.kicad_pcb` timestamp 2026-12-08 09:17:37 UTC; schematic `board.kicad_sch` timestamp 2026-12-08 04:20:17 UTC; no design edits made in this run.
+- KiCad CLI 10.0.8 PCB DRC completed with exit 0: 22 warnings, 0 unconnected pads, 0 footprint errors. All 22 are local library-configuration warnings for custom `parts` footprints not enabled in this CLI configuration; no clearance/short/outline finding was reported.
+- KiCad CLI 10.0.8 schematic ERC completed with exit 0: 23 warnings, 0 errors. 22 warnings are custom `parts` footprint-library configuration warnings; one additional warning is R11's schematic footprint library identifier being blank. This is a metadata/configuration warning, not an electrical-rule error, but should be corrected in the project source and then rechecked.
+- PCB source contains the R11 footprint sourcing fields (Yageo MFR-25FBF52-10K, LCSC C1519255) in its footprint metadata. This run did not change the schematic/PCB or establish complete pin-by-pin equivalence.
+- PCBKit's higher-level check endpoint was unavailable during this run. Schematic-to-PCB pin/net comparison therefore remains open. Do not claim the current active files are fully released based solely on CLI DRC/ERC.
+- No Gerber, drill, BOM, placement, enclosure or purchasing output was regenerated in this run. Existing manufacturing export is still the previously recorded 8 Dec export and must be regenerated after the comparison and project-library warning cleanup.
+- Adapter remains unapproved: 8 V regulated, 1 A minimum, centre-positive, exact 5.5 x 2.0 mm plug required. The Singapore RS catalogue checked today primarily returned 2.1 mm plugs; no compliant SKU identified. Keycap option: Ktechs Keyreative blank Cherry profile ABS, 1.25 mm, listing shows base+add-on kit at SGD 40 and add-on-only from SGD 9; exact quantity/20-key coverage is not specified, so it remains provisional.
