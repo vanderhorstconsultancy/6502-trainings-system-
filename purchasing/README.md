@@ -17,3 +17,11 @@ Power adapter target: regulated 8 V DC, 1 A, centre-positive, with a 5.5 mm oute
 The current JLCPCB export has 46/112 parts without LCSC/JLCPCB numbers; it is a bare-board quote, not turnkey assembly. Prices and stock in the sourcing lists are not live-verified.
 
 Prototype disposition (8 Dec 2026): the user accepts the existing 2.50 mm CAD heatsink clearance and the modelled 5 V PDN concern for first-prototype evaluation. Measure actual regulator/heatsink temperature and 5 V ripple during first-article testing; neither is a production sign-off. The user wishes to proceed soon with PCB fabrication and an ASA case print; no order or paid print job has been placed.
+
+
+## Fresh 8 Dec follow-up
+The active PCB's R11 footprint metadata has now been synchronized with the schematic for MPN `MFR-25FBF52-10K`, manufacturer YAGEO, LCSC `C1519255`, supplier and supplier part number. The explicit board/schematic comparison now reports only the four intentional mounting-hole footprints as PCB-only; R11 no longer differs. The current manufacturing ZIP was regenerated after this metadata-only correction; see `manufacturing/GERBER_DOWNLOAD.txt` for the current one-week link.
+
+The one blank MPN in the 112-reference BOM is Y2, the user's already-owned 1.000 MHz oscillator; its exact MPN is not recorded. It is not a missing purchase line. The 46/112 missing LCSC/JLCPCB codes still prevent turnkey assembly.
+
+Keycap lead: Ktechs lists Keyreative blank Cherry-profile ABS caps from SGD 9 for an add-on kit (https://ktechs.store/collections/keycaps/products/keyreative-blank-cherry-profile-keycaps). Exact 20-key 1U coverage and full kit price are unconfirmed; blanks need durable legends. No purchase decision recorded. Adapter remains unselected: do not use common 5.5 × 2.1 or 5.5 × 2.5 mm plugs in the CUI PJ-102A 5.5 × 2.0 mm jack without a verified solution.
