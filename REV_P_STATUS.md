@@ -1,4 +1,4 @@
-# 6502 Hex Trainer Rev P — live status (7 Dec 2026)
+# 6502 Hex Trainer Rev P — live status (8 Dec 2026)
 
 ## Current candidate
 - Single integrated two-layer through-hole PCB, 240 x 200 mm; 6502 DIP CPU, AT28C256E 28-pin ZIF socket, eight 0.56-inch MAX7219-driven displays and 4 x 5 mechanical keypad.
@@ -16,29 +16,21 @@
 - Host serial flasher `firmware/tools/flash_eeprom.py` included in firmware package.
 
 ## Latest PCB and enclosure verification
-- KiCad 10 DRC: exit 0, zero unconnected pads, zero footprint errors; 22 custom footprint-library configuration warnings only.
-- KiCad 10 ERC: exit 0, zero errors; 23 local footprint-link configuration warnings only.
-- Enclosure rebuilt from current board: all 36 mechanical checks PASS; two-piece ASA case fits 256 x 256 mm bed; minimum top-to-heatsink clearance 2.50 mm.
-- BOM regenerated from active schematic and cross-checked against PCB: 112 fitted parts, one missing purchase MPN (R11). Seven board IC/oscillator parts and the ZIF socket are marked user-owned.
-- JLCPCB bare-board pre-review generated: 2-layer 240 x 200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers, so this is a bare-board quote, not a turnkey assembly package.
+- KiCad PCB check: no syntax problems, no DRC violations and nothing unconnected. Schematic/PCB comparison reports only four intentional board-only mounting-hole footprints H1–H4.
+- KiCad schematic ERC: no syntax problems and no electrical-rule violations.
+- Enclosure recheck: all 36 checks pass. Base 245.8×205.8×14.1 mm and top 249.4×209.4×40.0 mm fit a 256×256 mm bed; minimum top-to-heatsink clearance 2.50 mm. Mechanical model still needs real display/heatsink confirmation before printing.
+- BOM contains 112 fitted parts. R11 remains the only purchase item without an exact MPN. Seven IC/oscillator parts and the ZIF socket are user-owned.
+- JLCPCB bare-board pre-review: 2-layer 240×200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers; this is not a turnkey assembly package.
 
 ## Confirmed keypad keycap legends
-- User-confirmed 4×5 legend order: `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`.
-- Use ordinary 1U Cherry-MX-compatible number/alphabet keycaps, with single-letter R, G, S and X caps in the final row. Do not source custom full-word RESET/GO/STEP/EXAM caps.
-- This is a keycap legend/procurement clarification only; the switch matrix, electrical design and PCB are unchanged.
+- User-confirmed 4×5 order: `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`.
+- Use ordinary 1U Cherry-MX-compatible cross-stem number/alphabet caps. Single-letter R/G/S/X function legends are required; no full-word custom caps. Exact set/profile/supplier remain unselected.
 
 ## First-prototype follow-up
 - 5 V PDN model still flags MAX7219 U6 at 2.52 ohm / 100 MHz versus 1.64 ohm target. Measure 5 V ripple under full display load on the first board.
-- Use regulated 8 V DC adapter to reduce 7805 dissipation; 9 V is fallback. Verify 5 V rail and temperature during first-article testing.
+- Adapter SKU remains unresolved: J1 is CUI PJ-102A, requiring 5.5 mm OD / 2.00 mm ID, centre-positive. Regulated 8 V DC, 1 A is the preferred target; 9 V is fallback only after loaded-headroom and thermal review. Do not assume a 5.5×2.1 mm plug fits.
 - Confirm actual heatsink mounting kit and display heights before final case printing.
 - Physical checks remain: CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM page timing/CE/WE/OE waveforms, full-image readback, 5 V ripple and temperature.
+- The workbook and compressed source/manufacturing archives have not yet been regenerated from the latest design changes. Treat the checked-in workbook/XZ parts as a 7 Dec snapshot, not the current order workbook.
 
-**Disposition: first-prototype order candidate; not approved for production batch.**
-
-## 8 Dec verification and procurement update
-- Confirmed keypad legend matrix: 0–9, A–F, R/G/S/X in 4×5 order. Active switch value labels and current BOM exports now show SW17=R, SW18=G, SW19=S, SW20=X. Standard 1U MX-cross-stem caps are specified; supplier/model and profile remain unselected.
-- KiCad PCB check: no syntax problems, no DRC violations and nothing unconnected. Schematic/PCB comparison reports only the four intentional board-only mounting-hole footprints H1–H4.
-- KiCad schematic ERC: no syntax problems and no electrical-rule violations.
-- Enclosure recheck: all 36 checks pass. Base 245.8×205.8×14.1 mm and top 249.4×209.4×40.0 mm fit a 256×256 mm bed; minimum top-to-heatsink clearance 2.50 mm. Mechanical model still needs real display/heatsink confirmation before printing.
-- PJ-102A datasheet confirms a 5.5 mm outer / 2.00 mm inner mating diameter, centre contact on terminal 1. The exact adapter must therefore have a 5.5×2.0 mm plug, centre positive. No suitably documented 8 V/1 A Singapore-stock adapter with this exact plug was verified; do not substitute a 2.1 or 2.5 mm plug.
-- The workbook and compressed source/manufacturing archives have not yet been regenerated from these latest changes. Do not treat old workbook/ZIP packages as matching the current files.
+**Disposition: first-prototype candidate; not production-ready or approved for production batch.**
