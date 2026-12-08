@@ -89,10 +89,10 @@ SW13,1,Key C,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,Digi
 SW14,1,Key D,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW15,1,Key E,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW16,1,Key F,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
-SW17,1,Key RESET,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
-SW18,1,Key GO,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
-SW19,1,Key STEP,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
-SW20,1,Key EXAM,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
+SW17,1,Key R,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
+SW18,1,Key G,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
+SW19,1,Key S,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
+SW20,1,Key X,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW21,1,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",parts:PB_OMRON_B3F-1000,B3F-1000,Omron,LCSC / JLCPCB,C93157,,PLAN TO BUY / VERIFY,
 U1,1,R65C02P3 6502 CPU,Package_DIP:DIP-40_W15.24mm_Socket,R65C02P3,Rockwell,,,,CONFIRMED OWNED,User-owned 6502 CPU
 U2,1,HM62256ALP-10 32K SRAM,Package_DIP:DIP-28_W15.24mm_Socket,HM62256ALP-10,Hitachi,,,,CONFIRMED OWNED,User-owned 32K SRAM
