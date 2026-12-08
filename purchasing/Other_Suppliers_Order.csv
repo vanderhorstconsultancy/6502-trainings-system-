@@ -1,6 +1,6 @@
 Item,Quantity,Manufacturer / MPN,Description,Preferred supplier / route,Part number / URL,Status / action
 Key switches,20,CHERRY MX2A-11NW,5-pin PCB mount linear non-illuminated MX2A switches; 1U, DigiKey Singapore,1644-MX2A-11NW-ND | https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,PROVISIONAL: confirm linear feel and 5-pin PCB version before order
-Keycaps,20,MX-compatible 1U keycaps,Legends 0-9 A-F RESET GO STEP EXAM; standard MX cross stem,Keyboard specialist / custom set,No exact MPN selected,SELECT legend style/profile and confirm MX stem compatibility
+Keycaps,20,MX-compatible 1U keycaps,Standard 1U MX cross-stem keycaps; legends 0-9, A-F, R, G, S, X (4x5 order: 0123 / 4567 / 89AB / CDEF / RGSX),Keyboard parts supplier; standard pre-printed set preferred,No exact MPN selected; verify 1U size, MX cross stem and R/G/S/X legends,Legend set confirmed; supplier/model and profile remain to be selected
 Case base,1,ASA FDM print,245.8 x 205.8 x 14.1 mm; print plate 1,Home printer or 3D print service,Use release/03_enclosure/base.stl or base.step,36 enclosure checks passed; confirm printer bed and ASA capability
 Case top,1,ASA FDM print,249.4 x 209.4 x 40.0 mm; print plate 2,Home printer or 3D print service,Use release/03_enclosure/top.stl or top.step,36 enclosure checks passed; confirm actual heatsink/display heights
 Heat-set inserts,4,M3 x 5.7 mm brass knurled,4.0 mm pocket; install with temperature-controlled soldering iron,Hardware supplier,Generic exact size,Verify outer knurl diameter against print notes
