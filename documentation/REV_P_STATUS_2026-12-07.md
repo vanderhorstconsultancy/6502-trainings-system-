@@ -21,6 +21,11 @@
 - Enclosure rebuilt from the current board: all 36 mechanical checks PASS; two-piece ASA case fits 256 x 256 mm bed; minimum top-to-heatsink clearance 2.50 mm; displays, keypad, ZIF lever, connectors and barrel plug access clear.
 - Current enclosure exports are in `enclosure/out/`; the previous release STL/STEP files must be replaced from this build before fabrication.
 
+## Confirmed keypad keycap legends
+- User-confirmed 4×5 legend order: `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`.
+- Use ordinary 1U Cherry-MX-compatible number/alphabet keycaps, with single-letter R, G, S and X caps in the final row. Do not source custom full-word RESET/GO/STEP/EXAM caps.
+- This is a keycap legend/procurement clarification only; the switch matrix, electrical design and PCB are unchanged.
+
 ## Open before manufacturing release
 - +5 V PDN remains above target at the MAX7219: 2.52 ohm at 100 MHz vs 1.64 ohm target; C29 effective resonance is 45.6 MHz. Do not mark PDN closed.
 - Thermal analysis still flags the board under U10 at 111 C at 50 C still-air assumptions. The heatsink model and ASA case improve the mechanical/thermal arrangement, but do not substitute for a measured thermal result. Consider a buck preregulator or a lower-voltage input if measurements confirm excess dissipation.
