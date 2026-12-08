@@ -6,3 +6,11 @@ https://pcbkit.io/api/downloads/7d6df705-d577-4c6f-84a4-9828af1f34f2/board-fab.z
 Generated from the live PCBKit project pvooy7m2oxmlqdp6v and active board.kicad_pcb / board.kicad_sch after assigning R11 its verified Yageo MFR-25FBF52-10K / LCSC C1519255 sourcing data. Two copper layers, 240 x 200 mm, closed outline, 10 Gerber files, separate plated/non-plated Excellon drills, 1,012 plated holes (including three slots), 64 NPTH, 112 placements (109 top / 3 bottom), 81 BOM lines. 46/112 parts lack LCSC/JLCPCB codes, so this is bare-board fabrication, not turnkey assembly.
 
 IMPORTANT: the 7 Dec 2026 archived board-fab ZIP is historical and must not be used for this order. Inspect the factory-generated preview before submitting the order. No order has been placed.
+
+
+## Fresh export supersedes the previous link — 8 Dec 2026 17:12 Singapore time
+
+PCBKit re-exported the active `board.kicad_pcb` after synchronizing R11's hidden footprint sourcing properties with the schematic (`MPN`, `Manufacturer`, `LCSC`, `Supplier`, `Supplier Part Number`). The new one-week download is:
+https://pcbkit.io/api/downloads/91076422-48f2-4d9a-a653-c4004a3812a2/board-fab.zip
+
+Fresh export: 2 copper layers; 240.0 × 200.0 mm; closed outline; 10 Gerbers; 1,012 plated holes including three slots; 64 NPTH; 112 placements (109 top / 3 bottom); 81 BOM lines. 46/112 parts lack LCSC/JLCPCB codes, so this remains bare-board fabrication, not turnkey assembly. The prior URL above is superseded. Inspect factory preview before any order.
