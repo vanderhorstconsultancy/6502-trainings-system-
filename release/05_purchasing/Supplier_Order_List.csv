@@ -26,6 +26,7 @@ LCSC / JLCPCB,C2937625,PZ254V-11-03P,1,TTL UART GND TX RX — no VCC,J3,Connecto
 LCSC / JLCPCB,C492401,PZ254V-11-02P,1,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",J4,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,XFCN,
 LCSC / JLCPCB,C2937625,PZ254V-11-03P,1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,JP1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,XFCN,
 LCSC / JLCPCB,C1519255,MFR-25FBF52-10K,1,10k W65C22S CA1 input pull-up,R10,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
+LCSC / JLCPCB,C1519255,MFR-25FBF52-10K,1,10k,R11,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
 LCSC / JLCPCB,C1371014,MFR-25FTE52-63K4,1,63.4k 1% MAX7219 ISET (~10mA at 2.0V LED Vf),R3,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
 LCSC / JLCPCB,C3574741,MFR-25FBF52-3K3,1,3.3k RDY pull-up,R4,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
 LCSC / JLCPCB,C1519255,MFR-25FBF52-10K,1,10k NMI pull-up,R5,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
@@ -52,4 +53,3 @@ RS Components,736-8839P,K104K15X7RF5TH5V,1,100nF local decoupling for U15,C26,Ca
 RS Components,736-8839P,K104K15X7RF5TH5V,1,100nF system 5V rail bypass,C3,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,Vishay,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839
 RS Components,736-8839P,K104K15X7RF5TH5V,1,100nF 50V THT local 7805 output bypass,C32,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,Vishay,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839
 Unassigned — search by MPN,K334K20X7RF53H5,K334K20X7RF53H5,1,330nF 50V THT local 7805 input bypass,C31,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,Vishay,
-Unassigned — search by MPN,"10k 1% 0.25W axial THT resistor, DIN0207, 10.16mm pitch",,1,10k,R11,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,

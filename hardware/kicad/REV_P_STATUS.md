@@ -19,8 +19,8 @@
 - KiCad 10 DRC: exit 0, zero unconnected pads, zero footprint errors; 22 custom footprint-library configuration warnings only.
 - KiCad 10 ERC: exit 0, zero errors; 23 local footprint-link configuration warnings only.
 - Enclosure rebuilt from current board: all 36 mechanical checks PASS; two-piece ASA case fits 256 x 256 mm bed; minimum top-to-heatsink clearance 2.50 mm.
-- BOM regenerated from active schematic and cross-checked against PCB: 112 fitted parts, one missing purchase MPN (R11). Seven board IC/oscillator parts and the ZIF socket are marked user-owned.
-- JLCPCB bare-board pre-review generated: 2-layer 240 x 200 mm board, 112 placements and 81 BOM lines. 47/112 parts lack LCSC/JLCPCB numbers, so this is a bare-board quote, not a turnkey assembly package.
+- BOM regenerated from active schematic and cross-checked against PCB: 112 fitted parts, zero missing purchase MPNs. Seven board IC/oscillator parts and the ZIF socket are marked user-owned.
+- JLCPCB bare-board pre-review generated: 2-layer 240 x 200 mm board, 112 placements and 81 BOM lines. 46/112 parts lack LCSC/JLCPCB numbers, so this is a bare-board quote, not a turnkey assembly package.
 
 ## Confirmed keypad keycap legends
 - User confirmed standard number/alphabet legends: 0–9, A–F, plus single-letter function legends R, G, S and X. The 4×5 order is `0 1 2 3` / `4 5 6 7` / `8 9 A B` / `C D E F` / `R G S X`. Source ordinary 1U Cherry-MX-compatible caps; no custom RESET/GO/STEP/EXAM text caps are required. This is a legend/procurement clarification only; switch matrix wiring and PCB remain unchanged.

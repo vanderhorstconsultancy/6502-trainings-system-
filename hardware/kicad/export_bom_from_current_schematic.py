@@ -7,7 +7,7 @@ from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 RELEASE=ROOT/'release'
 PUR=RELEASE/'05_purchasing'
 MAN=RELEASE/'01_manufacturing'
@@ -34,10 +34,7 @@ for comp in net.findall('./components/comp'):
     supplier=fs.get('Supplier','')
     supplier_pn=fs.get('Supplier Part Number','')
     url=fs.get('Supplier URL','')
-    if ref=='R11' and not mpn:
-        search='10k 1% 0.25W axial THT resistor, DIN0207, 10.16mm pitch'
-    else:
-        search=mpn or val
+    search=mpn or val
     status='CONFIRMED OWNED' if ref in owned else ('KEYPAD SWITCH — outside Mouser' if ref in switch_refs else 'PLAN TO BUY / VERIFY')
     components.append(dict(ref=ref,qty=1,value=val,footprint=footprint,mpn=mpn,search=search,manufacturer=manufacturer,supplier=supplier,supplier_pn=supplier_pn,url=url,status=status,notes=owned.get(ref,'')))
 
@@ -102,20 +99,19 @@ write_csv(PUR/'Supplier_Order_List.csv',supplier_rows,supplier_fields)
 # Inventory list includes the separately owned ZIF socket.
 inventory=[]
 for c in components:
-    inventory.append({'Reference':c['ref'],'Board requirement':c['value'],'Quantity':1,'Status':c['status'],'Evidence / action':c['notes'] or ('Verify MPN, supplier stock and footprint before ordering' if c['status']=='PLAN TO BUY / VERIFY' else 'Source from keyboard specialist' if c['status'].startswith('KEYPAD') else '')})
+    inventory.append({'Reference':c['ref'],'Board requirement':c['value'],'Quantity':1,'Status':c['status'],'Evidence / action':c['notes'] or ((f"{c['mpn']} — {c['supplier']} {c['supplier_pn']}; verify live price/stock and package" if c['mpn'] else 'Select exact MPN and verify supplier stock/footprint') if c['status']=='PLAN TO BUY / VERIFY' else 'Source from keyboard specialist' if c['status'].startswith('KEYPAD') else '')})
 inventory.append({'Reference':'U3 SOCKET','Board requirement':'28-pin DIP-28 ZIF socket','Quantity':1,'Status':'CONFIRMED OWNED','Evidence / action':'User previously confirmed the ZIF socket is already owned; verify lever orientation and footprint fit.'})
 inventory_fields=['Reference','Board requirement','Quantity','Status','Evidence / action']
 write_csv(PUR/'Inventory_Checklist.csv',inventory,inventory_fields)
 
 # Preserve the existing specialist-only list (MX switches, keycaps, case hardware and heatsink).
 oldpath=PUR/'6502_RevP_Order_and_Inventory.xlsx'
-old_other=[]
-if oldpath.exists():
-    old=load_workbook(oldpath,data_only=True,read_only=True)
-    if 'Other Suppliers' in old.sheetnames:
-        old_other=list(old['Other Suppliers'].iter_rows(values_only=True))
-if not old_other:
-    old_other=[('Reference','Quantity','Board value / description','PCB footprint','Ownership evidence / action')]
+other_csv=PUR/'Other_Suppliers_Order.csv'
+with other_csv.open(encoding='utf-8-sig',newline='') as f:
+    other_reader=csv.DictReader(f)
+    other_fields=other_reader.fieldnames or []
+    other_rows=list(other_reader)
+old_other=[tuple(other_fields)] + [tuple(row.get(k,'') for k in other_fields) for row in other_rows]
 
 # Rebuild a clean workbook with source-backed MPNs and clear order gates.
 wb=Workbook()
@@ -138,9 +134,9 @@ read.append(['6502 Hex Trainer Rev P — procurement workbook'])
 read.append(['Source','Active board.kicad_sch netlist exported by KiCad 10 and cross-checked against root board.kicad_pcb.'])
 read.append(['Design clock',"Y2 is the user's 1.000 MHz oscillator directly on CPU PHI0; no CPU divider. Y1 is the separate user-owned 1.8432 MHz oscillator; U11 divides it by four to 460.8 kHz for the ACIA."])
 read.append(['Confirmed owned','U1 CPU, U2 SRAM, U3 EEPROM, U4 VIA, U5 ACIA, Y1 1.8432 MHz oscillator, Y2 1.000 MHz oscillator and U3 28-pin ZIF socket.'])
-read.append(['Mouser search','Grouped by exact MPN and footprint where available; R11 has a generic search term because no MPN is assigned. This is not a live stock/price quote.'])
+read.append(['Mouser search','Grouped by exact MPN and footprint where available. R11 now uses Yageo MFR-25FBF52-10K, LCSC C1519255; check live stock and price before ordering.'])
 read.append(['Preferred suppliers','Supplier names and supplier part numbers are read from schematic fields. Where absent, search by MPN or choose a source; do not infer stock.'])
-read.append(['JLCPCB assembly','The current exporter reports 47 of 112 parts without JLCPCB/LCSC part numbers. PCB fabrication is separate from turnkey assembly; expect to hand-supply or hand-solder those parts.'])
+read.append(['JLCPCB assembly','The current exporter reports 46 of 112 parts without JLCPCB/LCSC part numbers. PCB fabrication is separate from turnkey assembly; expect to hand-supply or hand-solder those parts.'])
 read.append(['Other suppliers','MX switches/keycaps, M3 inserts/screws/washers and the TO-220 heatsink are listed separately.'])
 read.append(['Order gate','Prototype candidate only. Check the factory Gerber preview, MPN/package/lead pitch, power thermal margin and 5 V PDN before ordering.'])
 read.append(['Counts',f'{len(components)} PCB parts; {len(mouser_rows)} grouped Mouser search lines; {len(supplier_rows)} preferred-source order lines; {sum(c["status"]=="CONFIRMED OWNED" for c in components)+1} owned items including the ZIF socket.'])

@@ -2,11 +2,11 @@
 
 The editable KiCad sources were regenerated from live PCBKit project `pvooy7m2oxmlqdp6v` and are stored as 18,000-byte XZ multipart files in this folder. From the repository root, run `hardware/kicad/source/reassemble_sources.sh` to reconstruct `board.kicad_pcb`, `board.kicad_sch` and `DESIGN.md`.
 
-The current board has the user's confirmed keypad labels in 4×5 order `0123 / 4567 / 89AB / CDEF / RGSX`. The active schematic specifies C29 = 2.2 nF. This refresh replaces the older backup that still showed RESET/GO/STEP/EXAM and C29 = 3.9 nF.
+The current board has the user's confirmed keypad labels in 4×5 order `0123 / 4567 / 89AB / CDEF / RGSX`. The active schematic specifies C29 = 2.2 nF and R11 = Yageo MFR-25FBF52-10K (LCSC C1519255), matching R9/R10. R11 price snapshot: USD $0.020 each, stock 16,313 on 8 Dec 2026; recheck at order time. The source generator has also been reconciled with the active U10 heatsink description and user-owned 1 MHz Y2 oscillator (no inferred MPN).
 
 SHA-256 of the reassembled XZ streams:
-- `board.kicad_pcb.xz`: `6643dfdee73187341a291caa91b9f1c54bf018bddd79dde1cbd4ae06344b05bb`
-- `board.kicad_sch.xz`: `c572e84a126e8b090328922e1dcbe9d4c1d150feea1a2c8d641e659a31c63c9e`
-- `DESIGN.md.xz`: `637e08aa29d2c09ea1d266dbda12364e41966d19ddaa80dbeca1cdf81d77c4db`
+6643dfdee73187341a291caa91b9f1c54bf018bddd79dde1cbd4ae06344b05bb  board.kicad_pcb.xz
+4f2958431f55e2985fed8db8d6df90843d8668b3113bfd4922659d07806939f7  board.kicad_sch.xz
+da665ed040336f141ea58ad66d96c4bfab1a7729c29df9aeae9ac1578fee1e62  DESIGN.md.xz
 
 This source refresh does not imply production approval. See `hardware/kicad/REV_P_STATUS.md` and `manufacturing/PROTOTYPE_ORDER_READINESS_2026-12-08.md`.

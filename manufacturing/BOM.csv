@@ -72,7 +72,7 @@ R7,1,10k RESET_N pull-up,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Hor
 R8,1,10k pull-up for MC68B50 open-collector IRQ output,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MFR-25FBF52-10K,YAGEO,LCSC / JLCPCB,C1519255,,PLAN TO BUY / VERIFY,
 R9,1,10k W65C22S CB1 input pull-up,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MFR-25FBF52-10K,YAGEO,LCSC / JLCPCB,C1519255,,PLAN TO BUY / VERIFY,
 R10,1,10k W65C22S CA1 input pull-up,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MFR-25FBF52-10K,YAGEO,LCSC / JLCPCB,C1519255,,PLAN TO BUY / VERIFY,
-R11,1,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,,,,,PLAN TO BUY / VERIFY,
+R11,1,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MFR-25FBF52-10K,YAGEO,LCSC / JLCPCB,C1519255,,PLAN TO BUY / VERIFY,
 SW1,1,Key 0,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW2,1,Key 1,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW3,1,Key 2,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,

@@ -33,7 +33,7 @@ PZ254V-11-03P,1,TTL UART GND TX RX — no VCC,J3,"MPN from current schematic; ve
 PZ254V-11-02P,1,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",J4,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
 PZ254V-11-03P,1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,JP1,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
 MFR-25FBF52-10K,1,10k W65C22S CA1 input pull-up,R10,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
-"10k 1% 0.25W axial THT resistor, DIN0207, 10.16mm pitch",1,10k,R11,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
+MFR-25FBF52-10K,1,10k,R11,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
 MFR-25FTE52-63K4,1,63.4k 1% MAX7219 ISET (~10mA at 2.0V LED Vf),R3,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
 MFR-25FBF52-3K3,1,3.3k RDY pull-up,R4,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
 MFR-25FBF52-10K,1,10k NMI pull-up,R5,"MPN from current schematic; verify Mouser stock, package, lead pitch and price before purchase"
