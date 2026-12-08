@@ -37,3 +37,12 @@
 - Physical checks remain: CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM page timing/CE/WE/OE waveforms, full-image readback, 5 V ripple and temperature.
 
 **Disposition: first-prototype order candidate; not approved for production batch.**
+
+
+## Fresh follow-up — 8 Dec 2026, 17:12 Singapore time
+- Explicit PCBKit check on active `board.kicad_pcb`: no syntax problems, no DRC violations, nothing unconnected. Explicit check on `board.kicad_sch`: no syntax problems, no ERC violations. KiCad CLI 10.0.8 reports only 22 DRC / 23 ERC custom `parts` library configuration warnings; zero unconnected pads and zero footprint errors.
+- Fixed a real metadata-only schematic/PCB discrepancy: R11 footprint now carries hidden MPN `MFR-25FBF52-10K`, Manufacturer `YAGEO`, LCSC `C1519255`, Supplier `LCSC / JLCPCB` and Supplier Part Number `C1519255`. Follow-up comparison leaves only H1–H4 as intentional PCB-only mounting holes. No electrical geometry or nets changed.
+- Re-exported current board: https://pcbkit.io/api/downloads/91076422-48f2-4d9a-a653-c4004a3812a2/board-fab.zip (one-week link). 10 Gerbers, closed outline, 1,012 plated holes including three slots, 64 NPTH, 112 placements, 81 BOM lines; 46 parts still lack LCSC codes, so bare-board only.
+- Active-board enclosure check: 36/36 pass, min heatsink roof gap 2.50 mm. No enclosure rebuild was required because only hidden PCB metadata changed.
+- BOM exception: Y2 has no MPN recorded but is marked user-owned; not a purchase gap.
+- Adapter and exact 20-key legend-cap kit remain unresolved. Ktechs Keyreative blank Cherry-profile caps are a candidate only; exact coverage and price need confirmation.
