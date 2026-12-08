@@ -20,7 +20,7 @@ C25,100nF local decoupling for U14,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier 
 C26,100nF local decoupling for U15,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 C27,100nF local decoupling for U16,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 C28,100nF local bypass for 1.8432MHz oscillator Y1,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
-C29,3.9nF 50V C0G/NP0 THT high-frequency bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
+C29,2.2nF 50V C0G/NP0 THT high-frequency bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 C30,100nF,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 C31,330nF 50V THT local 7805 input bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
 C32,100nF 50V THT local 7805 output bypass,1,PLAN TO BUY / VERIFY,"Verify MPN, supplier stock and footprint before ordering"
