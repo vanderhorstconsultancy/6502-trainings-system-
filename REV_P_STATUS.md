@@ -34,3 +34,11 @@
 - Physical checks remain: CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM page timing/CE/WE/OE waveforms, full-image readback, 5 V ripple and temperature.
 
 **Disposition: first-prototype order candidate; not approved for production batch.**
+
+## 8 Dec verification and procurement update
+- Confirmed keypad legend matrix: 0–9, A–F, R/G/S/X in 4×5 order. Active switch value labels and current BOM exports now show SW17=R, SW18=G, SW19=S, SW20=X. Standard 1U MX-cross-stem caps are specified; supplier/model and profile remain unselected.
+- KiCad PCB check: no syntax problems, no DRC violations and nothing unconnected. Schematic/PCB comparison reports only the four intentional board-only mounting-hole footprints H1–H4.
+- KiCad schematic ERC: no syntax problems and no electrical-rule violations.
+- Enclosure recheck: all 36 checks pass. Base 245.8×205.8×14.1 mm and top 249.4×209.4×40.0 mm fit a 256×256 mm bed; minimum top-to-heatsink clearance 2.50 mm. Mechanical model still needs real display/heatsink confirmation before printing.
+- PJ-102A datasheet confirms a 5.5 mm outer / 2.00 mm inner mating diameter, centre contact on terminal 1. The exact adapter must therefore have a 5.5×2.0 mm plug, centre positive. No suitably documented 8 V/1 A Singapore-stock adapter with this exact plug was verified; do not substitute a 2.1 or 2.5 mm plug.
+- The workbook and compressed source/manufacturing archives have not yet been regenerated from these latest changes. Do not treat old workbook/ZIP packages as matching the current files.
