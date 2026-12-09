@@ -1,6 +1,6 @@
 # Rev P first-prototype order pack — 9 December 2026
 
-**Package SHA-256:** `18014e2bf9eebfd58bf8bf4f76d3ee319e57ad524c3a3b786e718eda4bf020fd`
+**Package SHA-256:** `6e41ce7e71aa8dedea43920c95f197b602ca38929175b3d080cacb569ba50564`
 
 The generated ZIP contains 75 files across six sections:
 1. Fresh 9 Dec PCB factory package (Gerbers, plated/non-plated drills, grouped factory BOM, CPL) and KiCad DRC/ERC reports.
@@ -12,12 +12,12 @@ The generated ZIP contains 75 files across six sections:
 
 ## Verified source
 - PCBKit project: `pvooy7m2oxmlqdp6v`; active root `board.kicad_pcb` and `board.kicad_sch`.
-- KiCad 10.0.8 direct DRC: 0 violations, 0 unconnected pads, 0 schematic parity issues.
-- KiCad 10.0.8 ERC: 0 errors.
+- KiCad 10.0.8 direct DRC rerun 9 Dec 2026 10:20 Singapore: 0 violations, 0 unconnected pads, 0 schematic parity issues.
+- KiCad 10.0.8 ERC rerun 9 Dec 2026 10:20 Singapore: 0 errors, 0 warnings.
 - Active schematic BOM: 112 unique references. Expanded factory BOM designators match all 112; factory CPL has 112 matching placements.
 - SW17–SW20 are Key R, G, S, X. The old 1 Dec `PICKPLACE_ALL_FRONT.csv` is stale and must not be used.
 - Fresh Gerber ZIP SHA-256: `fe42a054fd719f613432d3c3d848967baa3511cc2b1f5c5da59dc54cf10f8685`; ZIP integrity test passed.
-- Enclosure report: 36/36 CAD checks pass; 2.50 mm roof-to-heatsink gap accepted for prototype. Physical first-article fit remains necessary.
+- Enclosure check rerun 9 Dec 2026: all 36 CAD checks pass; 2.50 mm roof-to-heatsink gap accepted for prototype. Physical first-article fit remains necessary.
 - Firmware ROM SHA-256: `7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026`.
 
 ## Before checkout
