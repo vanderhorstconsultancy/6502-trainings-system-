@@ -1,6 +1,6 @@
 # Rev P purchasing files — order pack refreshed 9 December 2026
 
-This folder contains the per-reference component BOM, supplier search/order lists, inventory checklist and accessory order list. The complete first-prototype order package is documented in [ORDER_PACK_2026-12-09.md](ORDER_PACK_2026-12-09.md); the downloadable ZIP contains the updated Excel workbook, fresh Gerber/drill package, current design source, enclosure files, firmware and assembly checklist.
+This folder contains the per-reference component BOM, supplier search/order lists, inventory checklist and accessory order list. The complete refreshed ordering package is documented in [ORDER_PACK_2026-12-09.md](ORDER_PACK_2026-12-09.md). Its 80-file ZIP includes the updated Excel workbook, fresh Gerber/drill package, current design source, **reinforced 9 Dec enclosure**, firmware and assembly checklist. The previous full ZIP and 8 Dec enclosure are superseded.
 
 ## Current files
 - `Inventory_Checklist.csv` — user-owned items and items to source.
@@ -21,4 +21,4 @@ Adapter target: regulated 8 V DC, at least 1 A, centre-positive, with a 5.5 mm o
 ## Fabrication and prototype status
 The fresh 9 Dec factory export is for a two-layer 240 × 200 mm bare board: 10 Gerbers, closed outline, 1,012 plated holes including three slots, 64 NPTH, 112 placements and 81 grouped BOM lines. KiCad 10.0.8 direct DRC/ERC checks on the active PCBKit root source reported zero PCB violations, zero unconnected pads, zero schematic parity issues and zero ERC errors. The factory preview still needs manual inspection.
 
-46/112 components lack JLCPCB/LCSC codes; this is a bare-board + manual sourcing/assembly route, not turnkey assembly. The case CAD report records 36/36 checks passing and 2.50 mm heatsink clearance accepted for the first prototype. Measure actual regulator/heatsink temperature and 5 V ripple during first-article testing; neither is production sign-off. No order or paid print job has been placed.
+46/112 components lack JLCPCB/LCSC codes; this is a bare-board + manual sourcing/assembly route, not turnkey assembly. The reinforced case CAD report records 36/36 checks passing, with 2.0 mm nominal lid skirt, 2.4 mm main walls/roof and 2.50 mm heatsink clearance. Sampled STL analysis found isolated 1.72 mm corner transitions; see the wall-thickness review in the order pack. Measure actual regulator/heatsink temperature and 5 V ripple during first-article testing; neither is production sign-off. No order or paid print job has been placed.
