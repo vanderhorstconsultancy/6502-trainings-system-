@@ -1,25 +1,29 @@
-# Rev P enclosure print and thermal notes — 7 December 2026
+# Rev P enclosure print and thermal notes — 9 December 2026
 
-## Current case
-- Two-piece top/base enclosure for the 240 x 200 mm PCB.
-- Material changed from PETG to ASA after the 50 °C ambient heat model placed the PETG base at approximately 68 °C, leaving only 2 °C margin to the 70 °C softening limit.
-- ASA softening design limit used by the model: 95 °C. The modelled base and roof temperatures remain below this limit with useful margin.
-- FDM 0.4 mm nozzle, 2.4 mm walls, 0.5 mm board clearance, 256 x 256 mm bed.
-- Four M3 x 8 button-head screws and M3 heat-set inserts.
-- The EEPROM ZIF lever, reset button, displays, keypad and connectors remain accessible.
+## Current reinforced case
+- Two-piece top/base enclosure for the active 240 × 200 mm PCB.
+- ASA FDM, 0.4 mm nozzle, 0.2 mm layers, 256 × 256 × 256 mm bed.
+- Main walls/roof 2.4 mm nominal; lid locating skirt strengthened from 1.65 mm to 2.0 mm nominal. PCB edge clearance is 0.45 mm per side.
+- Base 245.7 × 205.7 × 14.1 mm; top 250.0 × 210.0 × 40.0 mm. The top is at the 250 mm usable bed limit (3 mm margin each side); avoid a brim extending beyond the plate.
+- Four 8 mm diameter PCB support posts, four M3 × 5.7 mm heat-set inserts, four M3 × 8 mm button-head screws.
+- PCBKit mechanical build: 36/36 checks passed, including fit, clearances, display sight lines, connector access, EEPROM ZIF access, mounting hardware and assembly sequence.
+
+## Thin-wall warning investigation
+The original lid locating skirt was approximately 1.65 mm thick and was a likely cause of the upload site's warning. The revised skirt is 2.0 mm nominal. Cooling-slot placement was updated to follow the new outer wall. The new top remains 250.0 × 210.0 mm and passes the 256 mm bed check.
+
+A sampled opposing-surface ray analysis of the revised STL found a 1.72 mm minimum at localized corner/transition regions; 1% of sampled values were at least 2.019 mm. The base also has a 1.72 mm localized minimum at corner transitions. Most sampled shell thickness is approximately 2.02 mm (base) and 2.42 mm (top). This is a sampling estimate, not an exhaustive CAD thickness map. A service with a strict 2.0 mm threshold may still flag the isolated corner transitions. Ask for the highlighted thin-wall region before changing geometry further.
 
 ## Regulator heatsink
 - U10 is ST L7805ABV, TO-220.
-- The previous MC33282 clip-on heatsink (about 21 °C/W) is replaced in the enclosure model by Aavid 523002B00000G, 13.6 °C/W, 25.4 x 12.7 x 29.97 mm.
-- The heatsink projects approximately 1.57 mm above the 28.4 mm roof and is exposed through the enlarged roof opening. Do not cover the fins.
-- The Aavid 5230-series datasheet states that a TO-220 mounting kit is required. Aavid 4880G is the candidate kit listed in purchasing; verify its exact fit and included insulating washer before assembly. U10 tab is GND, so do not isolate it unnecessarily; ensure the heatsink cannot contact any non-ground metalwork. Use a thin layer of thermal compound as specified by the mounting kit.
-- Keep fingers and wires clear of the exposed heatsink when powered; it may become hot.
+- Aavid 523002B00000G, 13.6 °C/W, 25.4 × 12.7 × 29.97 mm.
+- The heatsink projects approximately 1.57 mm above the 28.4 mm roof and is exposed through the roof opening. Do not cover the fins.
+- Aavid 4880G mounting kit remains a candidate; verify exact fit and insulating washer. U10 tab is GND; ensure heatsink cannot contact non-ground metalwork. Use thermal compound as required by mounting hardware.
 
 ## Print guidance
-- ASA requires an enclosed, ventilated printer and controlled cooling to limit warping on this large 240 x 200 mm case. Use the filament manufacturer's temperature profile.
-- If the printer cannot reliably print ASA at this size, order the case in PA12 nylon from a print service rather than reverting to PETG without a thermal re-test.
-- Print the smallest fit-critical test first (connector openings and lid locating lip), then the full base and top.
-- The 3D case model is a mechanical envelope; verify the actual purchased heatsink dimensions and mounting hardware before printing the final case.
+- Use ASA manufacturer's temperature profile, enclosed printer and controlled cooling to limit warping on this large part.
+- Print a small fit coupon for the lid locating skirt and connector openings first. Check slicer's perimeter preview at all corners and around the vents.
+- If ASA cannot be printed reliably, use PA12 service printing rather than reverting to PETG without thermal review.
+- The top is exactly at the 250 mm usable width allowed by PCBKit's 256 mm bed check. Do not add a brim that exceeds the plate.
 
 ## Measurements still required
-The thermal analysis is a simulation at 50 °C still-air ambient, not a bench measurement. On the assembled prototype, measure U10 case/heatsink, PCB under U10, case base and case roof at full display load. Also measure 5 V ripple at U6. Do not approve a production batch until these measurements are recorded.
+The thermal analysis is a simulation, not a bench measurement. On the assembled prototype, measure U10 case/heatsink, PCB under U10, case base and roof at full display load; also measure 5 V ripple at U6. No impact/drop test or formal mechanical stress analysis has been performed. Do not approve a production batch until physical tests are recorded.
