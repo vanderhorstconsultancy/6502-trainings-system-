@@ -20,7 +20,7 @@ The three SGD-priced rows total **SGD 78.74 before GST and shipping**. The heats
 
 ## Not priced / still needs a selection
 
-- 20 MX-compatible 1U keycaps with the requested legends: 0–9, A–F, RESET, GO, STEP and EXAM. Confirm MX cross stem and profile before ordering.
+- 20 MX-compatible 1U keycaps with the user-confirmed legends: 0–9, A–F, R, G, S and X (4×5 layout: 0 1 2 3 / 4 5 6 7 / 8 9 A B / C D E F / R G S X). Confirm MX cross stem, profile and exact pack contents before ordering.
 - Regulated 8 V DC, 1 A adapter, 5.5 x 2.0 mm centre-positive. 9 V is a fallback. No exact MPN selected yet.
 - Four M3 x 5.7 mm heat-set inserts and four M3 x 8 mm button-head screws. Confirm insert outer knurl diameter matches the case pockets.
 - ASA or PA12 case printing service price. The two STEP/STL shells are in `enclosure/` and both fit separately on a 256 x 256 mm bed.
