@@ -46,3 +46,12 @@
 - Active-board enclosure check: 36/36 pass, min heatsink roof gap 2.50 mm. No enclosure rebuild was required because only hidden PCB metadata changed.
 - BOM exception: Y2 has no MPN recorded but is marked user-owned; not a purchase gap.
 - Adapter and exact 20-key legend-cap kit remain unresolved. Ktechs Keyreative blank Cherry-profile caps are a candidate only; exact coverage and price need confirmation.
+
+## Fresh automation follow-up — 12 Dec 2026, 05:32 SGT
+
+- Re-opened the active PCBKit project `pvooy7m2oxmlqdp6v` and confirmed the root design identity remains unchanged: `board.kicad_sch` SHA-256 `e6393636eb9bfc07950441f93089445abc416f66726ce607cb98021238dd0427`; `board.kicad_pcb` SHA-256 `dff3cb57e2b802e8406860777159d956a0a90a91e26515cee066771a7b2f798f`.
+- Explicitly targeted `board.kicad_pcb` for the enclosure check because the PCBKit project contains 148 PCB files. Fresh enclosure check: **36/36 passed, 0 failed**. Base 245.7 × 205.7 × 14.1 mm; top 250 × 210 × 40 mm; 256 mm printer envelope; zero detected overlaps; minimum top-to-Aavid 523002B00000G heatsink gap 2.50 mm. STL, STEP and 3MF outputs remain present. This is CAD verification only, not printed-fit or strength validation.
+- Fresh KiCad ERC/DRC calls were attempted separately against root `board.kicad_sch` and `board.kicad_pcb`, but PCBKit returned “Your computer went away” for both. Therefore no new ERC/DRC result is claimed in this follow-up; the previous zero-violation checks remain historical evidence only.
+- Purchasing files were inspected. The 7 Dec special-parts price snapshot is historical and explicitly not a live quotation. The 9 Dec purchasing README correctly retains the confirmed 20 legends `0–9, A–F, R, G, S, X`, but exact 1U MX-cross coverage/profile is still unconfirmed. Adapter remains unselected: regulated 8 V DC, ≥1 A, centre-positive, exact 5.5 × 2.0 mm plug for CUI PJ-102A. No BOM, order list, inventory or workbook edits were justified without a verified SKU/price.
+- The active PCB and schematic were not modified. The PCBKit project directory is not itself a Git checkout; this status update is committed to the GitHub backup only.
+- Disposition remains **first-prototype candidate, not production-approved and not turnkey-assembly-ready**. The 46/112 JLCPCB/LCSC code gap, placement/rotation preview, adapter/keycap confirmation, regulator thermal model (93.2 °C at 50 °C ambient) and MAX7219 U6 PDN peak (3.2 Ω at 37.6 MHz) remain open. Measure actual regulator/heatsink temperature and 5 V ripple on the first article.
