@@ -9,7 +9,7 @@ Versioned engineering backup for the integrated 6502 trainer. This repository co
 - Eight 0.56-inch displays driven by MAX7219; 4 × 5 mechanical keypad.
 - Regulated 8 V DC input preferred (9 V fallback only after headroom/thermal review), fuse, TVS, series reverse-polarity diode and L7805 regulator; optional protected 5 V TTL input selected separately. J1 requires a 5.5 mm OD / 2.0 mm ID centre-positive plug; do not assume a 2.1 mm plug fits.
 - EEPROM /WE is controlled by VIA PB7 with a 10 kΩ pull-up interlock.
-- ASA two-piece enclosure; fresh 9 Dec 2026 check: 36/36 mechanical checks pass; Aavid 523002B00000G 13.6 °C/W heatsink envelope is included. CAD checks are not impact/drop certification.
+- ASA two-piece enclosure; fresh active-root check 11 Dec 2026: 36/36 mechanical checks pass; Aavid 523002B00000G 13.6 °C/W heatsink envelope is included. CAD checks are not impact/drop certification.
 
 ## Where the current files are
 - `firmware/`: BIOS, monitor, Microsoft BASIC, SRAM EEPROM updater, host serial flasher, regression tests, current 32 KiB ROM binary and Intel HEX.
@@ -22,14 +22,12 @@ Versioned engineering backup for the integrated 6502 trainer. This repository co
 ## Firmware verification
 The latest 32 KiB ROM SHA-256 is `7a785392f5fb45f58844a664abe6ace7c795fa02f7dd78879aaed0d1fa421026`. Six firmware regression tests and Intel HEX verification pass. The SRAM updater has been tested in simulation: 512 CRC-checked pages, all 32,750 writable EEPROM bytes read back, PB7 write protection restored. Physical EEPROM timing is not yet verified.
 
-## Latest fresh hardware audit — 9 Dec 2026, 17:10 SGT
-See [fresh verification and sourcing audit](documentation/REV_P_FRESH_AUDIT_2026-12-09_1710_SGT.md).
-- Explicit active root schematic ERC: zero violations. Active root PCB DRC: zero violations, nothing unconnected.
-- Schematic/PCB comparison reports only four extra footprints H1–H4, the intentional mounting holes.
-- Fresh fabrication export: 2 layers, 240 × 200 mm, 10 Gerbers, 1,012 plated holes (3 slots), 64 NPTH, 112 placements, 81 BOM lines. 46/112 parts lack LCSC/JLCPCB codes; bare-board + manual sourcing only. Factory placement preview still requires inspection.
-- Enclosure: 36/36 CAD checks pass; minimum listed roof-to-heatsink gap 2.50 mm.
-- Updated thermal model: U10 board temperature 93.2 °C at 50 °C still air (model limit 85 °C; estimated regulator dissipation 1.13 W).
-- Updated +5 V PDN model: 3.2 Ω peak at 37.6 MHz at U6 versus 1.64 Ω target; modelled 152 mA step corresponds to 487 mV. These are simulations, not measured results.
+## Latest active-root hardware audit — 11 Dec 2026, 19:19 SGT
+See [fresh active-root verification](documentation/REV_P_FRESH_ACTIVE_ROOT_AUDIT_2026-12-11_1919_SGT.md).
+- Explicit PCBKit checks on root `board.kicad_sch` and `board.kicad_pcb`: no syntax problems, zero ERC violations, zero DRC violations and nothing unconnected. The board/schematic comparison reports only four extra PCB footprints H1–H4, the intentional mounting holes at the board corners.
+- Fresh active-root enclosure check: all 36 mechanical checks pass. Base 245.7 × 205.7 × 14.1 mm; top 250 × 210 × 40 mm; 256 × 256 mm printer envelope; zero overlaps; minimum roof-to-heatsink gap 2.50 mm. Physical print tolerance/strength is not certified.
+- Fresh thermal model: U10 board temperature 93.2 °C at 50 °C still-air assumption, with 1.13 W regulator dissipation (model reference 85 °C). Fresh +5 V PDN peak at MAX7219 U6 is 3.2 Ω at 37.6 MHz versus 1.64 Ω target; sampled 100 MHz value is 2.32 Ω. These are simulations, not measurements.
+- Fresh fabrication export: 2 layers, 240 × 200 mm, closed outline, 10 Gerbers, 1,012 plated holes (3 slots), 64 NPTH, 112 placements and 81 BOM lines. 46/112 parts lack LCSC/JLCPCB codes; bare-board plus manual sourcing only. Inspect factory placement/rotation preview before any order.
 
 ## Release status — first prototype only
-The board is **not approved for production**. The fresh thermal and +5 V PDN models show risks that require physical first-article measurements. The adapter SKU is unresolved: regulated 8 V DC, at least 1 A, centre-positive, exact 5.5 × 2.0 mm plug required. Keycap kit coverage of all 20 required 1U legends remains unconfirmed. Inspect the factory placement preview before ordering. Physical checks still required for CPU/ACIA clocks, UART, keypad, display, EEPROM page-write timing/readback, 5 V ripple and regulator/case temperatures. No order or paid print job has been submitted.
+The board is **not approved for production**. The thermal and +5 V PDN models require physical first-article measurements. The adapter SKU remains unresolved: regulated 8 V DC, at least 1 A, centre-positive, exact 5.5 × 2.0 mm plug required. Keycap legends are fixed at 0–9, A–F, R, G, S, X; the exact 20 × 1U MX-cross keycap product/profile and delivered price are not yet confirmed. Physical checks still required for CPU/ACIA clocks, UART, keypad, display, EEPROM page-write timing/readback, 5 V ripple and regulator/case temperatures. No order or paid print job has been submitted.
