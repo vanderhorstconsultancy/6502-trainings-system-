@@ -1,4 +1,4 @@
-﻿Reference,Board requirement,Quantity,Status,Evidence / action
+Reference,Board requirement,Quantity,Status,Evidence / action
 C1,680uF 25V input bulk after reverse protection,1,PLAN TO BUY / VERIFY,EEU-FR1E681 — DigiKey Singapore P14422-ND; verify live price/stock and package
 C2,220uF 35V 5V output bulk,1,PLAN TO BUY / VERIFY,UHE1V221MPD — DigiKey Singapore 493-1578-ND; verify live price/stock and package
 C3,100nF system 5V rail bypass,1,PLAN TO BUY / VERIFY,K104K15X7RF5TH5V — RS Components 736-8839P; verify live price/stock and package
@@ -94,21 +94,35 @@ SW18,Key G,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW19,Key S,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW20,Key X,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,B3F-1000 — LCSC / JLCPCB C93157; verify live price/stock and package
-U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU
-U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM
-U3,AT28C256E 32K EEPROM,1,CONFIRMED OWNED,User-owned 32K EEPROM
-U4,W65C22S VIA,1,CONFIRMED OWNED,User-owned 6522 VIA
-U5,MC68B50CP ACIA,1,CONFIRMED OWNED,User-owned ACIA
-U6,MAX7219CNG,1,PLAN TO BUY / VERIFY,MAX7219CNG+ — LCSC / JLCPCB C29160; verify live price/stock and package
-U7,74LS138 address decoder,1,PLAN TO BUY / VERIFY,SN74LS138N — LCSC / JLCPCB C352964; verify live price/stock and package
-U8,74LS00 glue logic,1,PLAN TO BUY / VERIFY,SN74LS00N — LCSC / JLCPCB C181629; verify live price/stock and package
-U9,74LS04 inverter,1,PLAN TO BUY / VERIFY,SN74LS04N — LCSC / JLCPCB C183657; verify live price/stock and package
+U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U3,AT28C256E 32K EEPROM,1,CONFIRMED OWNED,User-owned 32K EEPROM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U4,W65C22S VIA,1,CONFIRMED OWNED,User-owned 6522 VIA LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U5,MC68B50CP ACIA,1,CONFIRMED OWNED,User-owned ACIA LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U6,MAX7219CNG,1,PLAN TO BUY / VERIFY,MAX7219CNG+ — LCSC / JLCPCB C29160; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U7,74LS138 address decoder,1,PLAN TO BUY / VERIFY,SN74LS138N — LCSC / JLCPCB C352964; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U8,74LS00 glue logic,1,PLAN TO BUY / VERIFY,SN74LS00N — LCSC / JLCPCB C181629; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U9,74LS04 inverter,1,PLAN TO BUY / VERIFY,SN74LS04N — LCSC / JLCPCB C183657; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 U10,"ST L7805ABV 5V 2% linear regulator, TO-220 with Aavid 523002B00000G 13.6C/W TO-220 heatsink",1,PLAN TO BUY / VERIFY,L7805ABV — LCSC / JLCPCB C16807; verify live price/stock and package
-U11,SN74LS74AN ACIA divide-by-four clock stages,1,PLAN TO BUY / VERIFY,SN74LS74AN — LCSC / JLCPCB C1523173; verify live price/stock and package
-U13,SN74LS138N I/O register 3-to-8 decoder,1,PLAN TO BUY / VERIFY,SN74LS138N — LCSC / JLCPCB C352964; verify live price/stock and package
-U14,SN74LS688N 8-bit address equality comparator,1,PLAN TO BUY / VERIFY,SN74LS688N — LCSC / JLCPCB C1523715; verify live price/stock and package
-U15,SN74LS08N AND gates for VIA and I/O select,1,PLAN TO BUY / VERIFY,SN74LS08N — LCSC / JLCPCB C2869595; verify live price/stock and package
-U16,SN74LS32N OR gates for I/O and ACIA decode,1,PLAN TO BUY / VERIFY,SN74LS32N — LCSC / JLCPCB C273644; verify live price/stock and package
+U11,SN74LS74AN ACIA divide-by-four clock stages,1,PLAN TO BUY / VERIFY,SN74LS74AN — LCSC / JLCPCB C1523173; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U13,SN74LS138N I/O register 3-to-8 decoder,1,PLAN TO BUY / VERIFY,SN74LS138N — LCSC / JLCPCB C352964; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U14,SN74LS688N 8-bit address equality comparator,1,PLAN TO BUY / VERIFY,SN74LS688N — LCSC / JLCPCB C1523715; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U15,SN74LS08N AND gates for VIA and I/O select,1,PLAN TO BUY / VERIFY,SN74LS08N — LCSC / JLCPCB C2869595; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U16,SN74LS32N OR gates for I/O and ACIA decode,1,PLAN TO BUY / VERIFY,SN74LS32N — LCSC / JLCPCB C273644; verify live price/stock and package LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 Y1,MXO45HS-3C-1M843200,1,CONFIRMED OWNED,User-owned 1.8432 MHz oscillator
 Y2,1.000 MHz TTL CPU oscillator (user-owned),1,CONFIRMED OWNED,User-owned 1.000 MHz CPU oscillator; exact MPN not recorded
 U3 SOCKET,28-pin DIP-28 ZIF socket,1,CONFIRMED OWNED,User previously confirmed the ZIF socket is already owned; verify lever orientation and footprint fit.
+U1 SOCKET,DIP-40 wide socket for CPU position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include CPU IC.
+U2 SOCKET,DIP-28 wide socket for SRAM position,1,PLAN TO BUY / VERIFY,TE 1-2199299-2 — DigiKey A120354-ND; assembly socket only; do not include SRAM IC.
+U4 SOCKET,DIP-40 wide socket for VIA position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include VIA IC.
+U5 SOCKET,DIP-24 wide socket for ACIA position,1,PLAN TO BUY / VERIFY,CNC Tech 245-24-1-06 — DigiKey 1175-1480-ND; verify pin style/diameter vs PCB drill.
+U6 SOCKET,DIP-24 narrow socket for MAX7219 position,1,PLAN TO BUY / VERIFY,TE 1-2199298-8 — Mouser 571-1-2199298-8; assembly socket only; no MAX7219 IC.
+U7 SOCKET,DIP-16 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-4 — DigiKey A120349-ND; assembly socket only.
+U8 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
+U9 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
+U11 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
+U13 SOCKET,DIP-16 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-4 — DigiKey A120349-ND; assembly socket only.
+U14 SOCKET,DIP-20 narrow socket,1,PLAN TO BUY / VERIFY,CNC Tech 243-20-1-03 — DigiKey 1175-1479-ND; assembly socket only.
+U15 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
+U16 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
+Y2 SOCKET,DIP-14 narrow socket for owner 1.000 MHz oscillator,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; fit socket only; oscillator remains owner-supplied.

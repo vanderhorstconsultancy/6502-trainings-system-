@@ -55,3 +55,12 @@
 - Purchasing files were inspected. The 7 Dec special-parts price snapshot is historical and explicitly not a live quotation. The 9 Dec purchasing README correctly retains the confirmed 20 legends `0–9, A–F, R, G, S, X`, but exact 1U MX-cross coverage/profile is still unconfirmed. Adapter remains unselected: regulated 8 V DC, ≥1 A, centre-positive, exact 5.5 × 2.0 mm plug for CUI PJ-102A. No BOM, order list, inventory or workbook edits were justified without a verified SKU/price.
 - The active PCB and schematic were not modified. The PCBKit project directory is not itself a Git checkout; this status update is committed to the GitHub backup only.
 - Disposition remains **first-prototype candidate, not production-approved and not turnkey-assembly-ready**. The 46/112 JLCPCB/LCSC code gap, placement/rotation preview, adapter/keycap confirmation, regulator thermal model (93.2 °C at 50 °C ambient) and MAX7219 U6 PDN peak (3.2 Ω at 37.6 MHz) remain open. Measure actual regulator/heatsink temperature and 5 V ripple on the first article.
+
+
+## Assembly scope clarification — 12 Dec 2026
+- User instruction: **do not include or fit IC chips in the assembly kit; include the corresponding sockets, including the U3 28-pin ZIF socket.**
+- Active PCB footprint inspection confirms 15 socket footprints: U1,U2,U3,U4,U5,U6,U7,U8,U9,U11,U13,U14,U15,U16 and Y2. U3 ZIF is already user-owned; include it as customer-supplied. Source the other 14 sockets.
+- The assembler leaves all IC chips out; the owner inserts them after power/polarity/clock checks. Y2's owner-owned 1.000 MHz oscillator is also left out; install a DIP-14 socket at Y2. U10 is the non-socketed TO-220 regulator and remains in the normal component assembly scope.
+- Socket-only BOM: `manufacturing/ASSEMBLY_SOCKET_BOM.csv`; detailed scope: `documentation/ASSEMBLY_SCOPE_2026-12-12.md`; workbook tab: `Assembly Socket BOM`.
+- Indicative exact-quantity price snapshot for 14 purchased sockets: S$11.16 before GST/shipping; verify live stock, checkout prices and U5 socket pin geometry before ordering.
+- This clarifies assembly scope only. Active schematic and PCB are unchanged. No order/payment was made.

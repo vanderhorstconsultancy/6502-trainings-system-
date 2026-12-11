@@ -41,3 +41,6 @@
 - [ ] EEPROM updater tested end-to-end, or explicitly disabled and external programming procedure accepted.
 - [ ] Hardware bring-up checks signed off before any production batch.
 - [ ] Re-export Gerbers and record SHA256 after any board change.
+
+## Assembly provider instruction — 12 December 2026
+**Do not supply or install the IC chips. Install the empty sockets only, including the U3 28-pin ZIF socket.** The U3 ZIF socket is customer-owned and will be supplied to the assembler. Fit the DIP-14 socket at Y2, but leave the owner's 1.000 MHz oscillator out. Do not install any IC chips at U1,U2,U3,U4,U5,U6,U7,U8,U9,U11,U13,U14,U15 or U16. The owner will insert the chips with power disconnected after power, polarity and clock checks. U10 is a non-socketed TO-220 regulator and remains a normal board component. Use `manufacturing/ASSEMBLY_SOCKET_BOM.csv` for socket references, footprints, quantities and supplier candidates. Confirm the assembler accepts through-hole socket soldering; this is not a turnkey JLC assembly pack.

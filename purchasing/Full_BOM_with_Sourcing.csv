@@ -1,4 +1,4 @@
-﻿Reference,Quantity,Value / description,Footprint,Manufacturer Part Number,Manufacturer,Preferred supplier,Supplier part number,Supplier URL,Ownership / purchase status,Notes
+Reference,Quantity,Value / description,Footprint,Manufacturer Part Number,Manufacturer,Preferred supplier,Supplier part number,Supplier URL,Ownership / purchase status,Notes
 C1,1,680uF 25V input bulk after reverse protection,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,EEU-FR1E681,Panasonic Industry,DigiKey Singapore,P14422-ND,https://www.digikey.sg/en/products/detail/panasonic-industry/EEU-FR1E681/2433556,PLAN TO BUY / VERIFY,
 C2,1,220uF 35V 5V output bulk,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,UHE1V221MPD,Nichicon,DigiKey Singapore,493-1578-ND,https://www.digikey.sg/en/products/detail/nichicon/UHE1V221MPD/589319,PLAN TO BUY / VERIFY,
 C3,1,100nF system 5V rail bypass,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,K104K15X7RF5TH5V,Vishay,RS Components,736-8839P,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839,PLAN TO BUY / VERIFY,
@@ -94,20 +94,20 @@ SW18,1,Key G,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,Digi
 SW19,1,Key S,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW20,1,Key X,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,MX2A-11NW,CHERRY,DigiKey Singapore,1644-MX2A-11NW-ND,https://www.digikey.sg/en/products/detail/cherry-americas-llc/MX2A-11NW/21738444,KEYPAD SWITCH — outside Mouser,
 SW21,1,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",parts:PB_OMRON_B3F-1000,B3F-1000,Omron,LCSC / JLCPCB,C93157,,PLAN TO BUY / VERIFY,
-U1,1,R65C02P3 6502 CPU,Package_DIP:DIP-40_W15.24mm_Socket,R65C02P3,Rockwell,,,,CONFIRMED OWNED,User-owned 6502 CPU
-U2,1,HM62256ALP-10 32K SRAM,Package_DIP:DIP-28_W15.24mm_Socket,HM62256ALP-10,Hitachi,,,,CONFIRMED OWNED,User-owned 32K SRAM
-U3,1,AT28C256E 32K EEPROM,parts:DIP-28_W15.24mm_ZIF_Socket,AT28C256E-15PU,Atmel / Microchip,,,,CONFIRMED OWNED,User-owned 32K EEPROM
-U4,1,W65C22S VIA,Package_DIP:DIP-40_W15.24mm_Socket,W65C22S6TPG-14,Western Design Center,,,,CONFIRMED OWNED,User-owned 6522 VIA
-U5,1,MC68B50CP ACIA,Package_DIP:DIP-24_W15.24mm_Socket,MC68B50CP,Motorola,,,,CONFIRMED OWNED,User-owned ACIA
-U6,1,MAX7219CNG,Package_DIP:DIP-24_W7.62mm_Socket,MAX7219CNG+,Maxim Integrated / Analog Devices,LCSC / JLCPCB,C29160,,PLAN TO BUY / VERIFY,
-U7,1,74LS138 address decoder,Package_DIP:DIP-16_W7.62mm_Socket,SN74LS138N,Texas Instruments,LCSC / JLCPCB,C352964,,PLAN TO BUY / VERIFY,
-U8,1,74LS00 glue logic,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS00N,Texas Instruments,LCSC / JLCPCB,C181629,,PLAN TO BUY / VERIFY,
-U9,1,74LS04 inverter,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS04N,Texas Instruments,LCSC / JLCPCB,C183657,,PLAN TO BUY / VERIFY,
-U10,1,"ST L7805ABV 5V 2% linear regulator, TO-220 with Aavid 523002B00000G 13.6C/W TO-220 heatsink",parts:TO-220-3_Vertical,L7805ABV,STMicroelectronics,LCSC / JLCPCB,C16807,,PLAN TO BUY / VERIFY,
-U11,1,SN74LS74AN ACIA divide-by-four clock stages,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS74AN,Texas Instruments,LCSC / JLCPCB,C1523173,,PLAN TO BUY / VERIFY,
-U13,1,SN74LS138N I/O register 3-to-8 decoder,Package_DIP:DIP-16_W7.62mm_Socket,SN74LS138N,Texas Instruments,LCSC / JLCPCB,C352964,,PLAN TO BUY / VERIFY,
-U14,1,SN74LS688N 8-bit address equality comparator,Package_DIP:DIP-20_W7.62mm_Socket,SN74LS688N,Texas Instruments,LCSC / JLCPCB,C1523715,,PLAN TO BUY / VERIFY,
-U15,1,SN74LS08N AND gates for VIA and I/O select,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS08N,Texas Instruments,LCSC / JLCPCB,C2869595,,PLAN TO BUY / VERIFY,
-U16,1,SN74LS32N OR gates for I/O and ACIA decode,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS32N,Texas Instruments,LCSC / JLCPCB,C273644,,PLAN TO BUY / VERIFY,
+U1,1,R65C02P3 6502 CPU,Package_DIP:DIP-40_W15.24mm_Socket,R65C02P3,Rockwell,,,,CONFIRMED OWNED,User-owned 6502 CPU LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U2,1,HM62256ALP-10 32K SRAM,Package_DIP:DIP-28_W15.24mm_Socket,HM62256ALP-10,Hitachi,,,,CONFIRMED OWNED,User-owned 32K SRAM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U3,1,AT28C256E 32K EEPROM,parts:DIP-28_W15.24mm_ZIF_Socket,AT28C256E-15PU,Atmel / Microchip,,,,CONFIRMED OWNED,User-owned 32K EEPROM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U4,1,W65C22S VIA,Package_DIP:DIP-40_W15.24mm_Socket,W65C22S6TPG-14,Western Design Center,,,,CONFIRMED OWNED,User-owned 6522 VIA LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U5,1,MC68B50CP ACIA,Package_DIP:DIP-24_W15.24mm_Socket,MC68B50CP,Motorola,,,,CONFIRMED OWNED,User-owned ACIA LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U6,1,MAX7219CNG,Package_DIP:DIP-24_W7.62mm_Socket,MAX7219CNG+,Maxim Integrated / Analog Devices,LCSC / JLCPCB,C29160,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U7,1,74LS138 address decoder,Package_DIP:DIP-16_W7.62mm_Socket,SN74LS138N,Texas Instruments,LCSC / JLCPCB,C352964,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U8,1,74LS00 glue logic,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS00N,Texas Instruments,LCSC / JLCPCB,C181629,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U9,1,74LS04 inverter,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS04N,Texas Instruments,LCSC / JLCPCB,C183657,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U10,1,"ST L7805ABV 5V 2% linear regulator, TO-220 with Aavid 523002B00000G 13.6C/W TO-220 heatsink",parts:TO-220-3_Vertical,L7805ABV,STMicroelectronics,LCSC / JLCPCB,C16807,,PLAN TO BUY / VERIFY,Non-socketed TO-220 regulator; remains a normal board assembly component.
+U11,1,SN74LS74AN ACIA divide-by-four clock stages,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS74AN,Texas Instruments,LCSC / JLCPCB,C1523173,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U13,1,SN74LS138N I/O register 3-to-8 decoder,Package_DIP:DIP-16_W7.62mm_Socket,SN74LS138N,Texas Instruments,LCSC / JLCPCB,C352964,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U14,1,SN74LS688N 8-bit address equality comparator,Package_DIP:DIP-20_W7.62mm_Socket,SN74LS688N,Texas Instruments,LCSC / JLCPCB,C1523715,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U15,1,SN74LS08N AND gates for VIA and I/O select,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS08N,Texas Instruments,LCSC / JLCPCB,C2869595,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
+U16,1,SN74LS32N OR gates for I/O and ACIA decode,Package_DIP:DIP-14_W7.62mm_Socket,SN74LS32N,Texas Instruments,LCSC / JLCPCB,C273644,,PLAN TO BUY / VERIFY,LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 Y1,1,MXO45HS-3C-1M843200,Oscillator:Oscillator_DIP-8,MXO45HS-3C-1M843200,CTS-Frequency Controls,,,,CONFIRMED OWNED,User-owned 1.8432 MHz oscillator
-Y2,1,1.000 MHz TTL CPU oscillator (user-owned),Package_DIP:DIP-14_W7.62mm_Socket,,,,,,CONFIRMED OWNED,User-owned 1.000 MHz CPU oscillator; exact MPN not recorded
+Y2,1,1.000 MHz TTL CPU oscillator (user-owned),Package_DIP:DIP-14_W7.62mm_Socket,,,,,,CONFIRMED OWNED,User-owned 1.000 MHz CPU oscillator; exact MPN not recorded Owner-supplied oscillator module; assembler fits only the DIP-14 socket at Y2.

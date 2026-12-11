@@ -25,3 +25,9 @@ Fresh PCBKit checks on 9 Dec 2026: active root schematic ERC has zero violations
 46/112 components lack JLCPCB/LCSC codes; this is a bare-board + manual sourcing/assembly route, not turnkey assembly. The reinforced case CAD report records 36/36 checks passing, with 2.0 mm nominal lid skirt, 2.4 mm main walls/roof and 2.50 mm heatsink clearance. Sampled STL analysis found isolated 1.72 mm corner transitions; see the wall-thickness review in the order pack.
 
 Fresh modelled thermal result: U10 board temperature 93.2 °C at 50 °C still air, above the 85 °C model limit; estimated regulator dissipation 1.13 W. Fresh +5 V PDN result: 3.2 Ω at 37.6 MHz at U6 versus 1.64 Ω target. These are model outputs, not measured temperature/ripple. Measure regulator/heatsink temperatures and 5 V ripple under full display load during first-article testing. No order or paid print job has been submitted.
+
+
+## Assembly scope — sockets only (12 Dec 2026)
+The assembler must **not supply or fit IC chips**. Fit empty sockets at U1–U9, U11, U13–U16 and a DIP-14 socket at Y2. Include the user-owned U3 28-pin ZIF socket as a customer-supplied assembly item. The owner inserts all IC chips and the Y2 oscillator after power/polarity/clock checks. U10 is a non-socketed TO-220 regulator and remains a normal component in the general board assembly scope.
+
+Use [`../manufacturing/ASSEMBLY_SOCKET_BOM.csv`](../manufacturing/ASSEMBLY_SOCKET_BOM.csv) as the assembler's socket list and the workbook's **Assembly Socket BOM** tab. Do not send the chip rows in `Full_BOM_with_Sourcing.csv` as an IC supply list for assembly; those remain the loose-component inventory/purchase record. There are 15 socket positions: 14 sockets to source and one user-owned U3 ZIF socket. Indicative exact-quantity unit-price subtotal for the 14 sockets is S$11.16 before GST/shipping; all distributor stock/price snapshots must be rechecked at checkout.
