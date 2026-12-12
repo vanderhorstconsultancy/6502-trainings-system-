@@ -60,3 +60,16 @@ Measure 5 V ripple, regulator/heatsink temperature, CPU/ACIA clocks, UART levels
 - No schematic, PCB, enclosure source, BOM quantities, order lists, inventory checklist or workbook was modified. No purchase, payment or irreversible external action was made.
 
 **Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
+
+
+## Scheduled verification and U5 supplier correction — 12 Dec 2026, 19:18 SGT
+
+- Re-opened GitHub `main` and active PCBKit project `pvooy7m2oxmlqdp6v` before changes. Active root schematic SHA-256 remains `e6393636eb9bfc07950441f93089445abc416f66726ce607cb98021238dd0427`; active root PCB SHA-256 remains `dff3cb57e2b802e8406860777159d956a0a90a91e26515cee066771a7b2f798f`. No electrical design file was changed.
+- Fresh explicit schematic ERC: no syntax problems and no violations. Fresh PCB DRC: no syntax problems, no DRC violations and no unconnected pads. PCBKit's schematic/PCB parity report lists only H1–H4 as extra PCB footprints, the four intentional mounting holes; its overall comparison therefore reports those four mechanical-only differences, not connected-pad net mismatches.
+- Fresh active-board enclosure check: **36/36 pass**. Base 245.7 × 205.7 × 14.1 mm; top 250.0 × 210.0 × 40.0 mm; each fits 256 mm bed; no overlaps; minimum roof-to-Aavid heatsink clearance 2.50 mm. STL, STEP and 3MF outputs are present. This is CAD-only, not physical fit/strength validation.
+- Fresh supplier-page review resolved the obsolete U5 DigiKey SKU: CNC Tech 245-24-1-06 is currently listed as **1175-2554-ND**, not the older 1175-1480-ND in the order documents. Current DigiKey Singapore listing: **S$1.47 each**, 806 listed in stock, 20-week manufacturer lead time; confirms 24-position through-hole kinked-pin socket, 2.54 mm post pitch, 15.24 mm row spacing and 3.15 mm termination-post length. It does **not** publish post diameter. Since the active PCB drill is 0.80 mm, U5 remains a candidate only until the post diameter is confirmed with the supplier or a physical sample.
+- Corrected the stale U5 supplier SKU and clarified this dimensional hold in `manufacturing/ASSEMBLY_SOCKET_BOM.csv`, `purchasing/Other_Suppliers_Order.csv` and `purchasing/Inventory_Checklist.csv`. No quantities, price, or approval status were changed. The same three GitHub files were updated sequentially and fetched again for verification.
+- Ktechs White on Black with Sublegends remains S$35, 143-key Cherry-profile PBT dye-sub, but listing does not expose a key-by-key kit map confirming all required 20 1U legends. Exact coverage remains unverified. No exact regulated 8 V, ≥1 A, centre-positive 5.5 × 2.0 mm adapter SKU found; 2.1/2.5 mm plugs remain rejected.
+- No PCB/schematic geometry, BOM quantities, or purchase authorization changed. No orders, payments or irreversible external changes were made. Workbook binary copies were not modified in this run; reconcile/regenerate them with the corrected text CSVs before treating the purchasing pack as fully synchronized.
+
+**Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
