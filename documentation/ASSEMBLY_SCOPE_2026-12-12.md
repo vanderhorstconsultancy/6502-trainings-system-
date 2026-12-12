@@ -38,3 +38,8 @@
 2. Owner inspects soldering, shorts, polarity, 5 V rail and clock signals.
 3. Owner inserts ICs with power disconnected, observing pin-1/notch orientation.
 4. Owner inserts Y2 1.000 MHz oscillator into its DIP-14 socket; fits Y1 to its oscillator footprint as planned.
+
+
+## U5 supplier drawing hold — 13 Dec 2026
+
+The earlier CNC Tech 245-24-1-06 candidate is **not approved for the current PCB**. Its manufacturer's 245-XX-1-06 mechanical drawing specifies a Ø1.00 mm PCB hole for the 24-position version, while active U5 pads use 0.80 mm drills. Do not purchase or fit this socket in the current board. The indicative S$1.47 DigiKey price in the table is historical only and does not make the part compatible. Source drawing: https://www.y-ic.it/datasheet/c8/245-24-1-06.pdf. Find a 24-pin, 15.24 mm row-spacing, 2.54 mm pitch THT socket with a documented solder-tail diameter compatible with 0.80 mm drills, or review a controlled PCB drill/pad change before fabrication. Do not drill/enlarge pads manually. The assembly socket BOM and workbook candidate row still need coordinated replacement once a qualified alternative is identified.
