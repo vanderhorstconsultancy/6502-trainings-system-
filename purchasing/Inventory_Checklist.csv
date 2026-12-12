@@ -115,7 +115,7 @@ U3 SOCKET,28-pin DIP-28 ZIF socket,1,CONFIRMED OWNED,User previously confirmed t
 U1 SOCKET,DIP-40 wide socket for CPU position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include CPU IC.
 U2 SOCKET,DIP-28 wide socket for SRAM position,1,PLAN TO BUY / VERIFY,TE 1-2199299-2 — DigiKey A120354-ND; assembly socket only; do not include SRAM IC.
 U4 SOCKET,DIP-40 wide socket for VIA position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include VIA IC.
-U5 SOCKET,DIP-24 wide socket for ACIA position,1,PLAN TO BUY / VERIFY,CNC Tech 245-24-1-06 — DigiKey 1175-1480-ND; verify pin style/diameter vs PCB drill.
+U5 SOCKET,DIP-24 wide socket for ACIA position,1,PLAN TO BUY / VERIFY,CNC Tech 245-24-1-06 — DigiKey 1175-2554-ND; DigiKey confirms THT kinked-pin geometry and 3.15 mm post length; confirm unpublished post diameter fits 0.80 mm drill before purchase.
 U6 SOCKET,DIP-24 narrow socket for MAX7219 position,1,PLAN TO BUY / VERIFY,TE 1-2199298-8 — Mouser 571-1-2199298-8; assembly socket only; no MAX7219 IC.
 U7 SOCKET,DIP-16 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-4 — DigiKey A120349-ND; assembly socket only.
 U8 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.
