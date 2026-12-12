@@ -64,3 +64,11 @@
 - Socket-only BOM: `manufacturing/ASSEMBLY_SOCKET_BOM.csv`; detailed scope: `documentation/ASSEMBLY_SCOPE_2026-12-12.md`; workbook tab: `Assembly Socket BOM`.
 - Indicative exact-quantity price snapshot for 14 purchased sockets: S$11.16 before GST/shipping; verify live stock, checkout prices and U5 socket pin geometry before ordering.
 - This clarifies assembly scope only. Active schematic and PCB are unchanged. No order/payment was made.
+
+
+## Fresh sourcing audit — 12 Dec 2026, 11:14 SGT
+- Inspected the active root PCB's U5 footprint directly with KiCad's `pcbnew`: `DIP-24_W15.24mm_Socket`, 24 plated through-hole pads, 2.54 mm pitch, 15.24 mm row spacing, 1.6 mm pad diameter and 0.8 mm drill.
+- Rechecked the existing BOM candidate CNC Tech `245-24-1-06` / DigiKey `1175-1480-ND`. DigiKey's Singapore listing describes 24 positions, 15.24 mm row spacing, 2.54 mm post pitch, through-hole kinked pins, active status, 806 listed in stock and S$1.47 each. This corrects the earlier broad statement that no viable through-hole U5 candidate had been found: a geometrically matching THT candidate is already in the BOM. However, the accessible product attributes do not state the termination post diameter, so compatibility with the PCB's 0.8 mm drill is not fully proven. The BOM now records this precise remaining check rather than implying the part is a wrong SMD footprint.
+- Rejected the PCBKit catalogue alternatives CONNFLY `DS1009-24AT1WX-0A2` and XFCN `IC254V-12-24-0743-P1524` despite their advertised 15.24 mm row spacing: their library footprints are SMD, 8.89 mm row spacing, and must not be substituted on this through-hole 15.24 mm PCB footprint.
+- Fresh KiCad CLI verification was attempted again, but the PCBKit execution host returned “Your computer went away”; no fresh ERC/DRC pass is claimed. A fresh enclosure check was also started and remained in progress at the end of this run; the prior 12 Dec 05:32 result remains the latest completed 36/36 CAD check.
+- No electrical design, BOM quantities, prices, adapter selection, keycap selection, workbook, or manufacturing outputs were altered. Only the U5 sourcing note in the socket BOM was clarified. No orders or payments were made.
