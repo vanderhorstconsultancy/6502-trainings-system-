@@ -7,7 +7,7 @@ Versioned engineering backup for the integrated 6502 trainer. This repository co
 - Owner-supplied 1.000 MHz oscillator drives the 6502 clock directly; no divide-by-two stage.
 - Separate 1.8432 MHz oscillator divided by four for the 460.8 kHz ACIA clock.
 - Eight 0.56-inch displays driven by MAX7219; 4 × 5 mechanical keypad.
-- Power-input voltage is currently unresolved: active `scripts/design.py` says regulated 9 V preferred, while the schematic's embedded power note and this README previously said 8 V preferred. The live circuit uses an ST L7805ABV linear regulator. Do not order an adapter or use 12 V until this discrepancy is reconciled. J1 is CUI PJ-102A, requiring a 5.5 mm OD / 2.0 mm ID centre-positive plug; do not assume a 2.1 mm plug fits.
+- Power: the active PCB schematic and DESIGN.md specify regulated 8 V DC preferred, 9 V fallback, centre-positive, at least 1 A, with the exact 5.5 mm OD / 2.0 mm ID plug for CUI PJ-102A. The legacy scripts/design.py is not the active board generator and contains a stale 9–12 V note; do not use it to set the supply specification. The ST L7805ABV linear regulator remains thermally flagged in simulation. Do not use 12 V. No exact adapter SKU has been qualified.
 - EEPROM /WE is controlled by VIA PB7 with a 10 kΩ pull-up interlock.
 - ASA two-piece enclosure; fresh active-root check 11 Dec 2026: 36/36 mechanical checks pass; Aavid 523002B00000G 13.6 °C/W heatsink envelope is included. CAD checks are not impact/drop certification.
 
