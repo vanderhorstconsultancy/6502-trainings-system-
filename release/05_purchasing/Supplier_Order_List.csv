@@ -1,4 +1,4 @@
-﻿Preferred supplier,Supplier part number / MPN,Manufacturer Part Number,Quantity,Description,References,Footprint,Manufacturer,Supplier URL
+Preferred supplier,Supplier part number / MPN,Manufacturer Part Number,Quantity,Description,References,Footprint,Manufacturer,Supplier URL
 DigiKey,445-180461-1-ND,FA18C0G1H222JNU06,1,2.2nF 50V C0G/NP0 THT high-frequency bypass,C29,parts:C_Disc_D5.0mm_W2.5mm_P2.50mm_Pad1p2,TDK,https://product.tdk.com/en/search/capacitor/ceramic/lead-mlcc/info?part_no=FA18C0G1H222JNU06
 DigiKey Singapore,P14422-ND,EEU-FR1E681,1,680uF 25V input bulk after reverse protection,C1,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,Panasonic Industry,https://www.digikey.sg/en/products/detail/panasonic-industry/EEU-FR1E681/2433556
 DigiKey Singapore,493-1578-ND,UHE1V221MPD,1,220uF 35V 5V output bulk,C2,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,Nichicon,https://www.digikey.sg/en/products/detail/nichicon/UHE1V221MPD/589319
@@ -37,15 +37,15 @@ LCSC / JLCPCB,C1519255,MFR-25FBF52-10K,1,10k W65C22S CB1 input pull-up,R9,Resist
 LCSC / JLCPCB,C1519255,MFR-25FBF52-10K,4,10k keypad column pull-up,"RP1,RP2,RP3,RP4",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,YAGEO,
 LCSC / JLCPCB,C93157,B3F-1000,1,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",SW21,parts:PB_OMRON_B3F-1000,Omron,
 LCSC / JLCPCB,C16807,L7805ABV,1,"ST L7805ABV 5V 2% linear regulator, TO-220 with Aavid 523002B00000G 13.6C/W TO-220 heatsink",U10,parts:TO-220-3_Vertical,STMicroelectronics,
-LCSC / JLCPCB,C1523173,SN74LS74AN,1,SN74LS74AN ACIA divide-by-four clock stages,U11,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C352964,SN74LS138N,1,SN74LS138N I/O register 3-to-8 decoder,U13,Package_DIP:DIP-16_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C1523715,SN74LS688N,1,SN74LS688N 8-bit address equality comparator,U14,Package_DIP:DIP-20_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C2869595,SN74LS08N,1,SN74LS08N AND gates for VIA and I/O select,U15,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C273644,SN74LS32N,1,SN74LS32N OR gates for I/O and ACIA decode,U16,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C29160,MAX7219CNG+,1,MAX7219CNG,U6,Package_DIP:DIP-24_W7.62mm_Socket,Maxim Integrated / Analog Devices,
-LCSC / JLCPCB,C352964,SN74LS138N,1,74LS138 address decoder,U7,Package_DIP:DIP-16_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C181629,SN74LS00N,1,74LS00 glue logic,U8,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
-LCSC / JLCPCB,C183657,SN74LS04N,1,74LS04 inverter,U9,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C1523173,SN74LS74AN,1,SN74LS74AN ACIA divide-by-four clock stages | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U11,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C352964,SN74LS138N,1,SN74LS138N I/O register 3-to-8 decoder | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U13,Package_DIP:DIP-16_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C1523715,SN74LS688N,1,SN74LS688N 8-bit address equality comparator | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U14,Package_DIP:DIP-20_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C2869595,SN74LS08N,1,SN74LS08N AND gates for VIA and I/O select | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U15,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C273644,SN74LS32N,1,SN74LS32N OR gates for I/O and ACIA decode | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U16,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C29160,MAX7219CNG+,1,MAX7219CNG | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U6,Package_DIP:DIP-24_W7.62mm_Socket,Maxim Integrated / Analog Devices,
+LCSC / JLCPCB,C352964,SN74LS138N,1,74LS138 address decoder | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U7,Package_DIP:DIP-16_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C181629,SN74LS00N,1,74LS00 glue logic | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U8,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
+LCSC / JLCPCB,C183657,SN74LS04N,1,74LS04 inverter | LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.,U9,Package_DIP:DIP-14_W7.62mm_Socket,Texas Instruments,
 RS Components,736-8839P,K104K15X7RF5TH5V,8,100nF,"C10,C11,C12,C13,C16,C17,C18,C19",Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,Vishay,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839
 RS Components,736-8839P,K104K15X7RF5TH5V,1,100nF,C20,parts:CAP-TH_L3.6-W2.3-P2.50-D0.5,Vishay,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839
 RS Components,736-8839P,K104K15X7RF5TH5V,1,100nF local decoupling for U13,C24,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,Vishay,https://sg.rs-online.com/web/p/mlccs-multilayer-ceramic-capacitors/7368839

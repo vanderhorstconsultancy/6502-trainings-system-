@@ -1,13 +1,22 @@
-# Rev P purchasing files — 8 December 2026
+# Rev P purchasing release — reconciled 14 December 2026
 
-The current 112-reference PCB BOM, inventory checklist, grouped Mouser search, preferred-source CSVs, specialist order list and Excel workbook were regenerated from the active schematic and checked against the active PCB.
+This folder mirrors the current purchasing source files in [`purchasing/`](../../purchasing/). The five CSVs below were synchronized from that source set on 14 December 2026; use `purchasing/` as the canonical editable baseline.
 
-- `6502_RevP_Order_and_Inventory.xlsx` — current workbook with PCB BOM, Mouser search, other suppliers, inventory checklist and order notes.
-- `Full_BOM_with_Sourcing.csv` — 112 per-reference parts and sourcing fields.
-- `Mouser_Order_Search.csv` and `Supplier_Order_List.csv` — grouped search/order lines; prices and stock are not live-verified.
-- `Inventory_Checklist.csv` — user-owned and purchase items.
-- `Other_Suppliers_Order.csv` — 20 provisional switches, 20 keycaps, case hardware, heatsink/mounting kit and DC adapter.
+- `6502_RevP_Order_and_Inventory.xlsx` — six-sheet workbook (PCB BOM, Mouser search, other suppliers, inventory, read-me, assembly socket BOM). The GitHub copies in `purchasing/`, `release/01_manufacturing/` and this folder are identical. The separate PCBKit working-copy workbook still needs binary synchronization to GitHub.
+- `Full_BOM_with_Sourcing.csv` — per-reference sourcing/inventory record; not an instruction for the assembler to supply IC chips.
+- `Inventory_Checklist.csv` — current inventory and purchase-status checklist.
+- `Mouser_Order_Search.csv` — current grouped search list; live stock/prices must be checked at checkout.
+- `Other_Suppliers_Order.csv` — specialist items, including sockets, key switches, keycaps, enclosure hardware and adapter.
+- `Supplier_Order_List.csv` — grouped preferred-source list.
 
-Confirmed keycap legends: `0 1 2 3 / 4 5 6 7 / 8 9 A B / C D E F / R G S X`. Use standard 1U MX-cross-stem caps; exact profile and supplier remain open. The adapter target is regulated 8 V DC, 1 A, centre-positive 5.5 × 2.00 mm plug; no exact SKU is approved. JLCPCB assembly is not turnkey: 46/112 parts have no LCSC/JLCPCB code.
+## Assembly scope
 
-The user accepts the 2.50 mm CAD heatsink clearance and modelled 5 V PDN concern for first-prototype evaluation. Measure temperature and 5 V ripple on the first board. No orders or paid print jobs have been placed.
+Assembler supplies and fits **empty sockets only** at socketed IC positions. Do not supply or install IC chips. The owner installs the loose ICs and oscillator after first-power, polarity and clock checks. U3's 28-pin ZIF socket is user-supplied; the other 14 socket positions are to be sourced. U5 DIP-24 remains on hold pending a confirmed supplier and fit check. Use the assembly socket BOM tab for the factory socket scope.
+
+## Items not approved for purchase
+
+- U5: E-TEC LOP-624-S083-95 is the preferred dimensional candidate for the existing 0.80 mm drill, but Singapore supply/landed price is not confirmed. Rejected CNC Tech and unqualified Mill-Max parts must not be substituted.
+- Keycaps: Ktechs White on Black with Sublegends (listed S$35) is a candidate; seller must confirm all 20 required 1U legends and MX-cross stem compatibility.
+- Adapter: regulated 8 V DC, at least 1 A, centre-positive, exact 5.5 × 2.0 mm plug. No exact SKU is qualified. Do not substitute 5.5 × 2.1 mm or 5.5 × 2.5 mm plugs.
+
+This is a reconciled purchasing reference, not a purchase authorization or manufacturing approval. Recheck all prices and stock before ordering. No orders or paid print jobs have been placed.
