@@ -2,7 +2,7 @@
 
 This folder mirrors the current purchasing source files in [`purchasing/`](../../purchasing/). The five CSVs below were synchronized from that source set on 14 December 2026; use `purchasing/` as the canonical editable baseline.
 
-- `6502_RevP_Order_and_Inventory.xlsx` — six-sheet workbook (PCB BOM, Mouser search, other suppliers, inventory, read-me, assembly socket BOM). The GitHub copies in `purchasing/`, `release/01_manufacturing/` and this folder are identical. The separate PCBKit working-copy workbook still needs binary synchronization to GitHub.
+- `6502_RevP_Order_and_Inventory.xlsx` — six-sheet workbook (PCB BOM, Mouser search, other suppliers, inventory, read-me, assembly socket BOM). GitHub copies are identical to one another, but the PCBKit local workbook differs in seven U5-related purchasing/status cells. The local copy conservatively rejects CNC Tech 245-24-1-06 for its 1.00 mm hole requirement against the active 0.80 mm drill; do not overwrite it with the stale GitHub workbook. Binary synchronization remains open.
 - `Full_BOM_with_Sourcing.csv` — per-reference sourcing/inventory record; not an instruction for the assembler to supply IC chips.
 - `Inventory_Checklist.csv` — current inventory and purchase-status checklist.
 - `Mouser_Order_Search.csv` — current grouped search list; live stock/prices must be checked at checkout.
