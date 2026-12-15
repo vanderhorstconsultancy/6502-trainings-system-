@@ -21,11 +21,11 @@
 - [ ] Do not insert CPU/EEPROM/other ICs until power rail and orientation checks pass.
 - [ ] Verify J3 is TTL UART only (GND, TX, RX); never connect RS-232 voltage levels or adapter VCC to J3.
 - [ ] Set JP1 for only one selected 5 V source; never parallel the onboard regulator and external 5 V source.
-- [ ] Use a regulated 9 V DC barrel adapter. Do not use 12 V as the normal input; it increases 7805 heat.
+- [ ] Use only a qualified, regulated 8 V DC barrel adapter (preferred), at least 1 A, centre-positive, with exact 5.5 mm OD × 2.0 mm ID plug for CUI PJ-102A. A regulated 9 V unit is a fallback only after loaded headroom and regulator thermal review. Do not use 12 V or a 5.5 × 2.1/2.5 mm plug.
 
 ## First power-up / test
 - [ ] With ICs removed, check for shorts between +5 V and GND.
-- [ ] Apply current-limited 9 V DC and verify polarity, input path and regulated 5 V.
+- [ ] Apply a current-limited, qualified 8 V DC source and verify polarity, input path and regulated 5 V. Record input voltage under load; use 9 V only if headroom and thermal review permits.
 - [ ] Check regulator/heatsink temperature at maximum intended load, in the closed case.
 - [ ] Verify CPU PHI0 at 1.000 MHz and ACIA clock at 460.8 kHz with an oscilloscope/frequency counter.
 - [ ] Verify MC68B50 E/bus-enable timing and reset behaviour.
@@ -43,4 +43,4 @@
 - [ ] Re-export Gerbers and record SHA256 after any board change.
 
 ## Assembly provider instruction — 12 December 2026
-**Do not supply or install the IC chips. Install the empty sockets only, including the U3 28-pin ZIF socket.** The U3 ZIF socket is customer-owned and will be supplied to the assembler. Fit the DIP-14 socket at Y2, but leave the owner's 1.000 MHz oscillator out. Do not install any IC chips at U1,U2,U3,U4,U5,U6,U7,U8,U9,U11,U13,U14,U15 or U16. The owner will insert the chips with power disconnected after power, polarity and clock checks. U10 is a non-socketed TO-220 regulator and remains a normal board component. Use `manufacturing/ASSEMBLY_SOCKET_BOM.csv` for socket references, footprints, quantities and supplier candidates. Confirm the assembler accepts through-hole socket soldering; this is not a turnkey JLC assembly pack.
+**Do not supply or install the IC chips. Install the empty sockets only, including the U3 28-pin ZIF socket.** The U3 ZIF socket is customer-owned and will be supplied to the assembler. Fit the DIP-14 socket at Y2, but leave the owner's 1.000 MHz oscillator out. Do not install any IC chips at U1,U2,U3,U4,U5,U6,U7,U8,U9,U11,U13,U14,U15 or U16. The owner will insert the chips with power disconnected after power, polarity and clock checks. U10 is a non-socketed TO-220 regulator and remains a normal board component. Use `manufacturing/ASSEMBLY_SOCKET_BOM.csv` for socket references, footprints and quantities. U5 DIP-24 wide socket is HOLD: CNC Tech 245-24-1-06 is rejected because its drawing calls for Ø1.00 mm PCB holes while active U5 drill is 0.80 mm. Do not buy it, fit it or enlarge the PCB holes. Confirm the assembler accepts through-hole socket soldering; this is not a turnkey JLC assembly pack.
