@@ -21,14 +21,14 @@
 | U1, U4 | 2 | DIP-40 wide, 15.24 mm | TE 1-2199299-5 | 1.77 |
 | U2 | 1 | DIP-28 wide, 15.24 mm | TE 1-2199299-2 | 1.36 |
 | U3 | 1 | DIP-28 ZIF, 15.24 mm | User-owned; MPN not recorded | — |
-| U5 | 1 | DIP-24 wide, 15.24 mm | CNC Tech 245-24-1-06 | 1.47 |
+| U5 | 1 | DIP-24 wide, 15.24 mm | **UNRESOLVED — CNC Tech 245-24-1-06 REJECTED** | — |
 | U6 | 1 | DIP-24 narrow, 7.62 mm | TE 1-2199298-8 | 1.20 |
 | U7, U13 | 2 | DIP-16 narrow, 7.62 mm | TE 1-2199298-4 | 0.41 |
 | U8, U9, U11, U15, U16, Y2 | 6 | DIP-14 narrow, 7.62 mm | TE 1-2199298-3 | 0.38 |
 | U14 | 1 | DIP-20 narrow, 7.62 mm | CNC Tech 243-20-1-03 | 0.49 |
 
 ## Important fit / supplier checks
-- All listed sockets use 2.54 mm pin pitch and the row spacing shown above. Confirm the manufacturer's lead dimensions against the actual PCB drill/pad dimensions before ordering. In particular, check the U5 CNC Tech DIP-24 wide socket drawing and pin style before approving it.
+- Confirm each socket manufacturer's lead dimensions against the actual PCB drill/pad dimensions before ordering. U5 remains HOLD: CNC Tech 245-24-1-06 requires Ø1.00 mm PCB holes while the active U5 drill is 0.80 mm. Do not buy, fit or manually enlarge the hole. No replacement is qualified.
 - Prices and stock are snapshots from Singapore distributor listings on 12 Dec 2026; verify again at checkout. Stock snapshots are not reservations.
 - Confirm the assembly provider accepts through-hole socket soldering. The existing JLCPCB/LCSC assembly-code gap remains 46/112; this socket BOM does not make the design turnkey-assembly-ready.
 - The main `Full_BOM_with_Sourcing.csv` and `Current PCB BOM` workbook sheet remain the design/loose-component inventory BOM. **Do not send those IC-chip rows as the assembler's IC supply list. Use `manufacturing/ASSEMBLY_SOCKET_BOM.csv` for socket installation.**
