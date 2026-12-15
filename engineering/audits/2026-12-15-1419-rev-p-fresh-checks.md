@@ -1,0 +1,30 @@
+# Rev P engineering and sourcing run — 15 Dec 2026, 14:19 SGT
+
+## Starting state
+- Re-read GitHub `main` status and prior 13:19 audit before work. PCBKit project list confirms active project `pvooy7m2oxmlqdp6v`, “6502 Hexadecimal Microcomputer Trainer — Single Board Rev P”.
+- Active PCBKit root files remain `board.kicad_sch`, `board.kicad_pcb`, and `DESIGN.md`. SHA-256: schematic `e6393636eb9bfc07950441f93089445abc416f66726ce607cb98021238dd0427`; PCB `dff3cb57e2b802e8406860777159d956a0a90a91e26515cee066771a7b2f798f`; DESIGN `05bc7489af0200f5e7166a81bb84c07a06c2a78c028febd1c28be2583fe02217`. No design-source changes.
+
+## Fresh active-design verification
+- KiCad 10 schematic syntax: PASS; ERC: zero violations.
+- KiCad 10 PCB syntax: PASS; DRC: zero violations and nothing unconnected. PCBKit's combined checker reports four PCB-only mechanical mounting footprints H1–H4 at (6,194), (229,6), (6,6), (229,194) mm. Record the electrical DRC as clean; full schematic/PCB comparator remains non-clean for these mechanical-only features. Do not suppress or alter them without documenting the intended mechanical footprint policy.
+- Explicit active-root enclosure check against `board.kicad_pcb`: ALL 36 checks PASS. PCB 240 x 200 x 1.6 mm; ASA base 245.7 x 205.7 x 14.1 mm and top 250 x 210 x 40 mm; both fit 256 mm printer envelope. No overlap across 10 placed parts and 135 board solids. Minimum top-to-Aavid 523002B00000G clearance 2.50 mm. Eight display sightlines, EEPROM ZIF lever, keypad envelope, connectors, barrel plug, reset switch, four M3 inserts/screws and assembly sequence pass CAD checks. Physical fit, strength, print tolerances, airflow and thermal performance are unverified.
+
+## Fresh thermal and PDN analysis
+- Explicit analysis of active `board.kicad_pcb` at 50 C still-air scenario: U10/ST L7805ABV board-under-part 93.2 C with 1.13 W dissipated (model reference 85 C); modelled Aavid 523002B00000G outer surface reaches about 93 C. Junction temperature is higher than the board under U10. This is a simulation, not a bench measurement; retain thermal HOLD and measure regulator case/heatsink/nearby PCB and enclosure temperatures on first article under full load.
+- +5V at U6/MAX7219 peaks at 3.2 ohm at 37.6 MHz versus 1.64 ohm target (1.9x). Modelled 152 mA load step corresponds to 487 mV. C29's effective resonance is about 50 MHz with 4.6 nH loop; nearest +5V decouplers remain 8.39–28.4 mm from several logic ICs. This is a lumped model, not a ripple measurement. Keep PDN OPEN and measure 5 V at U6 under full-display load before extended operation.
+
+## Purchasing files
+- Inspected the active project purchasing tree and opened all four current PCBKit workbook copies. They each contain six sheets: Current PCB BOM, Mouser Search, Other Suppliers, Inventory Check, Read Me, Assembly Socket BOM.
+- All four local copies remain byte-identical SHA-256 `e7a4d1005b9dc0f9d07d646c119feef69dcdc07af9b25a6a0f708ee1792599b3`. This does not resolve the GitHub binary workbook synchronization discrepancy. No workbook, BOM, supplier CSV, inventory quantity or order list was changed.
+- No PCBKit project-local Git repository exists in its sandbox; source-control changes are managed in the linked GitHub repository. No local PCBKit source files were modified.
+
+## Sourcing review — public listings checked 15 Dec 2026
+- Adapter: no exact Singapore SKU qualified. Active design requirement remains regulated 8 V DC preferred, 9 V fallback only after thermal/headroom review, >=1 A, centre-positive, exact 5.5 mm OD / 2.0 mm ID plug for CUI PJ-102A. A current Jex listing advertises 8 V/1 A centre-positive at US$4.94 but specifies a 2.1 mm plug and is out of stock; it is not compatible with the specified 2.0 mm centre pin. RS Singapore and element14 listings surfaced nearby 5 V/9 V/12 V products, mostly 2.1 mm plugs, not an exact match. Do not force a 2.1 mm plug, use 12 V, or change the barrel jack without owner approval. Sources: https://www.jex-electronics.com/pa8v1a.html ; https://sg.rs-online.com/web/c/power-supplies-transformers/power-supplies/ac-dc-adapters/ ; https://sg.element14.com/c/power-supplies/ac-dc-converters/ac-dc-external-plug-in-adaptor-power-supplies .
+- Keycaps: Growerks' current page (crawled 15 Dec) describes 1U as 19.05 mm and advertises custom 2D artwork printing from S$1–2 per key with 2–4 week branded-print lead time; it does not guarantee MX-cross stem compatibility or our exact twenty-key legend map. A Carousell listing advertises XDA 1U custom printing at S$4.50 for one and tiered prices for small quantities, but is marked Reserved and is not a dependable current quote. Both are leads only. Exact set remains 20 single-legend 1U MX-cross caps: `0–9, A–F, R, G, S, X`; no Shift, extra letters or secondary legends. Do not promote to approved BOM. Sources: https://growerks.com.sg/custom-clickers-keycaps-singapore/ ; https://www.carousell.sg/p/custom-keycap-printing-1162107184/ .
+- U5: PCBKit library lookup again identifies ARIES 24-6554-11 as DIP24-600, 2.54 mm pitch, 15.24 mm row spacing, with a footprint. Its termination-post diameter and finished-hole requirement still are not established against the active 0.80 mm drill, and current Singapore landed price/stock is unverified. Keep HOLD; do not buy or alter footprint/drill.
+
+## Release disposition
+- No fabrication export generated: full comparator remains non-clean for H1–H4. The previously documented fab zip is not newly re-certified by this run.
+- Prior status records 46/112 placements without JLCPCB/LCSC codes and factory placement/rotation preview outstanding; neither was resolved in this run.
+- No BOM/order-list/inventory/workbook/design edits, no orders/payments, no supplier contact, no print job, and no irreversible external action.
+- Disposition remains first-prototype engineering candidate only, not approved for manufacture or ordering. Physical first-article checks remain CPU/ACIA clocks, UART levels, keypad, displays, EEPROM timing/readback, U10/heatsink/case temperatures, U6 5 V ripple, and enclosure fit/strength.
