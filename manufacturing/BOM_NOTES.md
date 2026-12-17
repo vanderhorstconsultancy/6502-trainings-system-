@@ -81,3 +81,13 @@ No electrical design, PCB, schematic, BOM quantity, workbook, inventory or manuf
 - Active root PCB export downloaded and passed `unzip -t` (14 entries, no compressed-data errors). SHA-256: `b7fb6f2f6ae3732fa5d235c36c6168f4e5b99d258616937517fc041ef7b82a02`.
 - Export: 2 copper layers, 240 × 200 mm, closed outline, 1,012 plated holes including 3 slots, 64 NPTH, 112 placements, 81 BOM lines. Temporary link: https://pcbkit.io/api/downloads/8799cdf2-254d-43e2-9744-4d441d3a9d05/board-fab.zip
 - Factory placement/rotation preview still needs human inspection; 46/112 parts have no JLCPCB code.
+
+
+## Fresh supplier and prototype-risk recheck — 18 December 2026, 03:20 SGT
+
+- Mouser Singapore's current Yageo MFR-25FBF52-10K listing shows 126,557 in stock and SGD pricing S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100. The 11 matching 10 kΩ positions remain a small standalone purchase; reconfirm checkout stock/price. https://www.mouser.sg/en/ProductDetail/YAGEO/MFR-25FBF52-10K
+- Yuzu's current FAQ confirms its custom keycaps use standard MX cross-mounts compatible with mainstream Cherry MX-style switches (not low-profile Choc/Gateron LP). Custom page price below 45u is USD 1.10/u: 20 custom 1U keys = USD 22 before shipping and taxes. Profile, exact legends (`0–9, A–F, R, G, S, X`) and photo proof remain open; no purchase approval. https://yuzukeycaps.com/faq and https://yuzukeycaps.com/custom-keycaps
+- Adapter remains HOLD: current search did not verify an exact regulated 8 V DC, ≥1 A, centre-positive 5.5 × 2.00 mm plug SKU. Do not accept adjustable marketplace supplies without exact output regulation, polarity, safety and plug specification; 2.1/2.5 mm plug variants are not direct substitutes. Use current-limited bench supply for first bring-up.
+- Fresh active-board heat model flags U10 L7805 board temperature at 93.2 °C under the 50 °C still-air scenario (model limit 85 °C), with 1.13 W modelled at U10. The heatsink exterior model approaches 93 °C; junction temperature is higher. This is a model, not a measured result. Physical thermal measurement under sustained loaded operation is a mandatory first-article gate before extended use.
+- Fresh PDN model flags +5 V at MAX7219 U6 at 3.2 Ω / 37.6 MHz against 1.64 Ω target, and a modelled 152 mA step of 487 mV. User's prior decision to assess the concern on first article remains respected; measure rail ripple at U6 under full display load. No PCB or decoupling changes made.
+
