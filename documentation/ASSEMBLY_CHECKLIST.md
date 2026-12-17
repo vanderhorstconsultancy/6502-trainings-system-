@@ -21,11 +21,14 @@
 - [ ] Do not insert CPU/EEPROM/other ICs until power rail and orientation checks pass.
 - [ ] Verify J3 is TTL UART only (GND, TX, RX); never connect RS-232 voltage levels or adapter VCC to J3.
 - [ ] Set JP1 for only one selected 5 V source; never parallel the onboard regulator and external 5 V source.
-- [ ] Use only a qualified, regulated 8 V DC barrel adapter (preferred), at least 1 A, centre-positive, with exact 5.5 mm OD × 2.0 mm ID plug for CUI PJ-102A. A regulated 9 V unit is a fallback only after loaded headroom and regulator thermal review. Do not use 12 V or a 5.5 × 2.1/2.5 mm plug.
+- [ ] The final standalone adapter remains unresolved: regulated 8 V DC preferred, at least 1 A, centre-positive, exact 5.5 mm OD × 2.0 mm ID plug for CUI PJ-102A. A regulated 9 V unit is a fallback only after loaded headroom and regulator thermal review. Do not use 12 V or a 5.5 × 2.1/2.5 mm plug. **This adapter is not needed for the first bench test.**
 
 ## First power-up / test
-- [ ] With ICs removed, check for shorts between +5 V and GND.
-- [ ] Apply a current-limited, qualified 8 V DC source and verify polarity, input path and regulated 5 V. Record input voltage under load; use 9 V only if headroom and thermal review permits.
+- [ ] With ICs removed and the bench supply output OFF, check for unintended low resistance from VIN_RAW, VIN_PROTECTED and +5 V to GND (allowing for capacitors charging).
+- [ ] Connect a current-limited bench supply positive lead to J1 pin 1 (VIN_RAW) and negative to J1 pin 2 (GND). Start at regulated 8.0 V DC; J1 pin 3 is unused. Do not feed 5 V into J1.
+- [ ] Set JP1 shunt to pins 1–2 (+5V_REG to +5V); leave J4 disconnected/unpowered. Never parallel J1 and J4 sources.
+- [ ] With ICs absent, begin at a 100 mA current limit and verify the input path and stable +5 V rail. If the supply remains in current limit or the rail is abnormal, switch OFF and investigate rather than increasing the limit.
+- [ ] Power OFF before inserting ICs. For staged full-board tests, increase the limit only as needed; use 400 mA as the initial full-board test ceiling based on the approximately 294 mA modelled +5 V load. If the ceiling is reached or current/voltage is abnormal, switch OFF and investigate. Record actual input current and rail voltage.
 - [ ] Check regulator/heatsink temperature at maximum intended load, in the closed case.
 - [ ] Verify CPU PHI0 at 1.000 MHz and ACIA clock at 460.8 kHz with an oscilloscope/frequency counter.
 - [ ] Verify MC68B50 E/bus-enable timing and reset behaviour.
