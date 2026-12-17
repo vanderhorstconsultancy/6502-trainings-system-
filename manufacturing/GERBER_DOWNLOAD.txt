@@ -1,10 +1,11 @@
-CURRENT REV P PROTOTYPE GERBER EXPORT — 18 DECEMBER 2026
+CURRENT REV P PROTOTYPE GERBER EXPORT — 18 DECEMBER 2026, 06:17 SGT
 
-PCBKit download (temporary, generated 18 Dec 2026):
-https://pcbkit.io/api/downloads/8f1b004a-4112-4e9d-bc8d-433d7641e3f5/board-fab.zip
+PCBKit download (temporary, generated from the active root board.kicad_pcb):
+https://pcbkit.io/api/downloads/4ff131bf-3027-4ec4-8ede-cd7bf5ce9cd1/board-fab.zip
 
-Generated from PCBKit project pvooy7m2oxmlqdp6v, explicitly selecting active board.kicad_pcb. Downloaded archive passed unzip -t (14 entries, no compressed-data errors). SHA-256: e763d37922af4d5df29efbf204f2c2c17fa92955a7ded9993b17a670aa5c5b0a.
+Downloaded and verified with unzip -t: 14 entries, no compressed-data errors.
+SHA-256: 43cfe83c0e6b66c22e455cf7e2b88783edffe2fc3089a7efc81407565e32602b
 
-Export contents: 2 copper layers, 240.0 x 200.0 mm, closed outline, 10 Gerber files, separate plated/non-plated drill files, 1,012 plated holes (including 3 slots), 64 NPTH, 112 placements (109 top / 3 bottom), 81 BOM lines. 46/112 parts have no JLCPCB/LCSC code, so this is bare-board fabrication, not turnkey assembly.
+Export: 2 copper layers, 240.0 x 200.0 mm, closed outline, 10 Gerber files, separate plated/non-plated drill files, 1,012 plated holes (including 3 slots), 64 NPTH, 112 placements (109 top / 3 bottom), 81 BOM lines. 46/112 parts have no JLCPCB/LCSC code, so this is bare-board fabrication/manual sourcing, not turnkey assembly.
 
-IMPORTANT: inspect the factory-generated Gerber, drill, outline, silkscreen and placement/rotation preview before submitting any order. The archive integrity check does not verify the factory-rendered preview. No order has been placed.
+IMPORTANT: archive integrity does not verify the factory-rendered preview. Inspect copper, mask, silkscreen, drill/slot alignment, board outline and every placement/rotation in the factory viewer before submitting any order. No order has been placed.
