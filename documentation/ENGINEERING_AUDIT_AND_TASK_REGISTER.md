@@ -33,7 +33,7 @@
 1. Inspect the factory Gerber preview and order one first-article prototype only.
 2. Assemble and bench-test reset, CPU clock, memory map, VIA, ACIA, keypad, MAX7219 and EEPROM write interlock.
 3. With the existing L7805 supply retained, measure U10/heatsink, PCB and ASA case temperatures at full display load using the 8.0 V bench supply. The latest thermal analysis is a model, not a measurement; sustained operation remains on hold pending physical readings.
-4. Measure +5 V ripple/PDN at MAX7219 U6. The model peak is 2.52 Ω at 100 MHz versus a 1.64 Ω target.
+4. Measure +5 V ripple/PDN at MAX7219 U6. The latest 17 Dec model peaks at 3.2 Ω around 37.6 MHz versus a 1.64 Ω target; the modelled 152 mA load step is about 487 mV, not a physical measurement.
 5. Complete and test the SRAM-resident serial EEPROM updater, including transfer integrity and full-image readback.
 6. Resolve the local custom footprint library registration on the target KiCad workstation and archive clean target-machine reports.
 7. Rebuild the final BOM/Gerber/enclosure against the measured prototype revision before any production batch.
