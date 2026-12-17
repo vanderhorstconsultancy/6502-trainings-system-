@@ -26,3 +26,11 @@ The three SGD-priced rows total **SGD 78.74 before GST and shipping**. The heats
 - ASA or PA12 case printing service price. The two STEP/STL shells are in `enclosure/` and both fit separately on a 256 x 256 mm bed.
 
 This snapshot is a sourcing aid, not a placed order or guaranteed stock reservation.
+
+
+## Fresh supplier recheck — 18 December 2026, 00:11 SGT
+
+- Mouser Singapore Yageo MFR-25FBF52-10K listing: 126,557 in stock; S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100. URL: https://www.mouser.sg/en/ProductDetail/YAGEO/MFR-25FBF52-10K. For the 11 matching 10 kΩ positions, the qty-10 tier is a practical estimate, subject to checkout confirmation.
+- LCSC C1519255 page shows Out of Stock, minimum 50 in the captured listing. JLCPCB PCBA-library stock is not standalone stock.
+- Thockfactory Singapore custom Cherry keycaps are US$103.99 for a full 109-key ANSI set, not a suitable 20-key pack. Do not select it for Rev P. Yuzu and Krome remain unapproved quote leads until exact 20-key coverage, MX cross-stem and profile are confirmed.
+- No exact regulated 8 V DC, ≥1 A, centre-positive 5.5 × 2.0 mm adapter SKU verified. Keep HOLD; use the bench supply for first bring-up.
