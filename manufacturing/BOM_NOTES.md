@@ -75,3 +75,9 @@ No electrical design, PCB, schematic, BOM quantity, workbook, inventory or manuf
 - Krome blank Cherry PBT listing is GBP 0.89 each: 20 = GBP 17.80 before shipping, minimum 3, no legends; seller states Cherry MX/MX-clone compatibility. Source: https://www.kromekeycaps.com/products/single-blank-cherry-pbt-keycaps-choose-any-row
 - No exact regulated 8 V DC, ≥1 A, centre-positive, 5.5 × 2.00 mm adapter SKU was verified. RS Singapore search results and local listings returned mostly 2.1/2.5 mm or other voltage/current combinations; reject these as direct substitutes. Adapter remains HOLD and does not block first bench test.
 - Refreshed the six-sheet purchasing workbook with the current Yuzu/Krome quote terms, Mouser R11 stock/price snapshot and adapter HOLD note. Copied it to purchasing and release/01, /04, /05; all four files now share SHA-256 `c0db6a2f50f14b4349420f44cb03c4065c9aa21d867c0fc20e23d34c282b67fc`. BOM quantities, inventory statuses, electrical files and order quantities were not changed.
+
+
+## Fresh fabrication archive — 18 December 2026
+- Active root PCB export downloaded and passed `unzip -t` (14 entries, no compressed-data errors). SHA-256: `b7fb6f2f6ae3732fa5d235c36c6168f4e5b99d258616937517fc041ef7b82a02`.
+- Export: 2 copper layers, 240 × 200 mm, closed outline, 1,012 plated holes including 3 slots, 64 NPTH, 112 placements, 81 BOM lines. Temporary link: https://pcbkit.io/api/downloads/8799cdf2-254d-43e2-9744-4d441d3a9d05/board-fab.zip
+- Factory placement/rotation preview still needs human inspection; 46/112 parts have no JLCPCB code.
