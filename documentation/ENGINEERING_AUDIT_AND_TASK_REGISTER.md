@@ -24,8 +24,8 @@
 - Confirmed owned: U1 CPU, U2 SRAM, U3 EEPROM, U4 VIA, U5 ACIA, Y1 1.8432 MHz oscillator, Y2 1.000 MHz oscillator; separate 28-pin ZIF socket also owned.
 - 54 grouped Mouser search lines, excluding owned parts and the 20 keypad switches.
 - Preferred supplier list includes schematic MPNs, supplier part numbers and URLs where recorded.
-- R11 has no assigned MPN; it remains a generic 10 kΩ, 1% axial through-hole search item.
-- 47/112 parts have no JLCPCB/LCSC code; turnkey assembly will need owner-supplied parts or hand soldering.
+- R11 is assigned Yageo MFR-25FBF52-10K (LCSC C1519255); verify live stock and price at purchase time.
+- 46/112 parts currently have no JLCPCB/LCSC code; turnkey assembly will need owner-supplied parts or hand soldering.
 - Supplier prices and live stock are not verified; the workbook is a sourcing list, not a live quote.
 
 ## Open before production release
