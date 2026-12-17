@@ -246,3 +246,16 @@ Measure 5 V ripple, regulator/heatsink temperature, CPU/ACIA clocks, UART levels
 - No schematic, PCB geometry, enclosure source, BOM quantities, supplier CSVs, inventory checklist or workbook was modified because no new component passed qualification. No order, payment or irreversible external action was made.
 
 **Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
+
+## Current scheduled audit — 17 December 2026, 22:17 SGT
+
+- The user's latest power decision is to retain the existing J1/F1/D1/D3/U10 L7805 circuit unchanged and bench-power the first article. Do not redesign the regulator/input circuit. See the current bench bring-up procedure in the active PCBKit `DESIGN.md`.
+- Current DRC rerun: 22 custom `parts` library configuration warnings, zero unconnected pads, zero footprint errors. ERC report: 23 local footprint-link warnings, zero errors. Target-workstation footprint-library setup remains to be verified.
+- Current schematic/PCB parity: zero shared-pad net mismatches; 34 explicit NC pads and four intentional PCB-only mounting holes.
+- R11 is assigned Yageo MFR-25FBF52-10K / LCSC C1519255; older missing-MPN statements are superseded. The current missing-MPN CSV contains header only.
+- The existing Gerber ZIP passes archive integrity and matches its recorded SHA-256. Factory-generated Gerber/placement preview still must be inspected.
+- Fresh enclosure CAD report passes its modeled solid/clearance checks, including 2.50 mm roof-to-heatsink clearance; physical print fit, strength and thermal behaviour remain untested.
+- 46/112 parts lack JLCPCB/LCSC codes; this is bare-board plus hand/owner assembly, not turnkey assembly.
+- Exact 8 V, 1 A, centre-positive 5.5 × 2.0 mm adapter remains unqualified. It is not needed for the bench test; 2.1/2.5 mm plugs are not substitutes.
+- Yuzu custom 1U caps are a quote lead at US$1.10/u below 45u (indicative US$22 for 20 before shipping/tax), but stem fit, 20 legend proof and delivered Singapore price remain unconfirmed. Not approved for BOM/purchase.
+- No circuit, BOM quantity, workbook, inventory, Gerber or enclosure geometry changes were made. No orders or payments. First-article thermal, U6 ripple, clocks/UART/keypad/display/EEPROM and printed-case checks remain open.
