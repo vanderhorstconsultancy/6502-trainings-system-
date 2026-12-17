@@ -282,3 +282,11 @@ Measure 5 V ripple, regulator/heatsink temperature, CPU/ACIA clocks, UART levels
 - The four local workbook copies (purchasing and release/01, /04, /05) were refreshed and revalidated. They retain the 112-reference current PCB BOM and six worksheets; add dated R11/keycap/adapter quote notes and correct the current enclosure dimensions. SHA-256 for all four refreshed copies: `e46df63f9a678c224d01ad06c90542fcc6288655e19b278569814c170299ec44`. The XLSX is maintained in the PCBKit workspace; GitHub text documentation is updated separately.
 
 No PCB, schematic, BOM quantities, or power circuit were changed. No order or payment was made. First-prototype only; factory preview and physical first-article tests remain mandatory.
+
+
+## Fresh scheduled recheck — 18 December 2026, 00:11 SGT
+- Mouser Singapore now lists 126,557 Yageo MFR-25FBF52-10K in stock; SGD tiers S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25 and S$0.037 qty 100. LCSC C1519255 page still shows Out of Stock. See the dated supplier recheck in `manufacturing/BOM_NOTES.md` and `purchasing/PRICE_CHECK_2026-12-07.md`.
+- New Singapore-targeted custom-keycap result is US$103.99 for a 109-key ANSI set, not a suitable 20-key kit. Existing Yuzu/Krome leads remain unapproved pending exact 20-key legend/stem/profile proof.
+- Exact 8 V / ≥1 A / centre-positive / 5.5 × 2.0 mm adapter remains unverified. The user's bench-supply first-power decision stands; retain the existing L7805 circuit.
+- Active root PCB/schematic hashes are unchanged. A fresh KiCad CLI DRC attempt timed out; saved prior DRC/ERC reports are not represented as newly rerun. PCBKit project has 148 board files, so root `board.kicad_pcb` must always be selected explicitly. Enclosure check-only request remains in progress; last completed CAD report is 12 Dec (36 pass), not a fresh run.
+- No design, BOM quantity, workbook, inventory or manufacturing output changed; no purchase or payment. Factory preview and physical first-article tests remain open.
