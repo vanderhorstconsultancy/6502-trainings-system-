@@ -305,3 +305,11 @@ No PCB, schematic, BOM quantities, or power circuit were changed. No order or pa
 - Physical first-article risks remain: U10 thermal performance and MAX7219 U6 rail ripple/PDN, clocks/UART, keypad, display and EEPROM tests. No orders, payments or irreversible external changes.
 
 **Disposition: first-prototype candidate only; not production-approved.**
+
+
+## Fresh fabrication export integrity — 18 December 2026, 01:19 SGT
+
+- Re-exported from explicit active `board.kicad_pcb`: https://pcbkit.io/api/downloads/8799cdf2-254d-43e2-9744-4d441d3a9d05/board-fab.zip (temporary PCBKit link, one week).
+- Downloaded and ran `unzip -t`: all 14 archive entries passed. ZIP SHA-256: `b7fb6f2f6ae3732fa5d235c36c6168f4e5b99d258616937517fc041ef7b82a02`.
+- Export contents: 10 Gerbers, job file, separate PTH and NPTH drill files, BOM CSV and CPL CSV. Board: two copper layers, 240 × 200 mm, closed outline; 1,012 plated holes (including three slots), 64 NPTH; 112 placements (109 top / 3 bottom); BOM 81 lines / 112 parts.
+- Factory's own placement/rotation preview has not been reviewed. 46/112 components lack JLCPCB part numbers; bare-board fabrication is possible, but turnkey assembly is not.
