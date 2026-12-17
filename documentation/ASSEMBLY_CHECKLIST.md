@@ -10,7 +10,7 @@
 - [ ] Confirm 8 x SC56-11EWA common-cathode display pinout and height.
 - [ ] Confirm 20 x 5-pin Cherry MX-compatible switches and keycap legends/plate fit.
 - [ ] Confirm M3 heat-set inserts, M3 x 8 mm screws and 13.6 C/W TO-220 heatsink fit.
-- [ ] Review the current BOM MPNs, package, lead pitch and preferred supplier. Verify current stock and price; R11 still needs a selected 10 kΩ axial part.
+- [ ] Review the current BOM MPNs, package, lead pitch and preferred supplier. Verify current stock and price; R11 is Yageo MFR-25FBF52-10K (LCSC C1519255).
 - [ ] Review Gerber preview, plated/non-plated drill files, slots, board outline and component rotations.
 
 ## PCB assembly
