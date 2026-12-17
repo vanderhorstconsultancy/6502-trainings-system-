@@ -4,7 +4,8 @@
 
 - Located the newest 7 December PCBKit project and established the root KiCad PCB/schematic as the source of truth.
 - Confirmed Y2 is the user's 1.000 MHz oscillator directly on 6502 PHI0; no CPU divider. Y1 is a separate 1.8432 MHz source divided by four to 460.8 kHz for the ACIA.
-- Confirmed 9 V DC input, PTC, 1N5819 series diode and L7805ABV 7805 supply; no USB-C power connector.
+- Confirmed the existing J1 → F1 → D1 → L7805ABV U10 supply path; regulated 8 V DC is preferred (9 V fallback), with no USB-C power connector.
+- User decision (17 Dec): retain the existing 7805 power design unchanged and use a current-limited 8.0 V bench supply for the first prototype; adapter sourcing is not a blocker for initial bring-up.
 - Updated the release guard, schematic annotations, current design note, status file and assembly checklist to remove stale 2 MHz / 921.6 kHz assumptions.
 - Removed the incorrect 2 MHz MPN from the user's owned 1 MHz oscillator record.
 - Corrected five schematic/PCB footprint value mismatches. The parity helper now accepts the four intentional PCB-only mounting holes.
@@ -31,7 +32,7 @@
 
 1. Inspect the factory Gerber preview and order one first-article prototype only.
 2. Assemble and bench-test reset, CPU clock, memory map, VIA, ACIA, keypad, MAX7219 and EEPROM write interlock.
-3. Measure 7805/heatsink and PETG case temperatures at full display load. At 50 °C modelled ambient, the case base is about 64 °C and the board beneath U10 about 94 °C; these are simulations.
+3. With the existing L7805 supply retained, measure U10/heatsink, PCB and ASA case temperatures at full display load using the 8.0 V bench supply. The latest thermal analysis is a model, not a measurement; sustained operation remains on hold pending physical readings.
 4. Measure +5 V ripple/PDN at MAX7219 U6. The model peak is 2.52 Ω at 100 MHz versus a 1.64 Ω target.
 5. Complete and test the SRAM-resident serial EEPROM updater, including transfer integrity and full-image readback.
 6. Resolve the local custom footprint library registration on the target KiCad workstation and archive clean target-machine reports.
@@ -39,4 +40,4 @@
 
 ## Disposition
 
-A single first-article prototype is reasonable after factory-preview inspection and acceptance of the documented model warnings. This is not a production-qualified design.
+A single first-article prototype is reasonable after factory-preview inspection. The user will bench-power the unchanged 7805 design first; this is not a production-qualified design.
