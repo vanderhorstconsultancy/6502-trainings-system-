@@ -290,3 +290,18 @@ No PCB, schematic, BOM quantities, or power circuit were changed. No order or pa
 - Exact 8 V / ≥1 A / centre-positive / 5.5 × 2.0 mm adapter remains unverified. The user's bench-supply first-power decision stands; retain the existing L7805 circuit.
 - Active root PCB/schematic hashes are unchanged. A fresh KiCad CLI DRC attempt timed out; saved prior DRC/ERC reports are not represented as newly rerun. PCBKit project has 148 board files, so root `board.kicad_pcb` must always be selected explicitly. Enclosure check-only request remains in progress; last completed CAD report is 12 Dec (36 pass), not a fresh run.
 - No design, BOM quantity, workbook, inventory or manufacturing output changed; no purchase or payment. Factory preview and physical first-article tests remain open.
+
+
+## Fresh scheduled engineering and sourcing check — 18 December 2026, 01:18 SGT
+
+- Reopened GitHub main and PCBKit active project `pvooy7m2oxmlqdp6v`. Active PCB SHA-256 remains `dff3cb57e2b802e8406860777159d956a0a90a91e26515cee066771a7b2f798f`; schematic SHA-256 remains `e6393636eb9bfc07950441f93089445abc416f66726ce607cb98021238dd0427`.
+- Fresh explicit root schematic ERC: no syntax problems, no violations. Fresh root PCB DRC: no violations, nothing unconnected. The comparator reports only H1–H4 as intentional PCB-only mounting-hole footprints; no shared-pad electrical mismatch is reported.
+- Fresh enclosure check: **36/36 checks pass**. Base 245.7 × 205.7 × 14.1 mm; top 250.0 × 210.0 × 40.0 mm; both fit a 256 mm printer envelope. Zero detected overlaps; minimum roof-to-heatsink clearance 2.50 mm. This is CAD-only, not printed-fit, strength, airflow or thermal validation.
+- Verified the active power nets pin-by-pin: J1.1 VIN_RAW / J1.2 GND / J1.3 unused; F1 series path; D1 reverse-polarity series diode; D3 TVS across fused input; U10 L7805 VIN_PROTECTED/GND/+5V_REG; JP1 pin 1 +5V_REG, pin 2 +5V, pin 3 +5V_TTL; J4 pin 1 +5V_TTL_RAW, pin 2 GND. This matches the retained 7805 design. No PCB/schematic edit.
+- Mouser SG currently shows Yageo MFR-25FBF52-10K at 126,557 listed stock with S$0.136/1, S$0.057/10, S$0.042/25, S$0.037/100 tiers. Yuzu custom caps quote lead: USD 22 for 20 plus indicative USD 15 Singapore shipping; Krome blank Cherry PBT: GBP 17.80 for 20 before shipping. Neither keycap choice is finalized; stem/profile and exact legend proof remain outstanding.
+- Adapter remains HOLD: no exact regulated 8 V DC, ≥1 A, centre-positive, 5.5 × 2.00 mm plug SKU verified. Do not substitute 2.1/2.5 mm plugs. It is not required for first bench test.
+- Updated the local six-sheet procurement workbook with dated source/price/status notes and synchronized all four live copies (purchasing plus release/01, /04, /05). Identical SHA-256: `c0db6a2f50f14b4349420f44cb03c4065c9aa21d867c0fc20e23d34c282b67fc`. BOM quantities, inventory ownership/status, assembly quantities and PCB files unchanged.
+- Manufacturing ZIP and Gerber preview have not been newly generated or reviewed in this run. Existing archive integrity/hash is historical; factory preview remains a required order gate. 46/112 components still lack JLCPCB/LCSC codes, so this is not turnkey assembly.
+- Physical first-article risks remain: U10 thermal performance and MAX7219 U6 rail ripple/PDN, clocks/UART, keypad, display and EEPROM tests. No orders, payments or irreversible external changes.
+
+**Disposition: first-prototype candidate only; not production-approved.**
