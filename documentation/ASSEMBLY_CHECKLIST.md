@@ -28,7 +28,7 @@
 - [ ] Connect a current-limited bench supply positive lead to J1 pin 1 (VIN_RAW) and negative to J1 pin 2 (GND). Start at regulated 8.0 V DC; J1 pin 3 is unused. Do not feed 5 V into J1.
 - [ ] Set JP1 shunt to pins 1–2 (+5V_REG to +5V); leave J4 disconnected/unpowered. Never parallel J1 and J4 sources.
 - [ ] With ICs absent, begin at a 100 mA current limit and verify the input path and stable +5 V rail. If the supply remains in current limit or the rail is abnormal, switch OFF and investigate rather than increasing the limit.
-- [ ] Power OFF before inserting ICs. For staged full-board tests, increase the limit only as needed; use 400 mA as the initial full-board test ceiling based on the approximately 294 mA modelled +5 V load. If the ceiling is reached or current/voltage is abnormal, switch OFF and investigate. Record actual input current and rail voltage.
+- [ ] Power OFF before inserting ICs. For staged full-board tests, raise the limit only as needed; use 400 mA as the initial full-board test ceiling based on the approximately 294 mA modelled +5 V load. If the ceiling is reached or current/voltage is abnormal, switch OFF and investigate. Record actual input current and rail voltage. Do not parallel J1 and J4 sources.
 - [ ] Check regulator/heatsink temperature at maximum intended load, in the closed case.
 - [ ] Verify CPU PHI0 at 1.000 MHz and ACIA clock at 460.8 kHz with an oscilloscope/frequency counter.
 - [ ] Verify MC68B50 E/bus-enable timing and reset behaviour.
