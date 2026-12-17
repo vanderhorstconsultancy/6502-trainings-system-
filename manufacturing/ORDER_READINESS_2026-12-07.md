@@ -40,3 +40,16 @@ The BOM was regenerated from the active root `board.kicad_sch` using KiCad 10 an
 - R11 needs an exact MPN selection.
 - Validate the first board physically: 5 V rail, clock, reset, serial, display, keypad, EEPROM write protection and current draw.
 - A lower input voltage reduces regulator heat but must not violate the 7805 dropout/headroom requirement after D1.
+
+## Superseding update — 17 December 2026
+
+This dated order-preparation note contains historical sourcing assumptions. For the current first prototype, apply these corrections:
+
+- The user has chosen to keep the existing J1/F1/D1/D3/U10 L7805 power circuit unchanged and use a current-limited 8.0 V bench supply for first bring-up. A standalone adapter is not required before that test. Do not feed 5 V to J1 or parallel J1 and J4.
+- The staged bench procedure is in `documentation/ASSEMBLY_CHECKLIST.md` and active PCBKit `DESIGN.md`: check shorts with ICs absent; 100 mA initial limit; JP1 pins 1–2; J4 disconnected; 400 mA initial full-board test ceiling; stop and investigate on current-limit or rail abnormalities.
+- R11 is already assigned Yageo MFR-25FBF52-10K / LCSC C1519255. `manufacturing/BOM_missing_MPN.csv` now contains only its header; older text claiming R11 is unassigned is obsolete.
+- The exact 8 V DC / ≥1 A / centre-positive / 5.5 × 2.00 mm adapter remains unqualified. Do not substitute common 2.1 mm or 2.5 mm centre pins.
+- Yuzu custom keycaps are only a quotation lead (US$1.10 per 1U for fewer than 45u; indicative US$22 for 20 before shipping/tax). Exact MX stem fit, legend proof and delivered Singapore price are not confirmed. Do not add this as an approved BOM item.
+- 46/112 parts lack LCSC/JLCPCB codes; this remains bare-board plus manual/owner-supplied assembly, not turnkey assembly.
+- Existing workbook and purchasing CSVs are a sourcing baseline, not live price/stock quotes. Refresh supplier quotations before checkout.
+- Factory Gerber preview, printed case fit, thermal measurements, MAX7219 U6 ripple and all physical hardware validation remain open. This is not production approval.
