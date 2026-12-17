@@ -34,3 +34,15 @@ This snapshot is a sourcing aid, not a placed order or guaranteed stock reservat
 - LCSC C1519255 page shows Out of Stock, minimum 50 in the captured listing. JLCPCB PCBA-library stock is not standalone stock.
 - Thockfactory Singapore custom Cherry keycaps are US$103.99 for a full 109-key ANSI set, not a suitable 20-key pack. Do not select it for Rev P. Yuzu and Krome remain unapproved quote leads until exact 20-key coverage, MX cross-stem and profile are confirmed.
 - No exact regulated 8 V DC, ≥1 A, centre-positive 5.5 × 2.0 mm adapter SKU verified. Keep HOLD; use the bench supply for first bring-up.
+
+
+## Fresh supplier recheck — 18 December 2026, 01:18 SGT
+
+| Item | Current listing | Order status |
+|---|---|---|
+| Yageo MFR-25FBF52-10K | Mouser SG: 126,557 listed stock; S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100 | Exact MPN; verify checkout |
+| Yuzu custom 1U keycaps | USD 1.10/u below 45u; 20 = USD 22; shipping guide USD 15 to most destinations incl Singapore; indicative USD 37 before local charges | Quote lead only; profile, MX cross-stem and exact legend photo proof needed |
+| Krome blank Cherry PBT | GBP 0.89 each; 20 = GBP 17.80 before shipping; no legends | MX-compatible per seller; label/legend method needed |
+| 8 V adapter | No exact 8 V / ≥1 A / centre-positive / 5.5 × 2.00 mm SKU qualified | HOLD; use current-limited 8.0 V bench supply for first test |
+
+Sources: https://www.mouser.sg/en/ProductDetail/YAGEO/MFR-25FBF52-10K ; https://yuzukeycaps.com/custom-keycaps ; https://yuzukeycaps.com/guides/orders/shipping ; https://www.kromekeycaps.com/products/single-blank-cherry-pbt-keycaps-choose-any-row . Prices and stock are snapshots, not reservations.
