@@ -143,3 +143,12 @@ No PCB/schematic geometry or BOM quantities changed. First-prototype only; physi
 
 - Reconciled the supplier-order CSVs with the six-sheet workbook: Yuzu is the preferred custom 20 × 1U quote lead (US$22 caps + US$15 typical shipping estimate, not an approved purchase); Krome blank caps remain a no-legend alternative. The four workbook copies were updated identically with the U5 sourcing note; SHA-256 `2ce2f405f87a36cc70323c46b1e2bb9443fed8b0cb1500581bdd6d616c5ec119`.
 - U5 sourcing: CNC Tech 245-24-1-06 remains rejected because its drawing calls for Ø1.00 mm PCB holes while active U5 is Ø0.80 mm. CNC Tech 243-24-1-06 / DigiKey 1175-2551-ND is a straight-pin THT 600 mil candidate listed at S$0.55 and 1,535 stock; reviewed sources do not state the pin diameter/recommended hole, so it remains HOLD and is not an approved substitute. Do not enlarge board holes.
+
+
+## Fresh supplier and source check — 18 December 2026, 10:12 SGT
+
+- Mouser Singapore Yageo MFR-25FBF52-10K: 126,557 listed stock; SGD S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100. Listing snapshot, confirm at checkout: https://www.mouser.sg/en/ProductDetail/YAGEO/MFR-25FBF52-10K.
+- Yuzu custom 1U keycaps: US$1.10 per key below 45u; 20 keys US$22. Shipping guide says US$15 to most destinations; exact Singapore checkout amount remains unconfirmed. MX cross-mount and Cherry profile are confirmed by the supplier FAQ; exact 20-key artwork and photo approval remain required. https://yuzukeycaps.com/custom-keycaps ; https://yuzukeycaps.com/faq ; https://yuzukeycaps.com/guides/orders/shipping.
+- U5 alternate CNC Tech 243-24-1-06 / DigiKey 1175-2551-ND: listing S$0.55 each, 1,535 stock; straight THT, 24 positions, 15.24 mm row spacing, 2.54 mm pitch. No reviewed source states post diameter/recommended drill, and PCBKit's returned XFCN C2874015 footprint is SMD with 8.89 mm row spacing, so it is not a usable footprint. Keep U5 HOLD; no PCB change and no purchase until a supplier drawing or sample confirms the active 0.80 mm drill. DigiKey: https://www.digikey.sg/en/products/detail/cnc-tech/243-24-1-06/3441574.
+- Adapter remains unqualified: no exact regulated 8 V DC / ≥1 A / centre-positive / 5.5 mm OD × 2.00 mm ID SKU verified. Reject 5.5 × 2.1 and 5.5 × 2.5 mm direct plugs for CUI PJ-102A.
+- Current export link: https://pcbkit.io/api/downloads/8f26d8af-548e-49f8-99e2-0cfa905a7d44/board-fab.zip. Factory preview is not inspected; 46/112 references lack JLCPCB/LCSC codes, so bare-board/manual assembly only.
