@@ -152,3 +152,11 @@ No PCB/schematic geometry or BOM quantities changed. First-prototype only; physi
 - U5 alternate CNC Tech 243-24-1-06 / DigiKey 1175-2551-ND: listing S$0.55 each, 1,535 stock; straight THT, 24 positions, 15.24 mm row spacing, 2.54 mm pitch. No reviewed source states post diameter/recommended drill, and PCBKit's returned XFCN C2874015 footprint is SMD with 8.89 mm row spacing, so it is not a usable footprint. Keep U5 HOLD; no PCB change and no purchase until a supplier drawing or sample confirms the active 0.80 mm drill. DigiKey: https://www.digikey.sg/en/products/detail/cnc-tech/243-24-1-06/3441574.
 - Adapter remains unqualified: no exact regulated 8 V DC / ≥1 A / centre-positive / 5.5 mm OD × 2.00 mm ID SKU verified. Reject 5.5 × 2.1 and 5.5 × 2.5 mm direct plugs for CUI PJ-102A.
 - Current export link: https://pcbkit.io/api/downloads/8f26d8af-548e-49f8-99e2-0cfa905a7d44/board-fab.zip. Factory preview is not inspected; 46/112 references lack JLCPCB/LCSC codes, so bare-board/manual assembly only.
+
+
+## Purchasing workbook and inventory sync — 18 December 2026, 10:12 SGT
+
+- Updated all four active local six-sheet workbooks (purchasing, release/01_manufacturing, release/04_order_pack and release/05_purchasing) with the same U5 socket HOLD evidence. All four local files validated with six sheets and SHA-256 `ebc2d427eb795c898905e6537c7b61589e0cb1c80a0dc490054fbb1a4445c885`.
+- Synchronized the same workbook binary to the three tracked GitHub copies (purchasing, release/01_manufacturing and release/05_purchasing); Git blob SHA `2fd212c5a392256632446c07008049594cf227fe` verified on all three paths. The 7-Dec dated workbook remains a historical archive and is not an active copy.
+- Updated the active inventory checklist U5 SOCKET status to HOLD — NO QUALIFIED SOCKET. The rejected 245-24-1-06 Ø1.00 mm hole requirement and the unqualified 243-24-1-06 alternate (S$0.55, 1,535 listed stock; pin diameter/drill not published) are now recorded. Purchasing and release/05 GitHub CSV copies have identical blob SHA `692a7af30cac1506269cfba5542a93d1fb5e748b`; the four active local CSV copies are byte-identical at SHA-256 `3ebe671d74f8b135711353b80a08a363ffab0b5865162948b83a142f4a5b6296`.
+- No PCB/schematic geometry, BOM quantities, ownership flags or purchase approvals changed.
