@@ -553,3 +553,10 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No schematic/PCB geometry, BOM quantity, inventory ownership, workbook, order approval or physical asset changed. No purchase/payment or irreversible external action.
 
 **Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
+
+
+## Sourcing qualification refresh — 18 Dec 2026, 21:11 SGT
+- U5 dimensional risk has been reduced: E-TEC's manufacturer catalogue documents LOP-624-S083-95 as 24-pin, 15.24 mm row spacing, 2.54 mm pitch, terminal style 083, recommended 0.8 mm PCB drill and 0.75 mm solder tail. The existing U5 drill can remain 0.80 mm. However RS Singapore currently marks RS 615-4967 unavailable; no confirmed Singapore supply or landed quote. Keep the socket on HOLD pending commercial confirmation. Manufacturer catalogue: https://www.e-tec.asia/fileadmin/user_upload/CatalogDownload/PDF/IC-10.pdf.
+- Yuzu's current public tier is US$1.10 per 1U below 45u: US$22 for 20 keys plus US$15 advertised shipping to most destinations. Require confirmation of MX-cross stem, profile, exact legend proof (`0–9, A–F, R, G, S, X`) and final Singapore checkout total before purchase. https://yuzukeycaps.com/custom-keycaps https://yuzukeycaps.com/guides/orders/shipping.
+- Fresh 8 V / 1 A centre-positive adapter result uses a 5.5 × 2.1 mm plug and is rejected for PJ-102A's 5.5 × 2.0 mm requirement. Adapter remains HOLD; first bring-up uses a current-limited bench supply. https://ampul.eu/en/adapter-power-supply/3857-power-supply-socket-8v-1a-55x21mm.
+- No schematic/PCB geometry, BOM quantity, inventory ownership, supplier order CSV or workbook changed. No purchase/payment. U10 thermal and U6 +5 V PDN simulation concerns, physical first-article tests and factory visual placement/polarity preview remain open. Disposition remains first-prototype candidate only, not production-approved or turnkey-assembly-ready.
