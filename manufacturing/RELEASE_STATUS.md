@@ -436,3 +436,11 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - Purchasing workbook audit: the four active six-sheet copies in purchasing, release/01, release/04 and release/05 remain byte-identical at SHA-256 `2ce2f405f87a36cc70323c46b1e2bb9443fed8b0cb1500581bdd6d616c5ec119`. A separately named 7-Dec archival workbook is older and has only five sheets; do not treat it as an active release copy.
 
 Disposition: first-prototype candidate only, not production-approved. Factory-rendered placement preview, U5 pin/drill confirmation, exact adapter, final keycap proof and physical first-article electrical/thermal tests remain open. No orders, payments or irreversible changes.
+
+
+## Purchasing workbook and inventory sync — 18 December 2026, 10:12 SGT
+
+- Updated all four active local six-sheet workbooks (purchasing, release/01_manufacturing, release/04_order_pack and release/05_purchasing) with the same U5 socket HOLD evidence. All four local files validated with six sheets and SHA-256 `ebc2d427eb795c898905e6537c7b61589e0cb1c80a0dc490054fbb1a4445c885`.
+- Synchronized the same workbook binary to the three tracked GitHub copies (purchasing, release/01_manufacturing and release/05_purchasing); Git blob SHA `2fd212c5a392256632446c07008049594cf227fe` verified on all three paths. The 7-Dec dated workbook remains a historical archive and is not an active copy.
+- Updated the active inventory checklist U5 SOCKET status to HOLD — NO QUALIFIED SOCKET. The rejected 245-24-1-06 Ø1.00 mm hole requirement and the unqualified 243-24-1-06 alternate (S$0.55, 1,535 listed stock; pin diameter/drill not published) are now recorded. Purchasing and release/05 GitHub CSV copies have identical blob SHA `692a7af30cac1506269cfba5542a93d1fb5e748b`; the four active local CSV copies are byte-identical at SHA-256 `3ebe671d74f8b135711353b80a08a363ffab0b5865162948b83a142f4a5b6296`.
+- No PCB/schematic geometry, BOM quantities, ownership flags or purchase approvals changed.
