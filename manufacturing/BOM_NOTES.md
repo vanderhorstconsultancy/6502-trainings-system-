@@ -137,3 +137,9 @@ Disposition: first-prototype candidate only; factory-rendered preview and physic
 - Mouser Yageo MFR-25FBF52-10K: 126,557 listed stock; S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100; confirm checkout.
 
 No PCB/schematic geometry or BOM quantities changed. First-prototype only; physical thermal/PDN measurements and factory preview remain mandatory.
+
+
+## Purchasing pack reconciliation — 18 December 2026, 09:12 SGT
+
+- Reconciled the supplier-order CSVs with the six-sheet workbook: Yuzu is the preferred custom 20 × 1U quote lead (US$22 caps + US$15 typical shipping estimate, not an approved purchase); Krome blank caps remain a no-legend alternative. The four workbook copies were updated identically with the U5 sourcing note; SHA-256 `2ce2f405f87a36cc70323c46b1e2bb9443fed8b0cb1500581bdd6d616c5ec119`.
+- U5 sourcing: CNC Tech 245-24-1-06 remains rejected because its drawing calls for Ø1.00 mm PCB holes while active U5 is Ø0.80 mm. CNC Tech 243-24-1-06 / DigiKey 1175-2551-ND is a straight-pin THT 600 mil candidate listed at S$0.55 and 1,535 stock; reviewed sources do not state the pin diameter/recommended hole, so it remains HOLD and is not an approved substitute. Do not enlarge board holes.
