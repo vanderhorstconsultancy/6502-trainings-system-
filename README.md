@@ -31,3 +31,7 @@ See [fresh active-root verification](documentation/REV_P_FRESH_ACTIVE_ROOT_AUDIT
 
 ## Release status — first prototype only
 The board is **not approved for production**. The thermal and +5 V PDN models require physical first-article measurements. The adapter SKU remains unresolved: regulated 8 V DC, at least 1 A, centre-positive, exact 5.5 × 2.0 mm plug required. Keycap legends are fixed at 0–9, A–F, R, G, S, X; the exact 20 × 1U MX-cross keycap product/profile and delivered price are not yet confirmed. Physical checks still required for CPU/ACIA clocks, UART, keypad, display, EEPROM page-write timing/readback, 5 V ripple and regulator/case temperatures. No order or paid print job has been submitted.
+
+
+## Sourcing update — 18 Dec 2026
+The E-TEC LOP-624-S083-95 manufacturer drawing now confirms the U5 24-pin / 15.24 mm / 2.54 mm socket is designed for a 0.8 mm PCB drill. RS Singapore currently marks the matching listing unavailable, so U5 remains on purchasing hold pending a Singapore supply and landed-price confirmation. Yuzu custom 20 × 1U keycaps are currently indicative at US$22 plus advertised US$15 shipping to most destinations; stem/profile, legend proof and final Singapore checkout still need approval. A surfaced 8 V / 1 A centre-positive supply has a 2.1 mm plug and is rejected for the PJ-102A's 2.0 mm socket. Details: `purchasing/PRICE_CHECK_2026-12-18.md`.
