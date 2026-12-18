@@ -502,3 +502,17 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No PCB/schematic geometry, BOM quantities, inventory ownership, workbook or order approval changed. No order/payment or irreversible external action.
 
 **Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
+
+
+## U5 socket footprint audit and sourcing recheck — 18 Dec 2026, 15:17 SGT
+
+- Rechecked active PCBKit root sources. `board.kicad_sch` ERC: no violations. `board.kicad_pcb` DRC: no violations and nothing unconnected. Root hashes unchanged: PCB `dff3cb57e2b802e8406860777159d956a0a90a91e26515cee066771a7b2f798f`; schematic `e6393636eb9bfc07950441f93089445abc416f66726ce607cb98021238dd0427`. U5 is the 24-pin MC68B50CP ACIA at 15.24 mm row spacing / 2.54 mm pitch, with 0.80 mm drilled pads.
+- New direct-footprint inspection rejects two PCBKit catalogue candidates that looked plausible by text only: XKB Connection X5621FV-2X12-C1524D7430 (LCSC C2684765) and CONNFLY DS1009-24AT1WX-0A2 (LCSC C72120). Both library records return the same KiCad footprint `DIP-24_W8.89mm_SMDSocket_LongPads`, with `attr smd` and SMD pads; this contradicts the catalogue 15.24 mm THT descriptions. Neither is a U5 substitute. XKB listing: https://www.lcsc.com/product-detail/C2684765.html. Full details: `manufacturing/U5_SOCKET_FOOTPRINT_AUDIT_2026-12-18_1517.md`.
+- CNC Tech 243-24-1-06 remains HOLD: DigiKey Singapore lists S$0.55 each / S$0.448 at qty 20, 1,535 stock and 20-week lead time, but no post diameter or recommended finished drill in the reviewed spec. CNC Tech 245-24-1-06 remains rejected because its drawing requires Ø1.00 mm hole against the active 0.80 mm drill. Do not enlarge holes or approve either socket absent dimensional confirmation/sample fit.
+- Mouser Singapore Yageo MFR-25FBF52-10K listing rechecked: stock 126,557; S$0.136 qty 1, S$0.057 qty 10, S$0.042 qty 25, S$0.037 qty 100; 0.55 mm lead. https://www.mouser.sg/en/ProductDetail/YAGEO/MFR-25FBF52-10K. Prices/stock are snapshots; reconfirm at checkout.
+- Yuzu current custom-keycap page: US$1.10/u below 45u; 20 1U caps = US$22. Shipping guide states US$15 to most destinations; Singapore usually under a week after dispatch. Production up to 9 working days and actual photo approval before dispatch. Exact checkout shipping/import charges and 20-key artwork proof remain open. https://yuzukeycaps.com/custom-keycaps https://yuzukeycaps.com/guides/orders/shipping https://yuzukeycaps.com/faq.
+- PJ-102A datasheet confirms 5.5 mm mating plug and 2.0 mm centre pin. No complete regulated 8 V DC, >=1 A, centre-positive adapter with verified matching plug qualified in this run; adapter remains HOLD. Use current-limited bench supply for initial bring-up. Datasheet: https://www.rxelectronics.sg/datasheet/4c/pj-102a.pdf.
+- Enclosure report/manifest rechecked: `ok: true`; base 245.7 × 205.7 × 14.1 mm and top 250 × 210 × 40 mm fit 256 mm printer envelope; report records zero modelled overlaps and access/clearance checks. Existing enclosure ZIP archives pass ZIP integrity. Physical printing, fit and strength remain untested.
+- No schematic/PCB geometry, BOM quantities, inventory ownership, workbook or purchase approvals changed. No orders, payments or irreversible changes. First-prototype only; factory rendered placement preview and physical thermal/rail tests remain open.
+
+**Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
