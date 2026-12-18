@@ -529,3 +529,8 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No schematic/PCB geometry, BOM quantities, inventory ownership, workbook or purchase approval changed. The U5 sourcing notes in the assembly socket BOM and purchasing records were clarified with the fresh DigiKey attributes and VAT-inclusive price. No order/payment or irreversible external action.
 
 **Disposition: first-prototype candidate only; not production-approved and not turnkey-assembly-ready.**
+
+
+## Purchasing pack synchronization — 18 Dec 2026, 16:18 SGT
+- Updated manufacturing assembly socket BOM, purchasing inventory checklist, release/05 inventory checklist, purchasing and manufacturing other-supplier order lists, and design notes with the fresh U5 DigiKey attributes (1 A, 3.15 mm termination post, VAT-inclusive unit price) while retaining HOLD because pin diameter/recommended drill are missing. Yuzu order notes now state production up to 9 working days and delivery 4–18 days after dispatch overall (Singapore usually under a week); exact checkout/import charges and the 20-key proof remain open. The exact 8 V adapter remains unresolved; Ampul AM4262 5.5 × 2.1 mm (€5.85) and Kalea 5.5 × 2.5 mm (€14.90) are rejected for PJ-102A.
+- Four active six-sheet workbook copies refreshed and verified byte-identical: SHA-256 `e4e688f82ef1db0d7e41620b0cf2ab45d48dd4d7f87d260bb09c521af2ced991`. The four GitHub workbook paths all fetch with blob SHA `152ee2de9d336fcc12f18459324ee1b131f9b310`. The dated 7 Dec workbook archive was not modified. No quantities, ownership, purchase approvals, electrical design or PCB geometry changed.
