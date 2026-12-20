@@ -93,7 +93,7 @@ SW17,Key R,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW18,Key G,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW19,Key S,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW20,Key X,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,B3F-1000 — LCSC / JLCPCB C93157; verify live price/stock and package
+SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,B3F-1000 — LCSC / JLCPCB C93157; PCBKit parts price snapshot 20 Dec 2026: 9,941 stock and US$0.0976 each (USD 0.10 displayed), one required; confirm stock/price at checkout and footprint land mapping before release
 U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 U3,AT28C256E 32K EEPROM,1,CONFIRMED OWNED,User-owned 32K EEPROM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
