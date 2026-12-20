@@ -1,6 +1,6 @@
-# Rev P release and order status — 8 December 2026
+# Rev P release and order status — updated 20 December 2026
 
-**Disposition: ready to prepare one first-article PCB fabrication and one ASA case print after the factory Gerber preview is checked; not production-approved. No order or paid print job has been submitted.**
+**Current disposition (20 Dec 2026): first-prototype candidate only. Do not submit fabrication or assembly until the SW21 factory land-mapping error, C1 BOM field mismatch and H1–H4 mechanical-hole classification are resolved and a fresh factory preview is inspected. Not production-approved. No order or paid print job has been submitted.**
 
 ## Current source and board verification
 - Authoritative KiCad source is the live PCBKit project `pvooy7m2oxmlqdp6v`; the GitHub source archive was refreshed on 8 Dec 2026. The earlier GitHub backup was stale (function labels RESET/GO/STEP/EXAM and C29=3.9 nF); the current source is 0–9, A–F, R/G/S/X and C29=2.2 nF.
