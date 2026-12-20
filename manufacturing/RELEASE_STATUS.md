@@ -608,3 +608,10 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No schematic, PCB, manufacturing Gerber, BOM quantity, placement file, inventory ownership, order quantity or workbook value was changed. The separate purchasing addendum is explicitly provisional and not a substitute for a reconciled workbook. No order or payment was made.
 
 **Disposition: first-prototype candidate only. Thermal / +5 V PDN, KiCad library and R11 warnings, socket mechanical qualification, exact adapter, keycap artwork/fit, enclosure rebase, factory CAM preview and physical first-article tests remain open.**
+
+
+## Automation live KiCad rerun — 20 December 2026, 11:19 SGT
+
+- Re-ran KiCad 10.0.9 CLI on the active root `board.kicad_sch` and `board.kicad_pcb`. ERC reports 23 warnings, all custom `parts` footprint-library lookup/link warnings; 0 errors. R11 is the one blank library nickname; remaining warnings reference `parts`.
+- DRC reports 22 warnings, all `parts` library lookup warnings; 0 unconnected items and 0 footprint errors. This run also requested `--schematic-parity`: 38 parity findings comprise 34 PCB pads whose schematic nets are explicitly `unconnected-(...)` and four extra footprints H1–H4, consistent with the project's four intentional mounting holes. These are not 38 connected-net mismatches, but they must remain visible in the review; verify the NC intent and mounting-hole policy on the target workstation.
+- No files in the electrical source or manufacturing release package were altered by the checks. The source hashes remain the same as the 03:13 verification record. Exit code 0 indicates the CLI completed; the 23/22 warnings were still present.
