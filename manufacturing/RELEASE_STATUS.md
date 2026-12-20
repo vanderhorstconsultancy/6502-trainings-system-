@@ -672,3 +672,12 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No fabrication, print job, order or payment submitted. No PCB/schematic geometry, BOM quantity, owner inventory, workbook total or electrical design changed.
 
 **Disposition: first-prototype candidate only; not production-approved or turnkey-assembly-ready.** Factory Gerber/CPL visual preview, U5 landed-cost/user approval, exact adapter, final keycap proof, and physical first-article thermal/ripple/fit/strength tests remain release gates.
+
+
+## Local factory-package preflight — 20 Dec 2026, 17:18 SGT
+
+- Ran `pcbkit factory board.kicad_pcb --out build/factory/revP_20261220 --json` on the active root board. It generated a local two-layer package with 12 Gerber/drill/job files, `gerbers.zip`, a 112-part/81-kind BOM and a placement CSV. No JLCPCB quote or order was requested.
+- **Factory preflight is blocked**: the board check reports one error — SW21 is assigned the custom `PB_OMRON_B3F-1000` footprint, but its pad 2/3 land mapping is reversed relative to the B3F-1000 part. The tool recommends the PCBKit set footprint `pcbkit:SW_PUSH_6mm_H4.3mm_PlungerNatural`. Do not submit the board until this pad mapping is corrected and KiCad DRC, parity and factory preflight are rerun.
+- The generated package also reports a BOM/board mismatch: C1 has no factory number in the BOM but has C106522 on the PCB; H1–H4 are present on the PCB but absent from the BOM. Reconcile these mechanical/factory records before using the assembly package.
+- Placement export contains **zero placements**; 116 through-hole parts are left for hand soldering, and 46 of 112 parts have no JLCPCB/LCSC code. The package is therefore not turnkey-assembly-ready. The factory tool also flags SW21 polarity/orientation for visual review. Factory preview has not been inspected and no quote/order was submitted.
+- Keep the bare-board Gerber ZIP as a generated preflight artifact only; the SW21 board-check error and C1/H1–H4 record mismatch must be resolved before treating it as a fabrication release. No PCB source was modified in this run.
