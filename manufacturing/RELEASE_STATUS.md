@@ -880,3 +880,14 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No schematic, PCB geometry, BOM quantity, inventory ownership, workbook binary, or order authorization was changed. No external quote was submitted and no money was spent.
 
 **Disposition remains first-prototype candidate only; not production-approved or turnkey-assembly-ready.**
+
+
+## Fresh verification and source-archive hold — 21 Dec 2026, 11:20 SGT
+
+A fresh live KiCad 10.0.9 run on PCBKit root `pvooy7m2oxmlqdp6v` completed: ERC 0 errors / 23 local footprint-library warnings; DRC 0 unconnected items / 0 footprint errors / 22 local footprint-library warnings. The latest through-hole factory check reports one SW21 land-mapping error, 15 warnings including H1–H4 mechanical footprints absent from the schematic BOM, and 116 through-hole placement rows. Do not submit the current factory package pending SW21 orientation/continuity verification, H1–H4 mechanical no-fit classification and a fresh factory preview.
+
+**New source-control blocker:** the live PCBKit root hashes (PCB `dff3cb57...`, schematic `40632c66...`, DESIGN `b1dad65e...`) do not match the GitHub multipart KiCad source archive after independent reassembly/decompression (PCB `4411238d...`, schematic `e6393636...`, DESIGN `05bc7489...`). GitHub's KiCad archive is stale and must be refreshed before it is used as the editable design backup. No binary archive was altered in this update.
+
+The separate PETG enclosure project uses the live PCB hash and contains STL/3MF/STEP/GLB outputs; its saved CAD report is 28/28 passed. Physical fit, print strength and PETG thermal behaviour remain untested. The exact 8 V adapter and U5 socket remain unresolved; Yuzu's current 20-key Cherry arithmetic is US$22 plus typical US$15 shipping, with final artwork/MX fit and checkout still unapproved. Full details: [21 Dec verification](VERIFICATION_2026-12-21_1120_SGT.md).
+
+Disposition remains first-prototype candidate only. No orders, payments, fabrication or print jobs were made.
