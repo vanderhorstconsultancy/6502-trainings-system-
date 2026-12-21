@@ -50,3 +50,11 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 - **CNC Tech 243-24-1-06:** fresh DigiKey listing still shows S$0.550 each / S$0.448 at qty 20 before VAT, 1,535 stock, 20-week standard lead time, 1 A rating and 3.15 mm termination-post length. No pin diameter or recommended finished-hole size was found in the listing attributes. U5 stays HOLD against the active 0.80 mm drill; the part remains unqualified. https://www.digikey.sg/en/products/detail/cnc-tech/243-24-1-06/3441574
 - **Power adapter:** targeted searches did not identify a complete regulated 8 V DC, ≥1 A, centre-positive adapter with a verified 5.5 mm OD × 2.00 mm ID plug for CUI PJ-102A. Nearby 2.1 mm and 2.5 mm plug models remain incompatible; keep adapter HOLD and use a current-limited bench supply for first bring-up.
 - No BOM quantities, inventory ownership, electrical design, PCB geometry or purchase approvals changed in this sourcing-only update. No orders/payments.
+
+
+## Scheduled sourcing and manufacturing audit — 21 December 2026, 10:13 SGT
+
+- Current live supplier checks: B3F-1000 DigiKey S$0.480 (23,859 listed; 26-week manufacturer lead time), RS S$1.67 per five ex-GST (in stock), element14 S$0.397 each ex-GST at MOQ 10 (9,737 total stock shown; 880 next-business-day Singapore stock), Mouser S$0.462 each (28,002 listed). Retain LCSC C93157 as the BOM candidate until the physical footprint/terminal orientation is verified; these are alternate price snapshots, not purchase approvals.
+- Yuzu custom Cherry-profile keycaps remain the strongest exact-legend route: 20 × 1u at US$1.10/u = US$22; typical shipping US$15; indicative US$37 before Singapore import/local charges. The supplier supports individual legends, photo approval before dispatch, and up to 9 working days production. Final 4×5 artwork and checkout shipping remain open.
+- No qualified exact 8 V / >=1 A / centre-positive 5.5 × 2.00 mm adapter was found. The 8 V/1 A Kalea listing is 5.5 × 2.5 mm and is rejected. Continue current-limited bench-supply bring-up.
+- Fresh active-board factory export produces 116 THT-inclusive placement rows but remains blocked by SW21 land-numbering disagreement and H1–H4 mechanical mounting-hole classification. It is a bare-board/manual-sourcing package; do not present as turnkey assembly.
