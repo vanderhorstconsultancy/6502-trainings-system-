@@ -119,3 +119,11 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 - **Order-list quantity clarification (21 Dec 2026):** the board requires one U5 socket, but Rapid sells 22-1727 in multiples of five. The separate supplier order list therefore shows purchase quantity **5** (one required plus four spares) at £1.12 each / £5.60 ex VAT minimum. The assembly BOM and inventory requirement remain quantity 1. No purchase has been approved or placed.
 
 - Inventory reconciliation: `release/05_purchasing/Inventory_Checklist.csv` U5 SOCKET row has now been updated to the same 22-1727 drawing-qualified candidate. Inventory/assembly BOM quantity remains one; supplier order list quantity is five because of MOQ (four spares).
+
+
+## Fresh Singapore sourcing recheck — 21 December 2026, 20:20 SGT
+
+- **SW21 / Omron B3F-1000 alternate:** Eezee Singapore's live catalogue search lists B3F-1000 at **S$0.40 each with MOQ 10**. This is a lower displayed unit price than the current Mouser S$0.462 / DigiKey S$0.480 snapshots, but it is a catalogue listing rather than a checked basket quote; confirm exact stock, GST, shipping and manufacturer part number at checkout. Keep the existing BOM supplier selection unchanged until the physical switch orientation/contact mapping is resolved. Source: https://eezee.sg/search-v2?p=1&q=omron+electronic+components&sortBy=priceLowToHigh
+- **Keycap candidate rechecked:** Ktechs White on Black with Sublegends remains listed at **S$35**, Cherry profile, PBT dye-sublimated, 143 keys, in stock; shipping is calculated at checkout. The listing does not expose a key-by-key kit diagram confirming the exact 20 × 1U positions needed. Keep as candidate, not approved; verify kit contents and MX cross fit before purchase. Source: https://ktechs.store/collections/workshopkeycaps/products/white-on-black-with-sublegends-keycaps
+- **Adapter:** no exact complete regulated 8 V DC, ≥1 A, centre-positive supply with 5.5 mm OD × 2.00 mm ID plug was verified in this search. Keep on HOLD; the PJ-102A datasheet confirms the 2.00 mm centre pin. Source: https://www.rxelectronics.sg/datasheet/4c/pj-102a.pdf
+- No BOM selection, quantities, purchasing approval, electrical design or order list changed. No purchase or submission made.
