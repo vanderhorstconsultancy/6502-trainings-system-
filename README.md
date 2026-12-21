@@ -38,3 +38,11 @@ The fresh active-root native check supersedes the 11 Dec zero-error result. It f
 The separate saved PCBKit enclosure remains an older PETG build with 28/28 checks for its own board copy. Do not print it as the current case; rebuild and recheck from the authoritative board and ASA source. Krome's current individual 1U OEM PBT/MX-compatible keycap listing is £9.60 each (£192 for 20 before shipping), while exact 20-key legend proof and Singapore delivery remain unconfirmed. No compliant 8 V, centre-positive, 5.5 × 2.0 mm adapter SKU has been verified. U5 socket dimensional match remains known, but Singapore supply and landed price are not confirmed.
 
 No orders, payments, quote uploads or irreversible actions were made. Release remains **first-prototype candidate only**, not production-approved.
+
+
+## Fresh review — 22 Dec 2026, 06:12 SGT
+See [fresh sourcing and enclosure review](documentation/REV_P_FRESH_REVIEW_2026-12-22_0612_SGT.md). The live PCBKit active-root check still reports 3 SW21 errors, 4 H1–H4 mounting-hole warnings and 11 stacked-track warnings. The separate enclosure source/manifest/print notes are all still PETG, not the current ASA baseline; its 28/28 check applies only to that PETG build.
+
+**Keycap clarification:** Omron's official B32 datasheet explicitly lists B3F-1000 as compatible, so a B32 cap is a possible accessory for reset switch SW21. It is not a replacement for the 20 MX-cross keypad caps. RS Singapore lists B32-1000 in a pack of five at S$2.70 incl. GST; DigiKey Singapore lists B32-1000 at S$0.53 before VAT. For SW1–SW20, Yuzu's custom MX-cross 1U caps are now the lower-cost candidate: US$1.10 each below 45U, so 20 indicate US$22 plus US$15 standard shipping, subject to final proof and checkout/import charges. Krome remains £9.60 each before shipping. No keycap purchase was made.
+
+The active DESIGN.md directs first bring-up from a current-limited bench supply, so the unqualified 8 V adapter is not a blocker for initial bench evaluation. Exact regulated 8 V, ≥1 A, centre-positive, 5.5 × 2.0 mm adapter sourcing remains open for later use; 5.5 × 2.1 mm examples remain rejected. No hardware, BOM, workbook, inventory or order-list files were changed. Release remains first-prototype candidate only, not production-approved.
