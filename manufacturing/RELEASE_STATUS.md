@@ -938,3 +938,6 @@ Disposition remains first-prototype candidate only. No orders, payments, fabrica
 - Rapid product page checked 21 Dec 2026: six listed in stock, MOQ/order multiple five, £1.12 each at 5+ (£5.60 ex VAT minimum), additional quantity lead time five months. Shipping to Singapore, landed cost/import charges and sample body clearance remain unconfirmed. **Status: drawing-qualified candidate; procurement approval pending, not purchased.**
 - The current `manufacturing/ASSEMBLY_SOCKET_BOM.csv`, `release/05_purchasing/Inventory_Checklist.csv`, workbook tabs and now `release/05_purchasing/Other_Suppliers_Order.csv` are aligned on this candidate. This supersedes earlier U5 socket holds for CNC Tech 245-24-1-06 and 243-24-1-06; do not change the 0.80 mm PCB drill.
 - Sources: https://static.rapidonline.com/pdf/63764_v1.pdf ; https://www.rapidonline.com/truconnect-low-profile-turned-pin-dil-sockets-63764
+
+
+- Supplier order-list quantity is five for the U5 socket because Rapid's 22-1727 order multiple is five; the board requirement remains one socket and the four extras are spares. The workbook and supplier order CSV now distinguish purchase pack quantity from fitted board quantity. No purchase approved or placed.
