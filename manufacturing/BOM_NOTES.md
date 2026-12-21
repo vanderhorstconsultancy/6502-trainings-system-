@@ -117,3 +117,5 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 
 
 - **Order-list quantity clarification (21 Dec 2026):** the board requires one U5 socket, but Rapid sells 22-1727 in multiples of five. The separate supplier order list therefore shows purchase quantity **5** (one required plus four spares) at £1.12 each / £5.60 ex VAT minimum. The assembly BOM and inventory requirement remain quantity 1. No purchase has been approved or placed.
+
+- Inventory reconciliation: `release/05_purchasing/Inventory_Checklist.csv` U5 SOCKET row has now been updated to the same 22-1727 drawing-qualified candidate. Inventory/assembly BOM quantity remains one; supplier order list quantity is five because of MOQ (four spares).
