@@ -854,3 +854,13 @@ Disposition: first-prototype candidate only, not production-approved. Factory-re
 - No electrical design, BOM quantity, component status, enclosure geometry, Gerber, placement file, order or workbook was changed. No purchase, payment, quote, fabrication submission or paid print job was made.
 
 **Disposition remains first-prototype candidate only.** Open gates: physical SW21 terminal orientation/continuity; H1–H4 factory mechanical no-fit classification and factory preview; exact adapter; final 20-key artwork/fit; update the workbook's SW21 and U5 inventory fields across its four identical release copies; first-article thermal, +5 V ripple and physical enclosure fit checks.
+
+
+## 21 Dec 2026 09:23 SGT — workbook synchronization completed
+
+- The archived workbook was not merely identified: the four identical GitHub copies were synchronized to the current source CSVs. Updated tabs: `Current PCB BOM`, `Mouser Search`, `Other Suppliers`, `Inventory Check`, and `Assembly Socket BOM`; added a dedicated `Supplier Order List` tab from `release/05_purchasing/Supplier_Order_List.csv`. The Read Me tab records the current SW21 supplier comparison and the still-unqualified adapter / provisional keycap position.
+- Downloaded the resulting GitHub blob object directly and reopened it with openpyxl. Compared every populated cell in all six source-backed tabs against the corresponding current CSV files: **zero mismatches**. Source row counts: PCB BOM 113 including header; Mouser Search 55; Other Suppliers 18; Inventory Check 128; Assembly Socket BOM 9; Supplier Order List 55. The 112-reference BOM itself remains unchanged; SW21's LCSC C93157 remains the design BOM candidate, and U5 22-1727 remains candidate / procurement hold.
+- All four GitHub workbook paths now point to the same updated binary blob `ac51710957771ad2c7ca1d36761f1723759b03bb`: `purchasing/6502_RevP_Order_and_Inventory.xlsx`, `release/01_manufacturing/6502_RevP_Order_and_Inventory.xlsx`, `release/04_order_pack/6502_RevP_Order_and_Inventory.xlsx`, and `release/05_purchasing/6502_RevP_Order_and_Inventory.xlsx`. This supersedes the prior 09:16 note that the workbook had not yet been changed.
+- No PCB, schematic, BOM quantity, manufacturing geometry, adapter selection or keycap artwork was changed. No order or payment was made.
+
+**Workbook synchronization is now closed for the current CSV baseline.** It must be refreshed again if any source BOM, supplier-order, inventory or socket CSV changes.
