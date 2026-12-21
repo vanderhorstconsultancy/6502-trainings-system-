@@ -2,10 +2,6 @@
 
 **Current disposition: HOLD — first-prototype candidate only; not production-approved.** Fresh native PCBKit checks now find two schematic semantic errors on SW21 and one PCB factory-land mapping error on SW21. The through-hole-inclusive factory package also flags H1–H4 as PCB-only holes. Do not submit the current package. See [fresh verification report](VERIFICATION_2026-12-21_1310_SGT.md). No orders, payments, quote uploads, fabrication submissions or paid print jobs have been made.
 
-# Rev P release and order status — updated 20 December 2026
-
-**Current disposition (20 Dec 2026, 21:20 SGT): first-prototype candidate only. C1's missing schematic LCSC property has been corrected and the regenerated factory BOM now carries C106522. Do not submit fabrication until SW21 land mapping and H1–H4 mechanical-hole classification are resolved and a fresh factory preview is inspected. Not production-approved. No order or paid print job has been submitted.**
-
 ## Current source and board verification
 - Authoritative KiCad source is the live PCBKit project `pvooy7m2oxmlqdp6v`; the GitHub source archive was refreshed on 8 Dec 2026. The earlier GitHub backup was stale (function labels RESET/GO/STEP/EXAM and C29=3.9 nF); the current source is 0–9, A–F, R/G/S/X and C29=2.2 nF.
 - Integrated two-layer through-hole PCB, 240 × 200 mm, 1.6 mm FR-4. CPU Y2 1 MHz directly clocks PHI0; separate 1.8432 MHz Y1 divided by four to 460.8 kHz for ACIA.
