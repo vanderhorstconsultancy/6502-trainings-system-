@@ -1,6 +1,8 @@
 # Rev P release and order status — updated 21 December 2026, 21:19 SGT
 
-****Current disposition: HOLD — first-prototype candidate only; not production-approved.** Latest native PCBKit check: 2 schematic semantic errors and 1 PCB footprint-land error on SW21; 4 mechanical-hole warnings H1–H4; 11 stacked-track warnings. Fresh local-only factory package is blocked on SW21 and H1–H4.ndidate only; not production-approved.** Fresh native PCBKit checks now find two schematic semantic errors on SW21 and one PCB factory-land mapping error on SW21. The through-hole-inclusive factory package also flags H1–H4 as PCB-only holes. Do not submit the current package. See [fresh verification report](VERIFICATION_2026-12-21_1310_SGT.md). No orders, payments, quote uploads, fabrication submissions or paid print jobs have been made.
+**Current disposition: HOLD — first-prototype candidate only; not production-approved.** Latest native PCBKit check: 2 schematic semantic errors and 1 PCB footprint-land error on SW21; 4 mechanical-hole warnings H1–H4; 11 stacked-track warnings. Fresh local-only factory package is blocked on SW21 and H1–H4. Do not submit.
+
+No orders, payments, quote uploads, fabrication submissions or paid print jobs have been made.
 
 ## Current source and board verification
 - Authoritative KiCad source is the live PCBKit project `pvooy7m2oxmlqdp6v`; the GitHub source archive was refreshed on 8 Dec 2026. The earlier GitHub backup was stale (function labels RESET/GO/STEP/EXAM and C29=3.9 nF); the current source is 0–9, A–F, R/G/S/X and C29=2.2 nF.
