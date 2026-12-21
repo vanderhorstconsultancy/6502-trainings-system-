@@ -141,3 +141,13 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 - Adapter remains unresolved: no exact complete regulated 8 V DC, >=1 A, centre-positive 5.5 mm OD × 2.00 mm ID supply verified. Keep 2.1/2.5 mm plug variants rejected; use current-limited bench supply for bring-up.
 - Enclosure project check `pcbkit check pcbkit.json --json --all` returned 0 errors and 0 warnings. Saved manifest/report and STL, 3MF, STEP and GLB outputs exist and hashes were recorded locally. Manifest specifies PETG softening limit 70 °C and 256 mm bed; CAD report is not physical validation. Thermal, fit, insert strength and actual heatsink clearance still require first-article checks.
 - No schematic, PCB, BOM selection/quantity, order list, inventory ownership, workbook, enclosure geometry or purchasing approval changed. No orders, payments, fabrication quote uploads or print jobs.
+
+
+## Fresh active-project verification and sourcing recheck — 21 December 2026, 22:17 SGT
+
+- See [full verification report](VERIFICATION_2026-12-21_2217_SGT.md). Fresh native PCBKit check reports 3 errors (two SW21 joined-contact schematic errors and one SW21 footprint-land mapping error) plus 15 warnings (H1–H4 mechanical-only board footprints and 11 redundant/stacked tracks). No design edits made.
+- Local-only through-hole-inclusive factory export contains 12 Gerber/drill/job outputs, 112 BOM references / 81 grouped lines and 116 placement rows. It is blocked by SW21 and H1–H4; 46/112 parts lack factory codes and the report identifies zero-stock C1371014/C6671987 plus only three C1519255 units. No quote or submission made.
+- Fresh display sourcing: element14 SC56-11EWA 430 stock, S$2.650 ex-GST at qty 1 / S$2.170 at qty 10; DigiKey 9,748 stock at S$3.62 qty 1; Mouser 1,220 stock at S$3.45 qty 1 / S$2.00 qty 10. Manual-sourcing alternative only; confirm footprint and polarity before substitution.
+- Fresh B3F-1000 listings: element14 S$0.397 ex-GST at MOQ 10 (880 SG stock), Mouser S$0.462 (28,002), DigiKey S$0.480 (23,859). Keep current BOM selection pending SW21 physical mapping.
+- TruConnect 22-1727 remains the U5 socket drawing-qualified candidate, five-unit MOQ at £1.12 each ex-VAT; landed Singapore cost/body clearance remain open. Ktechs S$35 143-key set still lacks a key-by-key proof for 20 × 1U MX keys. Yuzu custom is US$22 for 20 × 1U plus typical US$15 shipping; exact artwork/checkout and local charges remain open. Exact 8 V / ≥1 A / centre-positive 5.5 × 2.00 mm adapter remains unlocated; 2.1/2.5 mm options rejected.
+- No BOM quantities, purchasing rows, inventory ownership or workbook data changed because no new component substitution was qualified or approved. No order/payment.
