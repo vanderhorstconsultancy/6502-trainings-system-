@@ -930,3 +930,11 @@ Disposition remains first-prototype candidate only. No orders, payments, fabrica
 - Enclosure export files remain present and hashed; no new CAD rebuild or physical fit/thermal testing. The earlier CAD report is not physical validation. Verify heatsink clearance, case fit/strength and PETG temperature on the first article.
 - GitHub KiCad multipart source archive remains stale relative to the authoritative live PCBKit hashes; binary archive replacement is not performed through the text-file updater. Workbook/order CSVs were not changed because no supplier substitution or ownership decision was approved. No order, payment, fabrication submission or paid print.
 - Next gate: use a continuity meter on the actual B3F-1000 (or obtain a clear photo of its terminal side and OMRON marking) to establish its two internal terminal pairs and orientation; only then reconcile the symbol and pad numbering. Separately classify H1–H4 as mechanical no-fit, review stacked copper, inspect factory preview, qualify U5 post diameter and adapter plug, and refresh the source archive.
+
+
+## U5 socket qualification update — 21 December 2026, 19:19 SGT
+
+- **New dimensional candidate:** TruConnect 22-1727 / Rapid Electronics, 24-pin turned-pin socket, 15.24 mm row spacing, 2.54 mm pitch. Manufacturer drawing specifies Ø0.50±0.05 mm solder pins and recommended Ø0.80±0.03 mm PCB holes, matching the active U5 footprint drill. The drawing dimensions (30.48 mm × 17.78 mm) match the DIP-24 wide socket envelope. No PCB change is needed.
+- Rapid product page checked 21 Dec 2026: six listed in stock, MOQ/order multiple five, £1.12 each at 5+ (£5.60 ex VAT minimum), additional quantity lead time five months. Shipping to Singapore, landed cost/import charges and sample body clearance remain unconfirmed. **Status: drawing-qualified candidate; procurement approval pending, not purchased.**
+- The current `manufacturing/ASSEMBLY_SOCKET_BOM.csv`, `release/05_purchasing/Inventory_Checklist.csv`, workbook tabs and now `release/05_purchasing/Other_Suppliers_Order.csv` are aligned on this candidate. This supersedes earlier U5 socket holds for CNC Tech 245-24-1-06 and 243-24-1-06; do not change the 0.80 mm PCB drill.
+- Sources: https://static.rapidonline.com/pdf/63764_v1.pdf ; https://www.rapidonline.com/truconnect-low-profile-turned-pin-dil-sockets-63764
