@@ -941,3 +941,5 @@ Disposition remains first-prototype candidate only. No orders, payments, fabrica
 
 
 - Supplier order-list quantity is five for the U5 socket because Rapid's 22-1727 order multiple is five; the board requirement remains one socket and the four extras are spares. The workbook and supplier order CSV now distinguish purchase pack quantity from fitted board quantity. No purchase approved or placed.
+
+- Inventory reconciliation completed: the U5 SOCKET row in `release/05_purchasing/Inventory_Checklist.csv` now matches the drawing-qualified 22-1727 candidate in the workbook and assembly socket BOM. Fitted quantity remains one; supplier purchase-pack quantity is five (four spares).
