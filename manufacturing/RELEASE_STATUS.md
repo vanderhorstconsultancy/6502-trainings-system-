@@ -981,3 +981,12 @@ Disposition remains first-prototype candidate only. No orders, payments, fabrica
 
 ## Purchasing workbook note — 22 December 2026, 21:14 SGT
 The active PCBKit project root contains no current `.xlsx` workbook. The GitHub repository does contain purchasing workbook copies at `purchasing/6502_RevP_Order_and_Inventory.xlsx`, `release/04_order_pack/6502_RevP_Order_and_Inventory.xlsx` and `release/05_purchasing/6502_RevP_Order_and_Inventory.xlsx`. These binary workbooks were located but not edited in this run: their sheet contents were not fully inspected and the current update path used for text records cannot safely update binary workbook files. Treat the workbook supplier-price tabs as not refreshed by this run; the procurement addendum is the current verified price record. Reconcile the workbook on a dedicated binary-safe workflow before using it as an order document.
+
+
+## Fresh scheduled verification — 23 December 2026, 00:10 SGT
+- Reopened active PCBKit Single Board Rev P project and reran native checks: 3 errors (two SW21 joined-apart schematic errors and one SW21 footprint-land mapping error), plus 15 warnings (H1–H4 intentional extra footprints and eleven stacked-track warnings). Active source hashes are recorded in `documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-23_0010_SGT.md`. No electrical edits.
+- Local-only factory package regenerated and held against active PCB. It contains 12 Gerber/drill/job outputs, 112 references / 81 BOM groups, but zero placement rows; 116 through-hole positions are left for hand soldering. Package blocked by SW21 and H1–H4 BOM omissions; SW21 orientation requires preview. No quote/upload.
+- Separate PCBKit case project remains PETG, not the reinforced ASA package; saved report is 28 findings, with physical fit and thermal tests outstanding.
+- Fresh supplier lookup: element14 SC56-11EWA 430 stock at S$2.650 ex-GST; DigiKey 9,748 at S$3.62; Mouser currently 708 at S$3.45 (reduced from prior 1,220 snapshot). Yageo R3 DigiKey 1,010 at S$0.140 ex-GST; 18-week maker lead time. Yuzu KAM profile is officially uniform 9.05 mm PBT with MX cross stem; exact custom 20-key estimate US$22 plus typical US$15 shipping. Adapter candidates found at RS are wrong (2.1 mm plug; one AC/AC), so remain rejected.
+- Full evidence, source URLs, generated file hashes and release gates: `documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-23_0010_SGT.md`.
+- **Disposition: HOLD — first-prototype candidate only; not production-approved.** No orders, payments, quote uploads, fabrication submissions or paid prints.
