@@ -1,4 +1,4 @@
-# Rev P release and order status — refreshed 24 December 2026, 02:19 SGT
+# Rev P release and order status — refreshed 24 December 2026, 04:11 SGT
 
 **Current disposition: HOLD — first-prototype engineering candidate only; not approved for fabrication or production.** Latest explicit active-root PCBKit check: 0 errors and four warnings, all intentional board-only mounting-hole footprints H1–H4. KiCad DRC: 0 unconnected pads and no reported copper-clearance violations; 22 custom-library configuration warnings. ERC: no errors and 23 custom-library configuration warnings. SW21 is retained with pads 1+3 = RESET_N and pads 2+4 = GND for external momentary switch wiring. This current check supersedes older historical SW21 error counts below.
 
