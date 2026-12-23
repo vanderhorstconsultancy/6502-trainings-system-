@@ -42,3 +42,8 @@ Measure 5 V ripple, regulator/heatsink temperature, CPU/ACIA clocks, UART levels
 
 ## Price-display clarification — 23 December 2026, 10:16 SGT
 The element14 result labels the main displayed price as S$2.650 at quantity 1 and shows the GST-inclusive equivalent in parentheses as S$2.8885. At quantity 10 the corresponding figures are S$2.170 ex-GST and S$2.3653 incl-GST. Therefore eight at the single-unit tier total S$23.108 incl-GST before delivery; ten at the quantity-10 tier total S$23.653 incl-GST before delivery. This clarification supersedes the incorrectly labelled and calculated figures in the immediately preceding 10:16 sourcing bullet. Source: https://sg.element14.com/kingbright/sc56-11ewa/display-seven-segment-19-05mm/dp/1142441
+
+
+## Fresh source/enclosure reconciliation — 23 December 2026, 12:19 SGT
+
+See [REV_P_SOURCE_ENCLOSURE_RECONCILIATION_2026-12-23_1219_SGT.md](../documentation/REV_P_SOURCE_ENCLOSURE_RECONCILIATION_2026-12-23_1219_SGT.md) for the fresh PCBKit and GitHub comparison. The authoritative board remains 3 errors/4 warnings (SW21: two schematic joined-contact errors and one footprint-land error; H1–H4: four mechanical warnings). The separate enclosure project has different schematic and PCB hashes from the authoritative source. Its saved 28-check report and build manifest are PETG, not ASA; OCP is unavailable, so no current ASA rebuild has been verified. The older enclosure README's 36-check ASA statement must not be treated as verification of these current case-project files. Adapter remains unqualified; KAM keycaps remain provisional. The workbook and order/inventory records were not reconciled in this run. **Disposition remains HOLD — first-prototype candidate only; not approved for fabrication or production.**
