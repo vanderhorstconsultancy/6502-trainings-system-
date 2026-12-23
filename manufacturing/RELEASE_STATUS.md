@@ -1,6 +1,8 @@
-# Rev P release and order status — updated 21 December 2026, 21:19 SGT
+# Rev P release and order status — refreshed 23 December 2026, 21:15 SGT
 
-**Current disposition: HOLD — first-prototype candidate only; not production-approved.** Latest native PCBKit check: 2 schematic semantic errors and 1 PCB footprint-land error on SW21; 4 mechanical-hole warnings H1–H4; 11 stacked-track warnings. Fresh local-only factory package is blocked on SW21 and H1–H4. Do not submit.
+**Current disposition: HOLD — first-prototype engineering candidate only; not approved for fabrication or production.** Latest explicit active-root PCBKit check: 0 errors and four warnings, all intentional board-only mounting-hole footprints H1–H4. KiCad DRC: 0 unconnected pads and no reported copper-clearance violations; 22 custom-library configuration warnings. ERC: no errors and 23 custom-library configuration warnings. SW21 is retained with pads 1+3 = RESET_N and pads 2+4 = GND for external momentary switch wiring. This current check supersedes older historical SW21 error counts below.
+
+The active PCBKit root is still not synchronized to the GitHub KiCad source archive. Enclosure source remains stale relative to the active PCB and cannot be freshly rebuilt in the current case-project environment because OCP and CadQuery are unavailable. The previous placement review still has 74 of 116 entries flagged. Adapter remains unqualified; custom keycap proof and fit remain pending. See [21:15 scheduled audit](../documentation/REV_P_SCHEDULED_REFRESH_2026-12-23_2115_SGT.md).
 
 No orders, payments, quote uploads, fabrication submissions or paid print jobs have been made.
 
