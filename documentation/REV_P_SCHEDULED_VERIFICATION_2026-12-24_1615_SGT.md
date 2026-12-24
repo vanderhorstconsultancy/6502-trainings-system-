@@ -49,3 +49,8 @@ Enclosure project status still records PCB hash `dff3cb57e2b802e8406860777159d95
 - Next gates: classify H1–H4 explicitly for the factory package; visually inspect all 74 untransformed placements; resolve 38 grouped BOM rows without LCSC codes and zero-stock R3/DS1–DS8; reconcile workbook and inventory from the controlled electrical BOM; rebase enclosure; qualify adapter and keycap proof/fit; complete first-article tests.
 
 No orders, payments, quote uploads or manufacturing submissions. **HOLD — first-prototype engineering candidate only; not production-approved.**
+
+
+## Supplier price correction — 24 December 2026, 16:15 SGT
+
+A fresh, current Element14 Singapore category page was opened and its exact `SC56-11EWA` row located. It displays S$2.570 before GST (S$2.8013 including GST) at 1+ and S$2.050 before GST (S$2.2345 including GST) at 10+. This current page supersedes the older direct product-page price snapshot in this report (S$2.650 / S$2.170). Planning totals for eight at the 1+ tier are S$22.4104 including GST before delivery; ten at the 10+ tier are S$22.345 including GST before delivery. The category page did not expose a fresh numeric stock count for this exact row; the earlier 430-stock observation came from a stale direct-page snapshot and should not be treated as live confirmed stock. [Current Element14 Kingbright listing](https://sg.element14.com/c/optoelectronics-displays/displays/led-displays?brand=kingbright).
