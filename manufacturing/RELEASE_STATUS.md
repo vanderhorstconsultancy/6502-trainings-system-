@@ -226,3 +226,10 @@ See [16:15 fresh factory export reconciliation](../documentation/REV_P_SCHEDULED
 ## Supplier price correction — 24 December 2026, 16:15 SGT
 
 Current Element14 Singapore Kingbright category listing identifies SC56-11EWA at S$2.570 before GST (S$2.8013 incl GST) for 1+ and S$2.050 (S$2.2345 incl GST) for 10+. Planning totals: 8 = S$22.4104 incl GST before delivery; 10 = S$22.345 incl GST before delivery. This supersedes older direct-page price observations (S$2.650 / S$2.170). The category listing did not show a fresh stock count for the exact part; the older 430-stock observation is not treated as current confirmation. Source: https://sg.element14.com/c/optoelectronics-displays/displays/led-displays?brand=kingbright.
+
+## Fresh verification correction — 24 December 2026, 19:15 SGT
+The active PCBKit root was rechecked: native checker exit 0, 0 errors, 4 intentional board-only H1–H4 warnings. The 69 unmatched schematic-reference messages are library/sourcing coverage notices, not electrical errors.
+
+**Y2 is explicitly user-owned**, not an unfilled procurement line. The active schematic calls it a “1.000 MHz TTL CPU oscillator (user-owned)” and documents it as the direct 5 V CPU PHI0 source. Keep it outside purchase totals unless a replacement is requested. Its actual physical marking/output compatibility should be verified before fitting; no MPN can be inferred. This supersedes the 18:19 report's suggestion that Y2 needs to be identified to complete sourcing. There are 24 distinct MPN sourcing groups plus this intentionally unnumbered user-owned oscillator in the 25-group audit.
+
+A fresh 24 Dec adapter search again found only 5.5 × 2.1 mm 8 V candidates (Jex out of stock; AMPUL listing), not the required 5.5 × 2.00 mm plug. No compliant adapter qualified. Keycap proof/fit, 74 placement visual checks, factory-code/stock reconciliation and enclosure rebase remain open. See [19:15 verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-24_1915_SGT.md).
