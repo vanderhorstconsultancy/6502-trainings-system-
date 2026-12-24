@@ -1,0 +1,5 @@
+Reference,Feature,Board position X mm,Board position Y mm,Footprint,Value,Drill diameter mm,Pad type,Electrical BOM treatment,Assembly requirement
+H1,Mechanical mounting hole,6.0,194.0,MountingHole_3.2mm_M3,M3 mounting hole 3.2mm NPTH,3.2,NPTH,Exclude from electrical BOM,No plated component; mechanical clearance feature
+H2,Mechanical mounting hole,229.0,194.0,MountingHole_3.2mm_M3,M3 mounting hole 3.2mm NPTH,3.2,NPTH,Exclude from electrical BOM,No plated component; mechanical clearance feature
+H3,Mechanical mounting hole,6.0,6.0,MountingHole_3.2mm_M3,M3 mounting hole 3.2mm NPTH,3.2,NPTH,Exclude from electrical BOM,No plated component; mechanical clearance feature
+H4,Mechanical mounting hole,229.0,6.0,MountingHole_3.2mm_M3,M3 mounting hole 3.2mm NPTH,3.2,NPTH,Exclude from electrical BOM,No plated component; mechanical clearance feature
