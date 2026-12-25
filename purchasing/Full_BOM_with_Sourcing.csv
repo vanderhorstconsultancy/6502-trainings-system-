@@ -56,7 +56,7 @@ DK19,1,1N4148 key isolation,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,1N4148,on
 DK20,1,1N4148 key isolation,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,1N4148,onsemi,LCSC / JLCPCB,C258182,,PLAN TO BUY / VERIFY,
 F1,1,"Littelfuse RXEF110 72V PTC, 1.1A hold / 2.2A trip, radial THT",parts:FUSE-TH_L12.8-W3.0-P5.80-D1.2-S2.20,RXEF110,Littelfuse,DigiKey Singapore,RXEF110-ND,https://www.digikey.sg/en/products/detail/littelfuse-inc/RXEF110/1045810,PLAN TO BUY / VERIFY,
 F2,1,"Littelfuse RXEF090 72V PTC, 900mA hold / 1.8A trip, radial THT",parts:FUSE-TH_L11.0-W3.0-P5.1-D0.5,RXEF090,Littelfuse,DigiKey Singapore,RXEF090HF-ND,https://www.digikey.sg/en/products/detail/littelfuse-inc/RXEF090/5015920,PLAN TO BUY / VERIFY,
-J1,1,"CUI PJ-102A 5.5mm OD / 2.0mm ID DC jack, 2.5A, 24V; pin 3 switched contact unused",parts:BarrelJack_Pin2mm_PJ-102A,PJ-102A,CUI Devices / Same Sky,LCSC / JLCPCB,C20518877,,PLAN TO BUY / VERIFY,
+J1,1,"Same Sky PJ-202AH 5.5mm OD / 2.1mm plug-compatible DC jack, 5A, 24V; pin 3 switched contact unused",parts:BarrelJack_Pin2mm_PJ-202AH,PJ-202AH,Same Sky (formerly CUI Devices),LCSC / JLCPCB,C7435395,,PLAN TO BUY / VERIFY,
 JP1,1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,PZ254V-11-03P,XFCN,LCSC / JLCPCB,C2937625,,PLAN TO BUY / VERIFY,
 J3,1,TTL UART GND TX RX — no VCC,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,PZ254V-11-03P,XFCN,LCSC / JLCPCB,C2937625,,PLAN TO BUY / VERIFY,
 J4,1,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PZ254V-11-02P,XFCN,LCSC / JLCPCB,C492401,,PLAN TO BUY / VERIFY,
