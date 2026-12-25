@@ -265,3 +265,10 @@ The purchasing workbook and inventory checklist are present in the GitHub releas
 - GitHub KiCad source archive and PCBKit active source are still not synchronized; no PCB binary archive, Gerber, placement or enclosure output was promoted. The 74/116 placement review, H1–H4 factory BOM treatment, U5 physical socket fit, keycap artwork/clearance, enclosure rebase and purchasing workbook reconciliation remain open. No orders, payments, quote uploads or manufacturing submissions.
 
 **Disposition remains HOLD — first-prototype engineering candidate only; not approved for fabrication or production.**
+
+
+## 25 December 2026, 17:20 SGT — adapter and keycap refresh
+
+- AMPUL AM4262 is a new candidate for the revised PJ-202AH: the current listing shows €5.86, in-stock status for the selected delivery region, 8 V DC / 1 A, 5.5 × 2.1 mm and centre-positive inner contact. However, the public details do not specify output tolerance/ripple or explicitly substantiate regulated performance; delivery to Singapore and landed shipping cost are not verified. Keep it HOLD; do not order until output performance and destination shipping are confirmed. Source: https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm.
+- Yuzu's current custom-keycap page (checked 25 Dec) prices fewer than 45u at US$1.10/u; 20 × 1U = US$22 before shipping. KAM profile is supported; custom colours and per-key legends are configurable. Production takes up to 9 working days and photo approval occurs before shipment. Shipping page says US$15 to most destinations and 4–18 days after dispatch; Singapore is usually under a week after dispatch, but exact Singapore shipping and possible import charges are checkout-dependent. Keep the exact legend proof and final profile/colour/clearance approval open. Sources: https://yuzukeycaps.com/custom-keycaps and https://yuzukeycaps.com/guides/orders/shipping.
+- No keycap purchase or adapter purchase has been made. **HOLD** remains in force.
