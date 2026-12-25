@@ -34,7 +34,7 @@ Use [`../manufacturing/ASSEMBLY_SOCKET_BOM.csv`](../manufacturing/ASSEMBLY_SOCKE
 
 
 ## Sourcing qualification refresh — 18 Dec 2026
-The E-TEC LOP-624-S083-95 manufacturer catalogue confirms 24 contacts, 15.24 mm row spacing, 2.54 mm pitch, terminal style 083 and recommended 0.8 mm PCB drill (0.75 mm solder tail). This is a dimensional match for U5, but RS Singapore marks RS 615-4967 unavailable; keep U5 on HOLD until Singapore supply, lead time and landed price are confirmed. Yuzu currently advertises US$1.10/u below 45u: US$22 for 20 custom 1U caps plus US$15 standard shipping to most destinations. MX-cross/profile, exact 20-key legend proof and final Singapore checkout still require approval. A newly found 8 V / 1 A centre-positive adapter has a 5.5 × 2.1 mm plug and is rejected; PJ-102A requires 5.5 × 2.0 mm. Full dated evidence: `PRICE_CHECK_2026-12-18.md`.
+The E-TEC LOP-624-S083-95 manufacturer catalogue confirms 24 contacts, 15.24 mm row spacing, 2.54 mm pitch, terminal style 083 and recommended 0.8 mm PCB drill (0.75 mm solder tail). This is a dimensional match for U5, but RS Singapore marks RS 615-4967 unavailable; keep U5 on HOLD until Singapore supply, lead time and landed price are confirmed. Yuzu currently advertises US$1.10/u below 45u: US$22 for 20 custom 1U caps plus US$15 standard shipping to most destinations. MX-cross/profile, exact 20-key legend proof and final Singapore checkout still require approval. Historical 18 Dec note: the then-selected PJ-102A rejected 5.5 × 2.1 mm plugs. This was superseded on 25 Dec by the PJ-202AH selection for standard 5.5 × 2.1 mm plugs; the complete adapter still remains unqualified. Full dated evidence: `PRICE_CHECK_2026-12-18.md`.
 
 
 ## J1 connector and footprint qualification — 25 Dec 2026
