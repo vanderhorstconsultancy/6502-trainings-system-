@@ -21,7 +21,7 @@ LCSC / JLCPCB,C6671987,SC56-11EWA,1,Kingbright SC56-11EWA 0.56in red single digi
 LCSC / JLCPCB,C6671987,SC56-11EWA,1,Kingbright SC56-11EWA 0.56in red single digit 6 (common cathode),DS6,parts:SC56-11EWA_THT,Kingbright,
 LCSC / JLCPCB,C6671987,SC56-11EWA,1,Kingbright SC56-11EWA 0.56in red single digit 7 (common cathode),DS7,parts:SC56-11EWA_THT,Kingbright,
 LCSC / JLCPCB,C6671987,SC56-11EWA,1,Kingbright SC56-11EWA 0.56in red single digit 8 (common cathode),DS8,parts:SC56-11EWA_THT,Kingbright,
-LCSC / JLCPCB,C20518877,PJ-102A,1,"CUI PJ-102A 5.5mm OD / 2.0mm ID DC jack, 2.5A, 24V; pin 3 switched contact unused",J1,parts:BarrelJack_Pin2mm_PJ-102A,CUI Devices / Same Sky,
+LCSC / JLCPCB,C7435395,PJ-202AH,1,"Same Sky PJ-202AH 5.5mm OD / 2.1mm plug-compatible DC jack, 5A, 24V; pin 3 switched contact unused",J1,parts:BarrelJack_Pin2mm_PJ-202AH,Same Sky (formerly CUI Devices),
 LCSC / JLCPCB,C2937625,PZ254V-11-03P,1,TTL UART GND TX RX — no VCC,J3,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,XFCN,
 LCSC / JLCPCB,C492401,PZ254V-11-02P,1,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",J4,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,XFCN,
 LCSC / JLCPCB,C2937625,PZ254V-11-03P,1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,JP1,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,XFCN,
