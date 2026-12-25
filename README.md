@@ -2,6 +2,19 @@
 
 Versioned engineering backup for the integrated 6502 trainer. This repository contains the current firmware source and ROM, procurement CSVs, status/audit notes, plus manufacturing, KiCad and enclosure files in compressed multipart form.
 
+
+## Latest verification — 25 December 2026, 23:11 SGT
+
+**FABRICATION HOLD — do not order from the existing archived manufacturing or enclosure outputs.** The active PCBKit Single Board Rev P source is PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1` and schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`. Fresh PCBKit check: 0 errors and 4 warnings, all intentional H1–H4 mounting-hole footprints. KiCad 10.0.9 DRC: 22 local footprint-library configuration warnings, 0 unconnected pads, 0 footprint errors; ERC: 23 local footprint-library configuration warnings, 0 errors. These local library warnings are not a target-workstation clean sign-off.
+
+The current J1 is Same Sky PJ-202AH / JLCPCB C7435395. Pin orientation is correct, but the local oval drill/land geometry is not yet qualified against the manufacturer's recommended plated slots. The [manufacturer datasheet](https://www.sameskydevices.com/product/resource/pj-202ah.pdf) and [JLCPCB part listing](https://jlcpcb.com/partdetail/CUI-PJ202AH/C7435395) are references, not proof of PCB mechanical fit. Adapter regulation/ripple and Singapore delivery remain unverified; Yuzu's 20-key custom set remains US$22 before shipping with legend proof and clearance pending.
+
+The separate enclosure project remains stale PETG: its board hash is `dff3cb57...`, another snapshot is `4eaaace2...`, and neither matches the active PCB. Its 28/28 CAD checks apply only to that stale board; the thermal model estimates 91.8 °C at the U10 board hotspot against an 85 °C model reference. Do not print its existing STL/3MF/STEP files. The 8 Dec compressed KiCad archive is also stale relative to the 25 Dec active source and must be regenerated before manufacturing use.
+
+Existing factory records contain 112 BOM references / 81 groups and 116 placement rows when THT is included. The JLC parts-library snapshot lists R3 and DS1–DS8 at zero stock, while exact-MPN distributor leads are documented separately; many through-hole parts need hand assembly and all placement rows need preview review. Workbook copies in `purchasing/`, `release/01_manufacturing/` and `release/04_order_pack/` share one Git blob; `release/05_purchasing/` differs. Their sheet contents/version relationship is not yet reconciled. See [the dated audit](documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-25_2311_SGT.md).
+
+No hardware design, BOM quantity, workbook, Gerber, order or enclosure geometry was changed in this verification. No order, payment, factory upload or paid print job was submitted.
+
 ## Current design baseline
 - Single integrated 240 × 200 mm, two-layer through-hole PCB.
 - Owner-supplied 1.000 MHz oscillator drives the 6502 clock directly; no divide-by-two stage.
