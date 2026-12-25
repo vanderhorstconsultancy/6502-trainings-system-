@@ -1,3 +1,9 @@
+# Rev P purchasing files — current reconciliation status 25 December 2026
+
+**Do not treat these CSVs or workbooks as an approved purchase order.** Prices and stock are snapshots; exact adapter, J1 mechanical fit, keycap artwork/clearance, manual THT assembly and first-article testing remain open. No purchases or supplier submissions have been made.
+
+Workbook copies: `purchasing/6502_RevP_Order_and_Inventory.xlsx`, `release/01_manufacturing/6502_RevP_Order_and_Inventory.xlsx` and `release/04_order_pack/6502_RevP_Order_and_Inventory.xlsx` have the same Git blob SHA `ac51710957771ad2c7ca1d36761f1723759b03bb`. `release/05_purchasing/6502_RevP_Order_and_Inventory.xlsx` differs (blob SHA `8882f71c2661d65585a533c9dae72e02d5d97286`). Sheet contents have not been reconciled; do not assume the differing copy is current or overwrite any workbook until its sheets are compared. See [the 25 Dec audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-25_2311_SGT.md).
+
 # Rev P purchasing files — order pack refreshed 9 December 2026
 
 This folder contains the per-reference component BOM, supplier search/order lists, inventory checklist and accessory order list. The complete refreshed ordering package is documented in [ORDER_PACK_2026-12-09.md](ORDER_PACK_2026-12-09.md). Its ZIP includes the Excel workbook, fabrication package, current design source, reinforced 9 Dec enclosure, firmware and assembly checklist.
