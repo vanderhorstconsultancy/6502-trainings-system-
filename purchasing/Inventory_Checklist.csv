@@ -56,7 +56,7 @@ DK19,1N4148 key isolation,1,PLAN TO BUY / VERIFY,1N4148 — LCSC / JLCPCB C25818
 DK20,1N4148 key isolation,1,PLAN TO BUY / VERIFY,1N4148 — LCSC / JLCPCB C258182; verify live price/stock and package
 F1,"Littelfuse RXEF110 72V PTC, 1.1A hold / 2.2A trip, radial THT",1,PLAN TO BUY / VERIFY,RXEF110 — DigiKey Singapore RXEF110-ND; verify live price/stock and package
 F2,"Littelfuse RXEF090 72V PTC, 900mA hold / 1.8A trip, radial THT",1,PLAN TO BUY / VERIFY,RXEF090 — DigiKey Singapore RXEF090HF-ND; verify live price/stock and package
-J1,"Same Sky PJ-202AH 5.5mm OD / 2.1mm plug-compatible DC jack, 5A, 24V; pin 3 switched contact unused",1,PLAN TO BUY / VERIFY,PJ-202AH — LCSC / JLCPCB C7435395; verify live price/stock and terminal/drill fit
+J1,"Same Sky PJ-202AH 5.5mm OD / 2.1mm mating-standard DC jack, 5A, 24V; pin 3 switched contact unused",1,PLAN TO BUY / VERIFY,PJ-202AH — DigiKey Singapore CP-202AH-ND; SGD 1.18 at qty 1 / SGD 1.001 at qty 10; verify live price/stock and exact land pattern, orientation and enclosure fit
 JP1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,1,PLAN TO BUY / VERIFY,PZ254V-11-03P — LCSC / JLCPCB C2937625; verify live price/stock and package
 J3,TTL UART GND TX RX — no VCC,1,PLAN TO BUY / VERIFY,PZ254V-11-03P — LCSC / JLCPCB C2937625; verify live price/stock and package
 J4,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",1,PLAN TO BUY / VERIFY,PZ254V-11-02P — LCSC / JLCPCB C492401; verify live price/stock and package
