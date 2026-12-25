@@ -1,3 +1,7 @@
+# Rev P KiCad source archive — STALE as of 25 December 2026
+
+**DO NOT USE THIS ARCHIVE FOR FABRICATION.** The compressed source below was last refreshed 8 December 2026. The active PCBKit Single Board Rev P board and schematic were rechecked on 25 December and have hashes PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1` and schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`. This archive has not been regenerated from those files. Do not reassemble or order the archived board until a new source archive is created and its hashes verified.
+
 # Rev P KiCad source archive — refreshed 8 December 2026
 
 The editable KiCad sources were regenerated from live PCBKit project `pvooy7m2oxmlqdp6v` and are stored as 18,000-byte XZ multipart files in this folder. From the repository root, run `hardware/kicad/source/reassemble_sources.sh` to reconstruct `board.kicad_pcb`, `board.kicad_sch` and `DESIGN.md`.
