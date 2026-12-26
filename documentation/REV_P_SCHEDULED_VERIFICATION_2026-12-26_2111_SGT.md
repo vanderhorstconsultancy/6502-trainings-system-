@@ -59,3 +59,8 @@ GitHub `main` remains behind the live PCBKit source for the KiCad archive/manufa
 7. Complete first-article current, 5 V ripple, regulator/heatsink temperature, 1 MHz CPU clock, 460.8 kHz ACIA clock, UART levels, keypad, display and EEPROM timing/readback tests.
 
 No electrical source, BOM quantity or purchasing commitment was changed in this run.
+
+
+## J1 library-reference comparison (additional check, 26 December 2026)
+
+A further read-only comparison of `pcbkit parts show pj_202ah --footprint` found a curated PCBKit reference footprint for the same PJ-202AH / LCSC C7435395. Its pad centres, after a 270° rotation and translation to the live J1 origin, match the active board's three terminal centres and numbering. Its reference drills are elongated: pad 1 = 3.5 × 1.0 mm, pad 2 = 3.0 × 1.0 mm, pad 3 = 1.0 × 3.0 mm. The live local footprint instead uses 1.6 × 1.0 mm, 1.6 × 1.0 mm and 1.0 × 1.6 mm drills respectively. The curated reference therefore provides a concrete candidate geometry and confirms the pin-centre pattern, but it is not a retrieved manufacturer-native CAD file (its part card cites a 2019 CUI datasheet source). No footprint was substituted and no board file was changed. Confirm the larger plated slots against the current Same Sky drawing/native CAD or a physical sample before adopting them.
