@@ -247,3 +247,12 @@
 - No exact compliant adapter SKU verified: regulated 8 V DC, >=1 A, centre-positive, 5.5 mm OD / 2.0 mm ID plug for CUI PJ-102A. Do not assume 5.5 x 2.1 mm fits. 7 Dec prices remain historical snapshots; full live price refresh not completed.
 - Prototype risks: U10 model 93.2 C board-under-part at 50 C ambient, 1.13 W modelled; physical regulator/heatsink temperature test mandatory. U6 +5 V PDN model 3.2 ohm vs 1.64 ohm target; measure loaded 5 V/ripple at U6. CPU/ACIA clocks, UART, keypad, MAX7219, EEPROM timing and full-image readback tests remain.
 - Disposition: **first-prototype bare-board candidate only**, not production approval. Inspect factory Gerber/placement preview and resolve adapter/keycap selection before checkout. No design edits, purchases, payments or irreversible actions.
+
+
+## 27 Dec 2026 05:20 SGT — latest PCBKit verification
+
+Active electrical PCBKit project `pvooy7m2oxmlqdp6v`: PCB SHA-256 `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; schematic SHA-256 `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; DESIGN.md SHA-256 `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`. KiCad CLI DRC has 22 custom-library resolution issues and zero footprint errors; ERC has 23 footprint-link warnings. These are not a clean configured-library sign-off.
+
+The separate enclosure PCBKit project was synchronised to the active board. A tested nanocct-compatible export path produced 12 outputs and a manifest bound to the active PCB hash. All 28 geometry checks passed; no physical print or thermal test was performed. Generator material is PETG; the GitHub ASA archive remains separate and stale. The modelled U10 hotspot of 91.8 °C at 50 °C ambient remains a first-article thermal risk.
+
+J1 remains HOLD: PJ-202AH terminal centres match the manufacturer layout, but the current oval drill slots do not match the recommended 1.00 × 3.50 / 1.00 × 3.00 mm slots. Adapter AM4262 and Yuzu KAM keycaps are candidates only. Purchasing workbook tabs were reconciled to current CSVs. The GitHub multipart KiCad source archive is still stale. **No fabrication release.**

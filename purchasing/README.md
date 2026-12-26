@@ -49,3 +49,8 @@ J1 is now listed as Same Sky PJ-202AH (LCSC/JLCPCB C7435395), the right-angle, t
 
 ## Accessory sourcing refresh — 25 Dec 2026
 Yuzu's current custom-keycap page lists US$1.10 per 1U below 45u, so 20 custom 1U caps cost US$22 before shipping; KAM is an available profile and custom legends/colours are supported. Its shipping page says US$15 to most destinations, but exact Singapore shipping and any import charges are checkout-dependent. Yuzu makes custom sets to order, with photo approval before shipment and up to 9 working days' production. Keep the exact 20 legends and final profile/colour proof pending. Sources: https://yuzukeycaps.com/custom-keycaps and https://yuzukeycaps.com/guides/orders/shipping.
+
+
+## 27 Dec 2026 05:20 SGT — workbook reconciliation
+
+The canonical workbook `6502_RevP_Order_and_Inventory.xlsx` now has its Other Suppliers and Supplier Order List tabs synchronised to the current purchasing CSVs; the Read Me tab records the current J1/adapter, KAM keycap and enclosure status. Matching copies in `release/01_manufacturing` and `release/04_order_pack` were updated to identical bytes. The older `release/05_purchasing` workbook remains a historical snapshot. The 112-row BOM, 127-row inventory checklist and 54-row supplier order list were not changed.
