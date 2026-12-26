@@ -314,3 +314,16 @@ The earlier note that the enclosure could not be regenerated because OCP was mis
 The canonical workbook and its matching `release/01_manufacturing` and `release/04_order_pack` copies were reconciled to the current purchasing CSVs. The workbook's J1 supplier-order row now uses PJ-202AH rather than stale PJ-102A. The adapter candidate is AMPUL AM4262 (8 V / 1 A / centre-positive / 5.5 × 2.1 mm, €5.86 ex VAT, listed in stock); regulation, ripple, safety evidence and Singapore landed cost remain unverified. Yuzu KAM custom caps are a quote lead only; 20 × 1U is US$22 plus typical US$15 shipping, with artwork/clearance still pending.
 
 The active J1 pad centres match the manufacturer layout, but its current drill slots do not match the recommended 1.00 × 3.50 / 1.00 × 3.00 mm slots. KiCad CLI still reports 22 DRC library-resolution violations and 23 ERC footprint-link warnings because the custom parts library is not enabled in the CLI configuration. The GitHub KiCad source archive remains stale (last refresh 8 Dec 2026). **Disposition remains FABRICATION HOLD; no orders, payments, factory submissions or printing.**
+
+
+## Fresh scheduled verification — 27 December 2026, 06:16 SGT
+
+The latest run reopened the active PCBKit electrical project and enclosure project. Active PCB/schematic/DESIGN hashes remain `b3192b4f…`, `bf033066…`, and `b677a733…` respectively; no electrical source was changed. PCBKit native check exited 0 with 0 semantic errors and 0 native warnings, but still lists 68 `not_in_the_set` component/MPN coverage notices, including Y2 without an MPN. This is not a substitute for configured-library KiCad DRC/ERC sign-off; the previously recorded 22 DRC library-resolution issues and 23 ERC footprint-link warnings remain a workstation-configuration caveat.
+
+**Enclosure correction to prior stale-status wording:** the separate PCBKit enclosure project now contains `enclosure/out_active_20261227`; its manifest board hash matches the active PCB SHA-256 exactly. Its report has `ok: true`, 28 findings and zero failed findings. PETG base/top STEP, GLB, STL and 3MF outputs are present. CAD geometry checks passed, but physical print/fit, actual heatsink and insert fit, and thermal validation remain outstanding. The older ASA archive is not the same release. Prior U10 thermal model hotspot of 91.8 °C at 50 °C ambient remains a test risk.
+
+J1 remains on hold: terminal centre arrangement is consistent with the manufacturer drawing, but active oval drills do not match the recommended elongated plated slots. Do not fabricate until official CAD overlay or physical sample qualification. AM4262 remains nominally compatible at 8 V/1 A, centre-positive, 5.5 × 2.1 mm and is listed at €5.86 excl. VAT; regulation/ripple, safety documentation and Singapore landed cost are unverified. Yuzu custom 20-key legend proof/fit remains pending; surfaced local standard keycap sets are not equivalent to the required custom legends.
+
+The GitHub KiCad source archive remains stale and was not refreshed in this run. Full details: [06:16 audit](../hardware/kicad/audits/2026-12-27_0616_SGT.md).
+
+**Disposition remains FABRICATION HOLD.** No purchases, payments, factory submissions, printing or electrical source changes were made.
