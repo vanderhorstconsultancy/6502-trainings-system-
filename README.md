@@ -1,3 +1,17 @@
+## Latest verification — 26 December 2026, 12:12 SGT
+
+**FABRICATION HOLD — do not order or print from the current J1 footprint or stale enclosure files.** Reopened the authoritative PCBKit Single Board Rev P source. Current SHA-256: PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; DESIGN `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`. Native PCBKit check: 0 errors; 4 H1–H4 mounting-hole warnings; parts-set MPN coverage remains incomplete.
+
+**J1 mechanical mismatch now directly inspected:** the active PJ-202AH footprint uses oval drills 1.6 × 1.0 mm (pads 1 and 2) and 1.0 × 1.6 mm (pad 3). The manufacturer’s 24 Jul 2025 recommended PCB layout shows elongated plated slots. Pad centre arrangement appears consistent after board rotation, but the drill/slot geometry does not. Manufacturer-native CAD was not retrieved/overlaid. Do not fabricate this J1 footprint or guess revised drill sizes; obtain official CAD or verify against a physical sample. [Manufacturer datasheet](https://www.sameskydevices.com/product/resource/pj-202ah.pdf).
+
+**Fresh Singapore source lead:** DigiKey lists exact Same Sky PJ-202AH at 33,040 stock, S$1.18 ex-GST / S$1.2862 incl. displayed GST at quantity 1, with 17-week standard manufacturer lead time. This is sourcing evidence, not a delivery guarantee. [DigiKey Singapore listing](https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450).
+
+**Adapter/keycaps:** AMPUL AM4262 remains a plug/polarity-compatible 8 V / 1 A candidate at €5.86 ex-VAT, but regulation/ripple and Singapore landed cost are unqualified. [AMPUL listing](https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm). Yuzu 20-key custom 1u set indicates US$22 plus generally US$15 shipping; KAM is only a profile candidate pending artwork proof and installed clearance. [Yuzu custom pricing](https://yuzukeycaps.com/custom-keycaps) · [shipping](https://yuzukeycaps.com/guides/orders/shipping).
+
+Full measurements, sources and release limits: [J1 mechanical and sourcing audit](documentation/REV_P_J1_MECHANICAL_SOURCING_AUDIT_2026-12-26_1212_SGT.md).
+
+No PCB, schematic, footprint, BOM quantity, workbook, Gerber or enclosure geometry changed. The existing enclosure remains stale; factory placement, workbook reconciliation, thermal/PDN and first-article tests remain open. No order, payment, factory upload or paid print was made.
+
 # 6502 Hexadecimal Trainer — Rev P engineering backup
 
 Versioned engineering backup for the integrated 6502 trainer. This repository contains the current firmware source and ROM, procurement CSVs, status/audit notes, plus manufacturing, KiCad and enclosure files in compressed multipart form.
