@@ -1,3 +1,17 @@
+## Latest verification — 27 December 2026, 06:16 SGT
+
+**FABRICATION HOLD.** Reopened active PCBKit electrical and enclosure projects. PCB/schematic/DESIGN hashes remain `b3192b4f…`, `bf033066…`, `b677a733…`; PCBKit native check exited 0 with 0 semantic errors and 0 native warnings, but 68 parts-set MPN coverage notices remain, including Y2 without an MPN. This is not a clean configured-library KiCad DRC/ERC sign-off.
+
+The enclosure status has advanced: `enclosure/out_active_20261227` in PCBKit has a manifest matching the active PCB hash and a report with 28/28 findings passing. PETG STEP/GLB/STL and 3MF outputs exist. Physical fit, print tolerances, heatsink/insert fit and thermal tests remain unverified; prior U10 model hotspot was 91.8 °C at 50 °C ambient. The older ASA archive is a separate unqualified output.
+
+J1 plated-slot geometry remains the fabrication blocker: terminal centres match the manufacturer layout but the current oval drills do not match its elongated slots. Keep the footprint unchanged pending manufacturer CAD overlay or physical sample. AM4262 remains a nominal 8 V/1 A centre-positive 5.5 × 2.1 mm candidate at €5.86 excl. VAT; regulation/ripple, safety evidence and Singapore landed cost are not qualified. Yuzu custom 20-key legend proof and fit remain pending; standard local keycap sets are not equivalent.
+
+The GitHub KiCad source archive remains stale and was not refreshed. Full evidence: [06:16 engineering audit](hardware/kicad/audits/2026-12-27_0616_SGT.md) and [release status](manufacturing/RELEASE_STATUS.md).
+
+No orders, payments, factory submissions or printing were made.
+
+---
+
 ## Latest verification — 26 December 2026, 12:12 SGT
 
 **FABRICATION HOLD — do not order or print from the current J1 footprint or stale enclosure files.** Reopened the authoritative PCBKit Single Board Rev P source. Current SHA-256: PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; DESIGN `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`. Native PCBKit check: 0 errors; 4 H1–H4 mounting-hole warnings; parts-set MPN coverage remains incomplete.
