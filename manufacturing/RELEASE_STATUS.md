@@ -373,3 +373,16 @@ J1 remains on hold: terminal centre arrangement is consistent with the manufactu
 The GitHub KiCad source archive remains stale and was not refreshed in this run. Full details: [06:16 audit](../hardware/kicad/audits/2026-12-27_0616_SGT.md).
 
 **Disposition remains FABRICATION HOLD.** No purchases, payments, factory submissions, printing or electrical source changes were made.
+
+
+## Fresh verification — 27 December 2026, 12:10 SGT
+
+See [12:10 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1210_SGT.md).
+
+- Active PCBKit root hashes unchanged: PCB `b3192b4f…`, schematic `bf033066…`, DESIGN.md `b677a733…`.
+- Fresh PCBKit native check now reports **one design error, zero warnings**: J1 PJ-202AH's current drills do not accommodate the manufacturer's 3.50 × 1.00 mm and 3.00 × 1.00 mm leads.
+- The PCBKit parts-set footprint has the elongated holes, but a temporary replacement preserving existing pad centres/nets produces 17 KiCad DRC errors (including GND/VIN_RAW shorting and copper/hole clearances). It was not promoted. A new J1 land-pattern solution is required.
+- Y2 is user-owned, a 1.000 MHz TTL oscillator; verify its physical marking/output before fitting. It is not a purchase line.
+- Current Yuzu custom pricing is US$1.10/u below 45u, so 20 × 1U has a US$22 base estimate before shipping; exact KAM proof/checkout and installed clearance remain pending. AMPUL AM4262 remains €5.86 excl. VAT, 8 V/1 A centre-positive 5.5 × 2.1 mm; output tolerance/ripple, safety evidence and Singapore landed cost are not established.
+- Saved PETG enclosure outputs remain present and match the active PCB manifest, but physical fit/thermal tests and PETG-versus-ASA decision remain open. Workbook exists but was not edited or reconciled this run.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No design source or purchasing quantities changed; no purchases, payments, supplier contact, factory submission or printing.
