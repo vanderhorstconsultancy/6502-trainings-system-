@@ -404,3 +404,14 @@ See [12:10 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFI
 ## Fresh factory preflight — 27 December 2026, 14:14 SGT
 
 See [through-hole-inclusive factory preflight report](../documentation/REV_P_FACTORY_PREFLIGHT_2026-12-27_1414_SGT.md). A local, non-uploading `pcbkit factory board.kicad_pcb --through-hole` run generated Gerbers, an 81-row/112-quantity BOM and 112 placement entries, but exits blocked: one J1 lead-hole error, 46 BOM groups without LCSC numbers, eight zero-stock part blockers (R3 and DS1–DS8), four mounting holes omitted from the BOM, and 69 placement coordinates not backed by factory footprint data and requiring preview review. The default no-through-hole package has an empty placement file, so it is not suitable for this THT-heavy board. No quote or upload was requested. Active PCB and schematic hashes remain unchanged. FABRICATION HOLD continues.
+
+
+## Fresh scheduled verification — 27 December 2026, 15:19 SGT
+
+See [15:19 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1519_SGT.md).
+
+- Active PCB/schematic/project hashes remain `b3192b4f…`, `bf033066…`, and `09baea27…`; no electrical source changed.
+- Fresh local `pcbkit factory board.kicad_pcb --through-hole --json` generated a 747,523-byte Gerber ZIP, an 81-group/112-quantity BOM and 112 placements (43 factory-footprint oriented, 69 pass-through needing preview review). Exit remains blocked by one J1 lead-hole mismatch; H1–H4 are intentionally absent from assembly BOM/placement.
+- The 46 no-LCSC-number groups include user-owned and manually sourced items; they must not be read as 46 unsourced purchase lines. The current procurement addendum already records exact external distributor routes for SC56-11EWA displays DS1–DS8 and Yageo R3, so the eight zero-stock factory flags (C6671987 and C1371014) are factory assembly availability issues, not a reason to substitute those parts. Reconfirm stock/checkout before procurement.
+- Separate enclosure project rechecked: PETG STEP/STL/GLB/3MF outputs and manifest/report remain present; report says 28 checks, no failures, active PCB hash matches. Generic 18 mm 1U keycap clearance is modelled, but final custom cap proof/fit and physical print/thermal testing remain open.
+- Adapter qualification, keycap artwork approval, Y2 physical identity/output, KiCad library configuration, stale KiCad archive and workbook/release-copy reconciliation remain open. **FABRICATION HOLD** continues. No purchase, payment, quote/upload, supplier contact, manufacturing submission or printing.
