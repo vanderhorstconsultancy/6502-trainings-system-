@@ -1,3 +1,16 @@
+## Fresh scheduled verification — 28 December 2026, 06:18 SGT
+
+See [06:18 electrical, procurement and workbook verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0618_SGT.md) and [procurement addendum](PROCUREMENT_ADDENDUM.csv).
+
+- Reopened active PCBKit root project and recomputed source hashes: PCB `b3192b4f…`, schematic `bf033066…`, DESIGN `b677a733…`; unchanged. Native PCBKit check: one PCB error, J1 plated-hole/lead-envelope mismatch; zero PCB warnings; schematic zero electrical findings; 68 parts-set coverage notices.
+- Independent KiCad CLI: DRC 22 custom `parts` library-not-enabled warnings, 0 unconnected pads and 0 footprint errors; ERC 23 corresponding footprint-library warnings, 0 errors. Local `parts.pretty` directory and project table entry exist, but KiCad's active configuration still does not enable the library. No clean configured-library sign-off.
+- Workbook inventory found four byte-identical 31,057-byte copies (SHA `e7a4d100…`) and four byte-identical 33,430-byte copies (SHA `e4e688f8…`), plus older 7 Dec and 9 Dec snapshots. The two groups differ; canonical workbook and cell-level reconciliation remain unresolved. No workbook was edited.
+- AMPUL AM4262 current listing reconfirmed at €5.86 excl. VAT/in stock with nominal 8 V / 1 A, centre-positive 5.5 × 2.1 mm; output quality, safety evidence and Singapore landed cost remain unqualified. Yuzu current custom page reconfirmed US$1.10/1U under 45U, making 20 keys US$22 before shipping/tax; homepage says no minimum, FAQ says 10-key minimum. Exact art/proof and physical fit remain pending.
+- Dated active-board enclosure output remains 28/28 CAD checks; physical fit/thermal tests remain open. Prior U10 hotspot 91.8 °C at 50 °C ambient remains above PETG's stated 70 °C softening limit.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, workbook, purchase or manufacturing output changed; no orders, payments, supplier contact, factory upload, submission or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 03:13 SGT
 
 See [03:13 source, factory and enclosure audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0313_SGT.md) and [current procurement addendum](PROCUREMENT_ADDENDUM.csv).
