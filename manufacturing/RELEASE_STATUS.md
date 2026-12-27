@@ -1,15 +1,15 @@
-## Fresh scheduled verification — 27 December 2026, 17:12 SGT
+## Fresh scheduled verification — 28 December 2026, 02:10 SGT
 
-See [17:12 engineering audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1712_SGT.md) and [procurement addendum](PROCUREMENT_ADDENDUM.csv).
+See [current procurement addendum](PROCUREMENT_ADDENDUM.csv).
 
-- Active PCBKit electrical project rechecked: PCB SHA-256 b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1; schematic SHA-256 bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8; DESIGN.md SHA-256 b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580. No electrical source changed.
-- Fresh PCBKit native check: one PCB design error, zero warnings; the sole error is J1 PJ-202AH plated-hole geometry. Schematic electrical check is zero errors/warnings. 68 parts-set coverage notices remain.
-- Manufacturer datasheet revision 1.05 (24 Jul 2025) confirms PJ-202AH 2.0 mm centre pin and 5.5 mm mating plug outside diameter. The recommended PCB layout remains the basis for redesign; native CAD was not obtained this run. Do not substitute a footprint without complete copper/slot/mask/DRC verification.
-- Important keycap price correction: current Yuzu homepage now advertises US$64 for a standard 65% custom set and themed mini kits from US$54; no current exact 20-key price is published. Prior US$22 / US$37 figures are withdrawn as current quotes. Obtain exact 20 × 1U custom quote and confirm KAM profile, MX cross stem, proof and Singapore delivery before purchase.
-- AMPUL AM4262 remains an unqualified nominal adapter candidate; no fresh price or electrical qualification was established this run. R3 and DS1-DS8 retain existing MPNs and manual distributor routes.
-- PETG enclosure manifest/report rechecked: 28 passed, zero failed; physical print/fit/thermal testing remains outstanding and PETG versus ASA is undecided.
-- Purchasing workbook exists (blob SHA deb84f7c74b09a8c5cf0ab2bf2c8d4861125a0f0) but was not decoded/edited or reconciled. KiCad archive refresh, 69 placement reviews, configured-library DRC/ERC, Y2 identity/output and complete BOM/order/inventory reconciliation remain open.
+- Reopened PCBKit active project `pvooy7m2oxmlqdp6v`; root hashes unchanged: PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`, schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`, DESIGN.md `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`.
+- Explicit PCBKit check of the active root files: 1 PCB error, 0 PCB warnings; the sole error is J1 PJ-202AH lead-hole mismatch on all three terminals. Schematic electrical check: 0 errors / 0 warnings. 68 parts-set coverage notices remain. KiCad CLI 10.0.9 DRC: 22 local `parts` library-configuration warnings; ERC: 23 corresponding footprint-library warnings, 0 electrical errors. These are not a configured-library sign-off.
+- J1 manufacturer datasheet (rev 1.05, 24 Jul 2025) confirms 2.0 mm actual centre pin and 5.5 × 2.1 mm mating plug. Current PCBKit local footprint has undersized drills (1.60 × 1.00 mm on pads 1/2 and 1.00 × 1.60 mm on pad 3). The set recommends a different PJ-202AH footprint; no substitution was made because surrounding copper, mask and full DRC must first be verified.
+- Yuzu custom pricing page currently gives US$1.10/1U below 45U, so 20 keys have a US$22 base-price calculation before shipping/tax/import. Current FAQ says custom orders start at 10 keys (20 is eligible); no exact Singapore checkout total is published in retrieved material. KAM and MX cross stem, artwork proof and installed clearance remain to be confirmed.
+- Adapter remains unqualified: AMPUL AM4262 is a nominal 8 V / 1 A centre-positive 5.5 × 2.1 mm candidate, but ripple/regulation and Singapore landed cost remain unverified. Keep current-limited 8.0 V bench supply for first bring-up.
+- Enclosure project status remains 28/28 CAD checks; physical fit and thermal qualification remain open, and PETG versus ASA is not decided. Purchasing workbook copies remain unreconciled; the canonical workbook was not edited. 69 factory placement previews, Y2 physical identity/output, stale KiCad archive and BOM/order/inventory reconciliation remain open.
 - Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD. No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
 
 ---
 ## Fresh scheduled verification — 27 December 2026, 13:17 SGT
