@@ -1,3 +1,16 @@
+## Fresh scheduled verification — 27 December 2026, 13:17 SGT
+
+See [13:17 engineering and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1317_SGT.md) and [current procurement addendum](PROCUREMENT_ADDENDUM.csv).
+
+- Active PCBKit electrical source remains unchanged: PCB SHA-256 `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; schematic SHA-256 `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`.
+- Fresh PCBKit check: 1 PCB error, 0 PCB warnings; the error is J1 lead-hole mismatch. Schematic: 0 electrical findings. 68 parts-set coverage notices remain. KiCad CLI 10.0.9 still reports 22 DRC library configuration warnings and 23 ERC footprint-link warnings, 0 unconnected pads, 0 footprint errors, 0 ERC errors. Temporary isolated config test did not resolve the project-local `parts` library warning.
+- J1 measured from active board: pad 1 VIN_RAW at (225,175), pad 2 GND at (219,175), pad 3 unconnected at (222,179.7), board rotation 180°. Manufacturer drawing confirms the 2.0 mm actual centre pin and recommended elongated slots; active drills are not qualified. PCBKit suggested footprint substitution was not adopted because a prior trial caused 17 DRC findings.
+- Current sourcing: DigiKey Singapore exact PJ-202AH listing S$1.18 ex-GST at qty 1; AMPUL AM4262 €5.86 excl. VAT, but ripple/regulation and Singapore landed cost unverified; Yuzu custom 20-key price is US$22 base (20 × US$1.10), plus US$15 shipping to most destinations, exact Singapore checkout still pending. See procurement addendum.
+- PETG enclosure CAD remains 28/28 with matching active-board manifest; no physical fit/thermal validation. PETG vs ASA unresolved. KiCad source archive remains stale. Workbook and all procurement records remain unreconciled. Y2 remains user-owned and its physical marking/output needs verification.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No design source, BOM quantity, workbook or manufacturing output changed. No purchases, payments, supplier contact, factory submission or printing.
+
+---
+
 ## Fresh verification — 27 December 2026, 11:18 SGT
 
 See [11:18 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1118_SGT.md).
