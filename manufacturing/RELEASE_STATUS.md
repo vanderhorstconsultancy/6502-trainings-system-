@@ -1,3 +1,19 @@
+## Fresh verification — 27 December 2026, 11:18 SGT
+
+See [11:18 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_1118_SGT.md).
+
+- GitHub `main` starting head for this run was `e4b5646bc008ae7e8f484beaaeb60c7ab8a2b6de`; audit and procurement addendum were updated and subsequently rechecked.
+- Active PCBKit source hashes remain PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`, schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`. No electrical source changed.
+- J1 Same Sky PJ-202AH datasheet confirms Ø2.0 mm jack centre pin and 5.5×2.1 mm mating-plug standard. Existing custom footprint drill geometry remains unqualified pending manufacturer CAD overlay or physical sample. JLCPCB exact-MPN listing surfaced US$1.3060 at qty 1 and stock snapshot 136; parts in its library are for PCBA only, not separately shipped.
+- KiCad CLI still reports 22 DRC library-configuration warnings and 23 ERC footprint-link warnings; 0 unconnected pads, 0 footprint errors and 0 ERC errors. A temporary configuration test did not clear them. No clean configured-library sign-off.
+- Yuzu current homepage/FAQ checked 27 Dec: advertises US$64 for a standard 65% custom set, not a verified price for this exact 20-key keypad. The prior US$22 estimate is now marked unconfirmed by current pricing. KAM, custom legends, MX cross-mount and photo approval remain feasible; exact quote, proof and installed clearance pending.
+- AMPUL AM4262 price was not freshly verified this run; prior €5.86 is a dated indicative observation only. Regulation/ripple, safety evidence and Singapore landed cost remain unqualified.
+- PETG enclosure outputs remain in PCBKit with prior 28/28 CAD checks and matching active-board manifest; no physical print/fit/thermal test was done. PETG versus ASA remains undecided.
+- KiCad source archive remains stale; workbook/BOM/order/inventory reconciliation remains open. Y2 exact MPN remains unrecorded.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchase, payment, supplier contact, factory submission or printing.
+
+---
+
 ## Fresh verification — 27 December 2026, 09:17 SGT
 
 See [scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_0917_SGT.md) and [adapter/keycap sourcing refresh](../purchasing/PRICE_CHECK_2026-12-27_0917_SGT.md).
