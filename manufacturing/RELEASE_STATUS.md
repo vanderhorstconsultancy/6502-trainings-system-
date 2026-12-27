@@ -399,3 +399,8 @@ See [12:10 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFI
 - Current Yuzu custom pricing is US$1.10/u below 45u, so 20 × 1U has a US$22 base estimate before shipping; exact KAM proof/checkout and installed clearance remain pending. AMPUL AM4262 remains €5.86 excl. VAT, 8 V/1 A centre-positive 5.5 × 2.1 mm; output tolerance/ripple, safety evidence and Singapore landed cost are not established.
 - Saved PETG enclosure outputs remain present and match the active PCB manifest, but physical fit/thermal tests and PETG-versus-ASA decision remain open. Workbook exists but was not edited or reconciled this run.
 - **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No design source or purchasing quantities changed; no purchases, payments, supplier contact, factory submission or printing.
+
+
+## Fresh factory preflight — 27 December 2026, 14:14 SGT
+
+See [through-hole-inclusive factory preflight report](../documentation/REV_P_FACTORY_PREFLIGHT_2026-12-27_1414_SGT.md). A local, non-uploading `pcbkit factory board.kicad_pcb --through-hole` run generated Gerbers, an 81-row/112-quantity BOM and 112 placement entries, but exits blocked: one J1 lead-hole error, 46 BOM groups without LCSC numbers, eight zero-stock part blockers (R3 and DS1–DS8), four mounting holes omitted from the BOM, and 69 placement coordinates not backed by factory footprint data and requiring preview review. The default no-through-hole package has an empty placement file, so it is not suitable for this THT-heavy board. No quote or upload was requested. Active PCB and schematic hashes remain unchanged. FABRICATION HOLD continues.
