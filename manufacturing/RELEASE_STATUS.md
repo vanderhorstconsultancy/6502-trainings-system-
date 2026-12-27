@@ -1,3 +1,15 @@
+## Fresh scheduled verification — 28 December 2026, 07:16 SGT
+
+See [07:16 electrical and sourcing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0716_SGT.md).
+
+- Reopened active PCBKit electrical project; PCB/schematic/DESIGN hashes remain unchanged (`b3192b4f…`, `bf033066…`, `b677a733…`). Native check: one PCB error at J1 plated-hole geometry, zero PCB warnings, schematic zero electrical errors/warnings, 68 parts-set coverage notices.
+- KiCad CLI 10.0.9 with standard footprint directory explicitly set still reports 22 DRC and 23 ERC custom `parts` library-configuration warnings; zero unconnected pads, zero footprint errors, zero ERC errors. A temporary config test did not resolve these warnings. No clean configured-library sign-off.
+- Fresh public sourcing check: DigiKey Singapore PJ-202AH listing S$1.18 ex-VAT / S$1.2862 incl. VAT, displayed stock 33,477, standard lead time 17 weeks; AMPUL AM4262 €5.86 excl. VAT/in stock, nominal 8 V/1 A centre-positive 5.5 × 2.1 mm but output quality/safety evidence/Singapore landed cost unqualified; Yuzu custom keycaps US$1.10/1U under 45U, 20-key base calculation US$22 before shipping/tax, with final proof and fit pending.
+- Enclosure remains 28/28 CAD only for dated active-board output; default output stale. Physical fit/thermal testing and PETG-versus-ASA remain unresolved. Workbook copies remain unreconciled; Y2, 69 factory placement previews and stale KiCad archive remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, workbook, BOM quantities or manufacturing outputs changed; no purchases, payments, supplier contact, factory upload or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 06:18 SGT
 
 See [06:18 electrical, procurement and workbook verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0618_SGT.md) and [procurement addendum](PROCUREMENT_ADDENDUM.csv).
