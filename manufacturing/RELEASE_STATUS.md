@@ -1,3 +1,18 @@
+## Fresh verification — 27 December 2026, 09:17 SGT
+
+See [scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-27_0917_SGT.md) and [adapter/keycap sourcing refresh](../purchasing/PRICE_CHECK_2026-12-27_0917_SGT.md).
+
+- Actual GitHub main starting head was a354c29c0d3a68824f478fd9ceacb44b77272a15; subsequent audit and sourcing commits were added after review.
+- Active PCBKit electrical project remains pvooy7m2oxmlqdp6v. Root PCB SHA-256 b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1; schematic SHA-256 bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8. Explicit PCBKit check of these two files: 0 native errors, 0 native warnings, 0 PCB design findings, 0 schematic electrical findings. 68 parts-set coverage notices remain, including Y2 without exact MPN.
+- Independent KiCad CLI 10: DRC 22 warnings, 0 unconnected pads, 0 footprint errors; ERC 23 warnings, 0 errors. Warnings are unresolved project-local parts library configuration. No configured-library sign-off.
+- PJ-202AH mates nominally with 5.5×2.1 mm plug; 2.0 mm is jack centre-pin diameter. AMPUL AM4262 is now the preferred nominal adapter candidate (8 V/1 A, centre-positive, €5.86 ex VAT), but output quality, safety/compliance and Singapore landed cost remain unverified.
+- Yuzu is the preferred custom 20×1U keycap route: KAM profile, standard MX cross-mount, 10-key minimum, indicative US$22 plus shipping for 20 keys. Exact proof and installed clearance remain pending.
+- GitHub multipart KiCad source archive is explicitly marked STALE. Workbook copies under purchasing, release/01 and release/04 share one blob; release/05 workbook has a different blob. Canonical workbook and BOM/order/inventory reconciliation remain open.
+- PETG enclosure CAD report remains 28/28, but physical fit/thermal testing and PETG-versus-ASA choice remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory submissions or printing.
+
+---
+
 ## Fresh authoritative check — 27 December 2026, 08:12 SGT
 
 See [current engineering audit](../documentation/REV_P_CURRENT_AUDIT_2026-12-27_0812_SGT.md). This section supersedes conflicting earlier statements below.
