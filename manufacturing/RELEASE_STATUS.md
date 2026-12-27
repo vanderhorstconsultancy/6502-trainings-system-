@@ -1,3 +1,16 @@
+## Fresh scheduled verification — 28 December 2026, 03:13 SGT
+
+See [03:13 source, factory and enclosure audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0313_SGT.md) and [current procurement addendum](PROCUREMENT_ADDENDUM.csv).
+
+- Reopened PCBKit active electrical project `pvooy7m2oxmlqdp6v`, enclosure project `pd3g6keqbojt7i36j`, and reviewed the TTL 0.20 mm candidate separately. Active PCB/schematic/DESIGN hashes remain `b3192b4f…`, `bf033066…`, `b677a733…`; native PCBKit check remains 1 PCB error (J1 PJ-202AH plated-hole mismatch), 0 PCB warnings, schematic 0 electrical findings, 68 parts-set coverage notices. No active electrical source changed.
+- Fresh local-only through-hole factory preflight: exit 1 due J1. It reports 112 parts / 81 BOM groups, 112 placements, 43 factory-oriented placements and 69 requiring preview review; 46 BOM groups lack factory numbers. R3 and DS1–DS8 have zero stock in the factory parts library, while separate exact-MPN distributor routes remain in the procurement addendum. Four intentional PCB-only mounting holes are omitted from the assembly BOM. No factory upload or manufacturing submission.
+- Enclosure output reconciliation: `enclosure/out_active_20261227/manifest.json` matches active PCB hash `b3192b4f…` and its CAD report is 28 passed / 0 failed. Older default `enclosure/out/manifest.json` instead references `dff3cb57…` and is stale relative to active Rev P. Use only the dated active output set for current-board CAD reference. Physical fit/thermal qualification remains open; prior U10 thermal model hotspot 91.8 °C at 50 °C ambient remains a serious risk against PETG's stated 70 °C softening limit.
+- Current public sourcing refresh: DigiKey Singapore PJ-202AH listing S$1.18 ex-GST / S$1.2862 incl. GST at qty 1, stock snapshot 33,259 and 17-week standard lead time; AMPUL AM4262 €5.86 excl. VAT/in stock with nominal 8 V, 1 A, centre-positive 5.5 × 2.1 mm but no sufficient ripple/regulation evidence or Singapore landed quote; Yuzu custom 20 × 1U base calculation US$22, KAM/MX compatibility supported, exact artwork and Singapore checkout pending.
+- Workbook was not decoded or edited; BOM/order/inventory reconciliation remains open. KiCad archive remains stale; Y2 identity/output, 69 placement previews, configured-library DRC/ERC and physical enclosure tests remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 02:10 SGT
 
 See [current procurement addendum](PROCUREMENT_ADDENDUM.csv).
