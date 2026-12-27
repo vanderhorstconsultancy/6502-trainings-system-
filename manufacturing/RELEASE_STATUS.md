@@ -429,3 +429,40 @@ See [15:19 scheduled verification audit](../documentation/REV_P_SCHEDULED_VERIFI
 - The 46 no-LCSC-number groups include user-owned and manually sourced items; they must not be read as 46 unsourced purchase lines. The current procurement addendum already records exact external distributor routes for SC56-11EWA displays DS1–DS8 and Yageo R3, so the eight zero-stock factory flags (C6671987 and C1371014) are factory assembly availability issues, not a reason to substitute those parts. Reconfirm stock/checkout before procurement.
 - Separate enclosure project rechecked: PETG STEP/STL/GLB/3MF outputs and manifest/report remain present; report says 28 checks, no failures, active PCB hash matches. Generic 18 mm 1U keycap clearance is modelled, but final custom cap proof/fit and physical print/thermal testing remain open.
 - Adapter qualification, keycap artwork approval, Y2 physical identity/output, KiCad library configuration, stale KiCad archive and workbook/release-copy reconciliation remain open. **FABRICATION HOLD** continues. No purchase, payment, quote/upload, supplier contact, manufacturing submission or printing.
+
+
+## Fresh J1 reference-footprint verification — 27 December 2026, 18:11 SGT
+
+The active PCBKit electrical project `pvooy7m2oxmlqdp6v` and enclosure project `pd3g6keqbojt7i36j` were reopened and their saved statuses reviewed before testing. GitHub `main` was at `8e9d14c6045a6910f407cc60f13c54dabd709b7a` at the start of this run.
+
+### Active source and native check
+
+- Active root PCB SHA-256: `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`.
+- Active root schematic SHA-256: `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`.
+- Active `DESIGN.md` SHA-256: `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`.
+- `pcbkit check board.kicad_pcb board.kicad_sch`: one PCB error, zero PCB warnings; schematic zero errors and zero warnings. The sole native error is J1 lead fit. No active electrical source was modified.
+
+### New exact reference-footprint finding
+
+PCBKit's datasheet-backed part set contains `pcbkit:BarrelJack_CUI_PJ-202AH_Horizontal`. Its footprint data specifies:
+- Pad 1: 4.50 × 2.00 mm land, 3.50 × 1.00 mm oval hole.
+- Pad 2: 4.00 × 2.00 mm land, 3.00 × 1.00 mm oval hole.
+- Pad 3: 2.00 × 4.00 mm land, 1.00 × 3.00 mm oval hole.
+
+A temporary KiCad board copy confirmed that rotating this footprint 90° and translating it so pad 1 remains at (225.000, 175.000) mm reproduces all three existing J1 pad centres exactly: pad 2 at (219.000, 175.000) mm and pad 3 at (222.000, 179.700) mm. This resolves the geometric orientation question; it does not resolve copper compatibility.
+
+### Scratch-only DRC result — not promoted
+
+The reference footprint was substituted only in `/tmp/board-j1-reference-footprint-netmapped.kicad_pcb`, with existing net assignments retained by pad number. KiCad DRC on that disposable copy found 16 hard errors: 6 solder-mask bridges, 1 VIN_RAW-to-GND short, 5 copper-clearance violations and 4 hole-clearance violations. The main identified conflict is an existing B.Cu VIN_RAW track near J1 pad 2; the larger reference lands/slots also overlap the present copper-zone clearances around J1. The scratch report also has 115 library-resolution warnings from the isolated CLI configuration; these are not included in the 16 hard errors.
+
+The experiment demonstrates that simply replacing J1 with the reference footprint is unsafe. The next engineering work is to reroute or remove conflicting copper, define appropriate local zone clearances/mask openings, then rerun full DRC and inspect the board physically. Do not copy the scratch board into the active project.
+
+### Enclosure recheck
+
+The separate enclosure project's `enclosure/out_active_20261227/manifest.json` and `report.json` were read again. The PETG build remains `ok: true`, with 28 checks and zero failed findings, and its board hash matches the active PCB. These are CAD checks only. No physical fit, connector insertion, keycap fit, strength or thermal test was performed; the older ASA package remains a separate unresolved material/release choice. The prior U10 thermal model hotspot of 91.8 °C at 50 °C ambient remains a test risk.
+
+### Procurement and release
+
+No new price evidence justified changing supplier records or quantities. AMPUL AM4262 remains an unqualified nominal adapter candidate; Yuzu remains an unquoted exact 20-key custom keycap option. Existing R3 and DS1–DS8 external distributor sourcing remains separate from JLCPCB zero-stock flags. Workbook/BOM/order/inventory reconciliation, all 69 factory placement previews, archive refresh, Y2 physical marking/output check, adapter electrical qualification, keycap artwork proof and physical enclosure/thermal tests remain open.
+
+**Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No active PCB/schematic edit, BOM quantity change, workbook edit, Gerber release, purchase, payment, supplier contact, factory quote/upload, manufacturing submission or printing was made.
