@@ -1,3 +1,18 @@
+## Fresh authoritative check — 27 December 2026, 08:12 SGT
+
+See [current engineering audit](../documentation/REV_P_CURRENT_AUDIT_2026-12-27_0812_SGT.md). This section supersedes conflicting earlier statements below.
+
+- GitHub `main` starting head for this run: `f5687c20092d7f1de18e5acbb9e8e143c9f67565`.
+- Active PCBKit root source hashes remain PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`, schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; no electrical source changed.
+- PCBKit native check: 0 semantic errors / 0 native warnings; 68 parts-set coverage notices remain (Y2 has no exact MPN). KiCad CLI 10.0.9 separately reports 22 DRC violations, 0 unconnected items, 0 footprint errors, and 23 ERC warnings / 0 errors, all still associated with project-local footprint library/link configuration. No clean configured-library DRC/ERC sign-off.
+- J1 Same Sky PJ-202AH pad-centre pattern matches the published recommended layout, but existing oval drills are not qualified against the recommended elongated plated slots. Keep footprint unchanged; obtain native CAD or measure a physical sample before fabrication.
+- The current workbook `purchasing/6502_RevP_Order_and_Inventory.xlsx` **does exist** on GitHub. Its relationship to other workbook copies and all order/inventory records remains to be reconciled; do not call it absent or fully reconciled.
+- Enclosure project `pd3g6keqbojt7i36j` contains PETG active-board-derived outputs. Manifest board hash matches active PCB; report is 28/28 passed; base/top STEP, GLB, STL and two 3MF plates exist. This is CAD verification only. Physical fit and thermal tests remain open; PETG versus ASA is undecided.
+- Adapter AMPUL AM4262 remains a candidate at €5.86 excl. VAT; published specs list 8 V / 1 A, centre-positive and 5.5 × 2.1 mm. Output tolerance/ripple, safety evidence and Singapore landed cost remain unqualified. Yuzu custom 20 × 1U keycaps list at US$22 before shipping; KAM/custom legends are feasible, but exact proof, installed fit and exact Singapore checkout shipping remain unapproved.
+- **Disposition: HOLD — first-prototype engineering candidate only; not approved for fabrication or production.** No purchase, payment, factory submission or paid print was made.
+
+---
+
 # Rev P release and order status — refreshed 25 December 2026, 19:15 SGT
 
 **Current disposition: HOLD — first-prototype engineering candidate only; not approved for fabrication or production.** Latest explicit active-root PCBKit check: 0 errors and four warnings, all intentional board-only mounting-hole footprints H1–H4. KiCad DRC: 0 unconnected pads and no reported copper-clearance violations; 22 custom-library configuration warnings. ERC: no errors and 23 custom-library configuration warnings. SW21 is retained with pads 1+3 = RESET_N and pads 2+4 = GND for external momentary switch wiring. This current check supersedes older historical SW21 error counts below.
