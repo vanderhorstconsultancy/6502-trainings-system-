@@ -1,3 +1,15 @@
+
+
+## Fresh scheduled verification — 29 December 2026, 05:13 SGT
+
+See [05:13 factory and workbook reconciliation audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_0513_SGT.md).
+
+- Active PCB/schematic/DESIGN hashes remain `b3192b4f…`, `bf033066…`, `b677a733…`. PCBKit native check: one PCB error at J1, zero PCB warnings; schematic zero electrical errors/warnings. KiCad 10.0.9: 22 DRC and 23 ERC custom `parts` library configuration warnings, zero unconnected pads, zero footprint errors and zero ERC electrical errors.
+- Local-only factory preflight generated Gerbers, BOM and positions but is blocked by J1 and the H1–H4 board/BOM mismatch. 112 placements / 81 BOM groups; 43 factory-oriented and 69 need preview review. R3 and DS1–DS8 show zero JLCPCB-library stock in this snapshot. No quote or upload.
+- Canonical workbook opened successfully with openpyxl 3.1.5. Its 112-row Current PCB BOM matches the 112-row manufacturing BOM in count but has a material stale J1 row: workbook PJ-102A/C20518877/old footprint versus active PJ-202AH/C7435395/current footprint. Workbook SHA remains `8b367f91…`; no workbook or BOM was changed. Expanded owner-supplied loose-IC/socket notes in the workbook must be preserved during reconciliation.
+- Current AMPUL AM4262 listing €5.86 ex-VAT/in stock; nominal 8 V/1 A centre-positive 5.5 × 2.1 mm, but output ripple/regulation and Singapore landed cost unqualified. Yuzu custom 20 × 1U arithmetic US$22, with US$15 general shipping guidance; exact Singapore checkout, proof and physical fit remain pending.
+- Enclosure dated output remains linked to active PCB, 28/28 CAD checks passed, with 18 mm keycap envelopes and 1 mm CAD clearance. Physical keycap/fit/thermal testing remains open; prior U10 hotspot 91.8 °C versus PETG 70 °C softening limit remains a risk.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, BOM quantity, workbook, Gerber or enclosure geometry changed; no purchases, payments, factory upload, manufacturing submission or printing.
 ## Fresh scheduled verification — 29 December 2026, 04:14 SGT
 
 See [04:14 current-state and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_0414_SGT.md).
