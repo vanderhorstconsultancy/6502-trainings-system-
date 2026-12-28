@@ -602,3 +602,14 @@ See [03:15 electrical, factory-preflight and sourcing audit](../documentation/RE
 - Current AMPUL AM4262 page confirms €5.86 excl. VAT/in stock and nominal 8 V/1 A centre-positive 5.5 × 2.1 mm; displayed delivery prices reflect its selected/default country, not Singapore. Regulation/ripple and Singapore landed cost remain unqualified. Yuzu current page confirms US$1.10/1U under 45U (20u = US$22); shipping guide says US$15 to most destinations but exact Singapore checkout and import charges remain open. Artwork, photo proof and installed fit remain pending.
 - Enclosure remains 28/28 CAD-only, with U10 model hotspot 91.8 °C at 50 °C ambient above stated PETG 70 °C softening limit. Physical fit/thermal tests and PETG-vs-ASA remain open. Workbook and BOM quantities unchanged.
 - **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+
+## Fresh scheduled verification — 29 December 2026, 06:20 SGT
+
+See [06:20 current-state and J1 workbook reconciliation audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_0620_SGT.md).
+
+- Reopened PCBKit active electrical project `pvooy7m2oxmlqdp6v`; active PCB/schematic/DESIGN hashes remain unchanged (`b3192b4f…`, `bf033066…`, `b677a733…`). Native check: one PCB error at J1, zero PCB warnings; schematic zero electrical errors/warnings. No electrical source changed.
+- Corrected the canonical PCBKit purchasing workbook J1 identity in Current PCB BOM, Mouser Search and Inventory Check to match active `manufacturing/BOM.csv`: Same Sky PJ-202AH, `parts:BarrelJack_Pin2mm_PJ-202AH`, JLCPCB C7435395 and DigiKey CP-202AH-ND. Workbook reopens successfully across seven sheets; quantity 1 and plan-to-buy/verify state preserved. New workbook SHA-256 `a6cf24071f627b45fcc96a3e250bc3d1717c82412e2c1217ed5631ea5b8bf59d`. GitHub binary workbook was not overwritten because the available GitHub file writer is text-only.
+- Fresh public sourcing: AMPUL AM4262 €5.86 excl. VAT/listed in stock, nominal 8 V/1 A centre-positive 5.5 × 2.1 mm; output regulation/ripple and Singapore landed cost remain unqualified. Yuzu custom 20 × 1U arithmetic US$22 before shipping/import; current shipping guide says US$15 to most destinations and Singapore usually under a week after dispatch; exact checkout, legends, photo proof and installed fit remain open.
+- Enclosure remains CAD-only (previous dated output 28/28 checks); U10 hotspot 91.8 °C versus stated PETG softening limit 70 °C. Factory preflight remains blocked by J1 and H1–H4 BOM policy; 69 placement previews remain.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
