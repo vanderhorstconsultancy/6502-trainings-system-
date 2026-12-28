@@ -1,3 +1,15 @@
+## Fresh scheduled verification — 29 December 2026, 04:14 SGT
+
+See [04:14 current-state and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_0414_SGT.md).
+
+- Reopened active PCBKit Single Board Rev P root files. PCB/schematic/DESIGN SHA-256 remain `b3192b4f…`, `bf033066…`, `b677a733…`. Native design check: one PCB error, zero PCB warnings; exact error is J1 PJ-202AH lead geometry versus undersized plated drills. Schematic electrical check: zero errors / zero warnings.
+- KiCad CLI 10.0.9: DRC 22 local `parts` library-configuration warnings, zero unconnected pads and zero footprint errors; ERC 23 footprint-library configuration warnings and zero electrical errors. Configured-library sign-off remains open.
+- Fresh official sourcing check: AMPUL AM4262 €5.86 ex-VAT/in stock, nominal 8 V / 1 A centre-positive 5.5 × 2.1 mm, but regulation/ripple and Singapore landed cost unqualified. DigiKey PJ-202AH S$1.18 ex-VAT at qty 1; 33,477 stock displayed. Yuzu custom 20 × 1U = US$22 base; KAM and MX cross mount supported, shipping page US$15 to most destinations and Singapore usually under a week after dispatch, import charges/checkout total not confirmed.
+- Y2 is marked user-owned 1.000 MHz TTL oscillator but has no exact MPN; physical marking and output measurement remain required. Enclosure remains a PETG candidate with 28/28 CAD checks but 91.8 °C modelled U10 hotspot versus 70 °C stated PETG softening limit. Factory placements and workbook/BOM/order/inventory reconciliation remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, BOM quantity, workbook or manufacturing output changed; no purchases, payments, factory upload, manufacturing submission or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 10:10 SGT
 
 See [10:10 current-state and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_1010_SGT.md) and [refreshed procurement addendum](PROCUREMENT_ADDENDUM.csv).
