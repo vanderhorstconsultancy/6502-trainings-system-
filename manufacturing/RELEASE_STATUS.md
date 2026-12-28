@@ -543,3 +543,14 @@ No new price evidence justified changing supplier records or quantities. AMPUL A
 - The active PCBKit project directory contains the live board/schematic and extensive local audit outputs; the latest GitHub main head before this run was `b33ee174cf0375a6e54966fb6584452a64eb4f33`. No workbook was edited and no BOM quantities, electrical source, Gerbers or manufacturing files were changed. Workbook reconciliation, Y2 physical marking/output, KiCad configured-library DRC/ERC, 69 placement previews and stale archive remain open.
 
 **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+
+## Fresh scheduled verification — 28 December 2026, 11:19 SGT
+
+See [11:19 current-state and workbook reconciliation audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_1119_SGT.md).
+
+- Reopened the active PCBKit electrical project and reran native checks: 1 PCB error at J1, 0 PCB warnings; schematic 0 electrical errors/warnings. KiCad CLI 10.0.9 still reports 22 DRC / 23 ERC project-library configuration findings; 0 unconnected items. No electrical source changed.
+- Workbook inspection with openpyxl confirms two materially different families: 31,057-byte family contains Ktechs keycaps and current enclosure dimensions/AMPUL candidate; 33,430-byte family contains newer Yuzu keycap and U5 socket rows but stale enclosure-top dimensions and obsolete adapter HOLD note. BOM, Mouser Search and Assembly Socket BOM core sheets match; Other Suppliers, Inventory Check, Read Me and two Assembly Socket BOM cells differ. Neither workbook is a safe canonical whole-file replacement. No workbook changed.
+- AMPUL AM4262 current page checked at 11:19 SGT: EUR 5.86 excl. VAT, page says in stock; nominal 8 V/1 A, centre-positive 5.5 × 2.1 mm. Singapore shipping/landed cost and output ripple/regulation remain unqualified. DigiKey PJ-202AH page and Yuzu official pricing/FAQ/shipping pages also refreshed; see report and procurement addendum.
+- Enclosure dated output remains the prior 28/28 CAD-only result; thermal/physical tests and 69 factory placement reviews remain open.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source or workbook changed; no orders, payments, supplier contact, factory upload, manufacturing submission or printing.
