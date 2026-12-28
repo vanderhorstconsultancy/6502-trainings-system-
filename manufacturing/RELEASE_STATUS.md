@@ -1,3 +1,17 @@
+## Fresh scheduled verification — 28 December 2026, 09:15 SGT
+
+See [09:15 electrical and sourcing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0915_SGT.md).
+
+- Reopened active PCBKit electrical project and enclosure project; active PCB/schematic/DESIGN hashes remain unchanged (`b3192b4f…`, `bf033066…`, `b677a733…`). Native check: one PCB error at J1 plated-hole/lead fit, zero PCB warnings, schematic zero electrical findings, 68 parts-set coverage notices.
+- KiCad CLI 10.0.9: DRC 22 project-local `parts` library-not-enabled warnings, zero unconnected items and zero footprint errors; ERC 23 footprint-library configuration warnings and zero electrical errors. Library directory and project table entry exist, but configured-library sign-off remains unresolved.
+- Current Yuzu homepage advertises no minimum for custom keycaps; current FAQ describes per-unit custom pricing and a standard 65% example around US$64, but does not substantiate the older 10-key minimum claim. Pricing page is US$1.10/1U below 45U, so 20U arithmetic is US$22 before shipping/tax/import; configured cart, artwork proof and installed clearance remain pending. Procurement addendum corrected to remove the unsupported minimum claim.
+- AMPUL AM4262 page current snapshot: €5.86 excl. VAT/in stock, 8 V DC / 1 A, centre-positive 5.5 × 2.1 mm, 100–240 V AC input, 1 m, IP22, 24-month warranty. Regulation tolerance/ripple/noise and Singapore landed cost remain unqualified.
+- DigiKey PJ-202AH page: S$1.18 ex-VAT / S$1.2862 incl. VAT at qty 1; 33,477 stock snapshot, 17-week standard lead time. J1 remains mechanically unqualified.
+- Dated enclosure output still matches active PCB and has 28 CAD checks passed; default output stale. Physical fit/thermal tests remain open; prior U10 hotspot 91.8 °C at 50 °C ambient exceeds stated PETG 70 °C softening limit. Workbook reconciliation, Y2 verification, 69 placement previews and stale KiCad archive remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, workbook, BOM quantities or manufacturing outputs changed; no purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 07:16 SGT
 
 See [07:16 electrical and sourcing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0716_SGT.md).
