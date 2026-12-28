@@ -1,3 +1,17 @@
+## Fresh scheduled verification — 28 December 2026, 10:10 SGT
+
+See [10:10 current-state and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_1010_SGT.md) and [refreshed procurement addendum](PROCUREMENT_ADDENDUM.csv).
+
+- Reopened PCBKit electrical project `pvooy7m2oxmlqdp6v` and enclosure project `pd3g6keqbojt7i36j`; read both saved statuses. Active electrical source hashes remain PCB `b3192b4f…`, schematic `bf033066…`, DESIGN `b677a733…`. Fresh native check: 1 PCB error, 0 PCB warnings; sole error is J1 PJ-202AH lead-hole geometry. Schematic electrical check: 0 errors / 0 warnings. 68 parts-set coverage notices remain.
+- Factory preflight rerun locally, without upload: 112 placements, 43 factory-footprint oriented and 69 requiring preview review; four mounting holes intentionally excluded. Preflight remains blocked by J1, and zero-stock factory entries for R3 and DS1–DS8 are not equivalent to global distributor unavailability. No manufacturing upload.
+- Enclosure manifest reread: `enclosure/out_active_20261227` matches active PCB hash exactly; 28 CAD checks passed, 0 failed. Base/top are PETG, 245.8 × 205.8 × 14.1 mm and 249.4 × 209.4 × 40.0 mm as printed. The 1U keycap clearance is an 18 mm envelope with 1 mm clearance; this is a CAD envelope check, not a physical Yuzu cap fit. U10 prior model hotspot 91.8 °C at 50 °C ambient remains above PETG's stated 70 °C softening limit.
+- Fresh Same Sky/DigiKey web result confirms PJ-202AH is the right-angle kinked-pin THT jack, 5.5 × 2.1 mm mating standard, 2.0 mm actual centre pin; DigiKey Singapore snapshot S$1.18 ex-GST / S$1.2862 incl GST at qty 1, S$1.001 ex-GST at qty 10, 33,477 stock and 17-week standard lead time. This does not qualify the active footprint's plated slots. Sources: [DigiKey Singapore](https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450) and [Same Sky datasheet](https://www.sameskydevices.com/product/resource/pj-202ah.pdf).
+- Fresh Yuzu official pages resolve the keycap minimum ambiguity: homepage says no minimums, while FAQ explicitly says custom sets are made to order from 10 keys. Twenty keys qualify either way. Price is US$1.10/u below 45u (20u = US$22); shipping page says US$15 to most destinations, but exact Singapore checkout and import charges remain unverified. Custom photo approval and up to 9 working days production. See [custom pricing](https://yuzukeycaps.com/custom-keycaps), [FAQ](https://yuzukeycaps.com/faq), [shipping](https://yuzukeycaps.com/guides/orders/shipping).
+- Workbook reconciliation remains blocked in this PCBKit Python environment because `openpyxl` is not installed; no workbook copy was modified. Canonical workbook selection and BOM/order/inventory cross-check remain open. Y2 physical marking/1 MHz verification, adapter ripple/regulation and Singapore landed cost, 69 placement previews, KiCad library configuration and stale KiCad archive remain open.
+- **Disposition: ENGINEERING CANDIDATE — FABRICATION HOLD.** No electrical source, BOM quantity or enclosure output changed; no purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+---
+
 ## Fresh scheduled verification — 28 December 2026, 09:15 SGT
 
 See [09:15 electrical and sourcing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-28_0915_SGT.md).
