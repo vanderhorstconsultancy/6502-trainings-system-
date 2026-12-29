@@ -58,3 +58,8 @@ No BOM quantity, electrical source, workbook cell, Gerber, enclosure geometry or
 - Yuzu custom keycaps and pricing: https://yuzukeycaps.com/custom-keycaps
 - Yuzu shipping and import guidance: https://yuzukeycaps.com/guides/orders/shipping
 - Yuzu custom-order FAQ: https://yuzukeycaps.com/faq
+
+
+## Workbook byte verification addendum
+
+Downloaded the GitHub raw workbook and compared it byte-for-byte with the active PCBKit canonical workbook: both are 36,876 bytes and have SHA-256 `a6cf24071f627b45fcc96a3e250bc3d1717c82412e2c1217ed5631ea5b8bf59d`. Git `hash-object` on the local copy returns blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`, matching the GitHub file blob SHA. The canonical workbook is therefore confirmed synchronized in this run.
