@@ -682,3 +682,17 @@ See [13:17 J1 pin-map, source and enclosure audit](../documentation/REV_P_SCHEDU
 - Separate PCBKit enclosure project still describes PETG CAD outputs with 28/28 geometry checks; modelled U10 board hotspot 91.8 °C at 50 °C ambient, heatsink 90 °C, PETG base 63 °C vs 70 °C material reference. Physical thermal/fit tests and PETG-vs-ASA choice remain open. Do not print.
 - 69 factory placement previews, H1–H4 manufacturing treatment, Y2 physical identity/1 MHz TTL test and configured KiCad library sign-off remain open.
 - **ENGINEERING CANDIDATE — FABRICATION HOLD.** No design source, BOM quantity, workbook cell or manufacturing output changed; no purchase, payment, supplier contact, factory upload, manufacturing submission or printing.
+
+
+## Fresh scheduled verification — 29 December 2026, 14:18 SGT
+
+See [14:18 electrical and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1418_SGT.md).
+
+- Active PCB/schematic source hashes remain `b3192b4f…` and `bf033066…`. Native PCBKit reports one hard J1 plated-hole/lead-geometry error and zero PCB warnings. KiCad 10.0.9 reports zero unconnected pads, zero footprint errors and zero ERC electrical errors; 22 DRC / 23 ERC warnings are from the unconfigured local custom `parts` library. No electrical source was changed.
+- JLCPCB current PJ-202AH / C7435395 listing: US$1.306 qty 1, US$1.078 qty 10, 136 listed in stock / 107 available order quantity. PCBA-library stock is not separate supply or footprint approval. J1 stays HOLD until its plated-slot geometry is corrected and complete DRC passes.
+- AMPUL AM4262 remains nominally compatible (8 V DC, 1 A, centre-positive, 5.5×2.1 mm), listed €5.86 ex-VAT/in stock. Ripple/regulation, Singapore landed cost and real-load behaviour are unqualified. First bring-up remains on a current-limited 8.0 V bench supply.
+- Yuzu custom KAM route remains preferred: 20 × 1U = US$22 base; shipping is US$15 to most destinations, but exact Singapore checkout/import fees, exact legends/photo proof and physical clearance are pending.
+- Canonical PCBKit workbook: seven sheets, corrected PJ-202AH identity and HOLD state in BOM/search/inventory rows; local SHA-256 `a6cf2407…`. GitHub XLSX byte synchronization remains unverified; old pre-reconciliation workbook is obsolete.
+- PETG enclosure CAD: 28/28 geometry checks and dated STEP/GLB/STL/3MF files present; modelled U10 hotspot 91.8°C versus 70°C PETG softening reference. Do not print. 69 placement previews, H1–H4 classification, Y2 physical verification and custom library setup remain open.
+
+**ENGINEERING CANDIDATE — FABRICATION HOLD.** No orders, payments, factory uploads, manufacturing submissions or printing.
