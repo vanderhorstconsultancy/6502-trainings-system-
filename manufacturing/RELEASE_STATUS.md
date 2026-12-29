@@ -635,3 +635,14 @@ See [08:14 Rev P source and supplier verification](../documentation/REV_P_SCHEDU
 - Fresh Yuzu official pages: US$1.10/u below 45u (20u = US$22 before shipping/import); FAQ states custom sets have a 10-key minimum, so 20 keys qualify. KAM remains preferred, standard MX cross mount documented, production up to 9 working days with photo approval. Shipping is US$15 to most destinations; Singapore usually under a week after dispatch, but checkout/import total remains unverified. Yuzu is Singapore-registered and produces/ships from Shandong, China. Growerks remains an unqualified research lead.
 - Enclosure remains CAD-only at the prior 28/28 result; U10 predicted hotspot 91.8 °C at 50 °C ambient exceeds the stated PETG softening limit of 70 °C. 69 placement previews, H1–H4 BOM treatment, Y2 physical identity/output and thermal/physical tests remain open.
 - No active electrical source, BOM quantities or manufacturing outputs changed; no purchase, payment, supplier contact, factory upload, manufacturing submission or printing. **ENGINEERING CANDIDATE — FABRICATION HOLD.**
+
+
+## Scheduled verification addendum — 29 December 2026, 09:18 SGT
+
+See [09:18 Rev P verification and sourcing refresh](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_0918_SGT.md).
+
+- Fresh KiCad 10.0.9 CLI DRC: 0 unconnected pads / 0 footprint errors and 22 local `parts` library configuration warnings; ERC: 0 errors / 23 same-class warnings. This does not clear the PCBKit-specific J1 lead-to-plated-hole geometry error. No footprint change made.
+- Yuzu current custom page now advertises no minimum; prior 10-key minimum note is stale. 20 × 1U remains US$22 at US$1.10/u, before shipping/import; KAM, legends, MX stem fit and proof still need approval. Singapore shipping estimate remains subject to checkout.
+- DigiKey Singapore PJ-202AH listing remains S$1.18 ex-VAT / S$1.2862 incl. VAT, 33,477 stock displayed and 17-week standard lead time; not reserved.
+- Active PCB/schematic/BOM hashes unchanged. GitHub binary workbook exists but was not decoded/reconciled in this run; no claim of workbook sync. Adapter remains unqualified; enclosure prior CAD-only result and 91.8°C U10 / 70°C PETG risk unchanged; 69 placement previews, H1–H4 classification and Y2 physical test remain open.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
