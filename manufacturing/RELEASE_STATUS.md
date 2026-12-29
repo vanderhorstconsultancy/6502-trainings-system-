@@ -701,3 +701,16 @@ See [14:18 electrical and sourcing audit](../documentation/REV_P_SCHEDULED_VERIF
 ## Canonical purchasing workbook synchronized — 29 December 2026, 14:21 SGT
 
 The canonical seven-sheet PCBKit workbook was found to differ from the GitHub binary and has now been synchronized. Commit: `32eed9a29b905881bd928bc65188eb8613130021`. Verified GitHub blob SHA and local `git hash-object` both equal `5293ed3bfa8216a475e2bf203694a7f32ace15cb`. The obsolete pre-reconciliation backup was not uploaded. BOM quantities and owner-supplied inventory notes were preserved. This closes the workbook byte-sync task only; J1 remains a hard PCBKit error, 69 placement previews and other release gates remain open. Fabrication remains on HOLD.
+
+
+## Fresh scheduled verification — 29 December 2026, 15:17 SGT
+
+See [15:17 verification report](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1517_SGT.md).
+
+- Reopened active PCBKit Single Board Rev P project and reran native checks. PCBKit reports 1 hard error (J1 plated-hole/lead geometry), 0 PCB warnings, and 68 unresolved component-card coverage items. KiCad 10.0.9 reports 0 unconnected items, 0 footprint errors, 22 DRC warnings and 23 ERC warnings; the warnings identify the unconfigured local custom `parts` library. No electrical source changed.
+- Same Sky PJ-202AH datasheet rev 1.05 explicitly specifies the mating plug as 5.5 mm OD / 2.1 mm ID. This confirms the AMPUL AM4262's nominal plug size is correct; the jack's Ø2.0 mm centre contact is not the mating plug ID. AMPUL remains unqualified for loaded regulation/ripple and Singapore compliance/landed cost. Keep bench-supply bring-up.
+- Yuzu current custom pricing is US$1.10/1U below 45U; 20 keys = US$22. Current FAQ says minimum 10 keys; KAM custom profile is available. US$15 shipping is typical, but exact Singapore checkout/import charges, artwork/photo proof and physical fit remain open.
+- Canonical workbook remains byte-synchronized to GitHub from the 14:21 audit (Git blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`); no workbook changes this run.
+- Enclosure remains CAD-only at 28/28 geometry checks; U10 model hotspot 91.8°C versus 70°C PETG reference. Do not print. 69 placement previews, H1–H4 manufacturing treatment, Y2 measurement, J1 layout trial and semantic component coverage remain open.
+
+**ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory uploads, manufacturing submissions or printing.
