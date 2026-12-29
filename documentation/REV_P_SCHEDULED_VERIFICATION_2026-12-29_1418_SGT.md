@@ -25,7 +25,7 @@
 - Active manufacturing BOM: 112 rows; J1 identifies Same Sky PJ-202AH / LCSC-JLCPCB C7435395.
 - Canonical PCBKit workbook: `release/05_purchasing/6502_RevP_Order_and_Inventory_CANONICAL_2026-12-28_1212_SGT.xlsx`, seven sheets; SHA-256 `a6cf24071f627b45fcc96a3e250bc3d1717c82412e2c1217ed5631ea5b8bf59d`.
 - Workbook J1 rows in Current PCB BOM, Mouser Search and Inventory Check consistently identify PJ-202AH and explicitly hold purchasing pending footprint correction. Workbook opened and inspected with openpyxl 3.1.5. No workbook edit was needed.
-- GitHub copy of the XLSX has a different Git blob SHA; byte-for-byte synchronization has not been established. Do not claim workbook sync. The old pre-reconciliation backup remains obsolete and must not be used.
+- Initial comparison found the GitHub workbook was stale. The canonical PCBKit workbook was then synchronized to GitHub in commit `32eed9a29b905881bd928bc65188eb8613130021`. The resulting GitHub blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb` exactly matches the local `git hash-object` result for the canonical seven-sheet workbook. The obsolete pre-reconciliation backup was not uploaded.
 
 ## Enclosure and assembly
 - Separate enclosure PCBKit project: `pd3g6keqbojt7i36j`; dated STEP/GLB/STL/3MF outputs and 28/28 CAD geometry report remain present.
