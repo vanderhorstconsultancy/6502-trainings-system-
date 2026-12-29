@@ -737,3 +737,15 @@ See [18:11 Rev P electrical, sourcing and enclosure verification](../documentati
 - Dated enclosure STEP/GLB/STL/3MF set remains PETG and its CAD report is marked OK, with keycap/plug/access checks. This does not establish physical fit or thermal qualification; U10 model hotspot 91.8°C versus PETG 70°C reference remains a print hold.
 - Canonical seven-sheet workbook remains byte-synchronized at Git blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`; no workbook cells or BOM quantities changed. 69 placement previews, H1–H4 manufacturing treatment, Y2 physical 1 MHz verification and KiCad custom-library configuration remain open.
 - **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+
+## Fresh scheduled verification — 29 December 2026, 19:20 SGT
+
+See [19:20 source and release revalidation](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1920_SGT.md).
+
+- Reopened PCBKit Single Board Rev P, enclosure project, canonical workbook and GitHub `main`. GitHub main at run start was `996c67afa4da1d2f406b90ab81fe291e53ac5ee1`. Active PCB/schematic SHA-256 remain `b3192b4f…` / `bf033066…`; manufacturing BOM SHA-256 `f8d0e66d…`; canonical local workbook SHA-256 `a6cf2407…`. No source or workbook edits.
+- Official PJ-202AH datasheet drawing was re-opened and visually inspected. Pin/net intent remains 1=VIN_RAW, 2=GND, 3=unused normally-closed contact. The existing plated-hole/terminal geometry remains unqualified. Do not infer slot sizes from terminal-position dimensions or directly substitute the PCBKit parts-set footprint. A separate pin-mapped trial and full copper/mask/edge/enclosure DRC are still required.
+- Current JLCPCB page explicitly says C7435395 parts cannot be shipped separately from its PCBA library; the US$1.306 qty-one figure is not a loose component quote. DigiKey Singapore lists PJ-202AH at S$1.18 ex-GST, with 17-week standard lead time; displayed stock is not reserved.
+- AMPUL AM4262: €5.86 ex-VAT/listed in stock, 8 V/1 A, centre-positive, 5.5×2.1 mm. Ripple/loaded regulation and Singapore landed cost remain unqualified. Yuzu: US$1.10 per 1u below 45u; 20u = US$22 base; custom FAQ minimum 10 keys; US$15 shipping to most countries. Exact Singapore checkout/import, legend proof, photo approval and physical fit remain open.
+- Previous enclosure CAD check remains 28/28, but U10 model hotspot 91.8°C vs PETG 70°C reference remains a print hold. 69 placement previews, H1–H4, Y2 1 MHz physical test, custom library configuration and component coverage remain open. A new whole-project error-only PCBKit check was still running after more than a minute; no fresh completed check result is claimed.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchase, payment, supplier contact, factory quote/upload, manufacturing submission or printing.
