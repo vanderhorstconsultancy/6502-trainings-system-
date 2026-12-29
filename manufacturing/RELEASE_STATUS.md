@@ -696,3 +696,8 @@ See [14:18 electrical and sourcing audit](../documentation/REV_P_SCHEDULED_VERIF
 - PETG enclosure CAD: 28/28 geometry checks and dated STEP/GLB/STL/3MF files present; modelled U10 hotspot 91.8°C versus 70°C PETG softening reference. Do not print. 69 placement previews, H1–H4 classification, Y2 physical verification and custom library setup remain open.
 
 **ENGINEERING CANDIDATE — FABRICATION HOLD.** No orders, payments, factory uploads, manufacturing submissions or printing.
+
+
+## Canonical purchasing workbook synchronized — 29 December 2026, 14:21 SGT
+
+The canonical seven-sheet PCBKit workbook was found to differ from the GitHub binary and has now been synchronized. Commit: `32eed9a29b905881bd928bc65188eb8613130021`. Verified GitHub blob SHA and local `git hash-object` both equal `5293ed3bfa8216a475e2bf203694a7f32ace15cb`. The obsolete pre-reconciliation backup was not uploaded. BOM quantities and owner-supplied inventory notes were preserved. This closes the workbook byte-sync task only; J1 remains a hard PCBKit error, 69 placement previews and other release gates remain open. Fabrication remains on HOLD.
