@@ -714,3 +714,14 @@ See [15:17 verification report](../documentation/REV_P_SCHEDULED_VERIFICATION_20
 - Enclosure remains CAD-only at 28/28 geometry checks; U10 model hotspot 91.8°C versus 70°C PETG reference. Do not print. 69 placement previews, H1–H4 manufacturing treatment, Y2 measurement, J1 layout trial and semantic component coverage remain open.
 
 **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory uploads, manufacturing submissions or printing.
+
+
+## Fresh scheduled verification — 29 December 2026, 16:12 SGT
+
+See [16:12 Rev P source and manufacturing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1612_SGT.md).
+
+- Reopened active PCBKit Single Board Rev P. PCB/schematic hashes remain `b3192b4f…` / `bf033066…`. Native check: one J1 plated-hole/lead-geometry error, zero PCB warnings, zero schematic electrical findings; 68 component-card coverage items remain unresolved. No electrical source changed.
+- J1 remains Same Sky PJ-202AH / C7435395 / CP-202AH-ND. DigiKey Singapore listing is S$1.18 ex-GST at quantity 1, with 17-week standard lead time. Keep HOLD pending separate mapped layout trial, copper/mask/edge/enclosure review and full DRC.
+- AMPUL AM4262 is listed at €5.86 ex-VAT, nominal 8 V/1 A centre-positive 5.5×2.1 mm; regulation/ripple, safety evidence and Singapore landed cost remain unqualified. Yuzu's homepage says no minimum while FAQ says 10-key minimum; 20 keys qualify. FAQ confirms MX cross compatibility and KAM availability, but a fresh configured 20-key price, photo proof and physical clearance remain open.
+- Enclosure remains CAD-only at 28/28; U10 model hotspot 91.8°C versus 70°C PETG reference. Do not print. Placement reviews, H1–H4, Y2 and KiCad custom-library warning resolution remain open. Canonical workbook unchanged and remains byte-synchronized at Git blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
