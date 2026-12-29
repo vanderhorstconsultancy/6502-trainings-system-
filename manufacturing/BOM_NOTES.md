@@ -169,3 +169,8 @@ The canonical PCBKit workbook's current copy has the corrected PJ-202AH / C74353
 - Canonical PCBKit workbook has seven sheets and the corrected PJ-202AH identity/HOLD state across Current PCB BOM, Mouser Search and Inventory Check; local SHA-256 `a6cf24071f627b45fcc96a3e250bc3d1717c82412e2c1217ed5631ea5b8bf59d`. GitHub XLSX byte synchronization remains unverified. Do not use the obsolete pre-reconciliation backup.
 - Separate PETG enclosure project still has 28/28 CAD geometry checks and dated STEP/GLB/STL/3MF outputs, but modelled U10 hotspot 91.8°C exceeds the stated 70°C PETG softening reference. Do not print. Factory placement previews, H1–H4 classification, Y2 physical test and library configuration remain open.
 - No purchase, payment, supplier contact, factory upload, manufacturing submission or printing. **ENGINEERING CANDIDATE — FABRICATION HOLD.**
+
+
+## Canonical workbook synchronization — 29 December 2026, 14:21 SGT
+
+The GitHub canonical workbook at `release/05_purchasing/6502_RevP_Order_and_Inventory_CANONICAL_2026-12-28_1212_SGT.xlsx` was stale versus the authoritative PCBKit workbook. The verified seven-sheet local workbook was synchronized in commit `32eed9a29b905881bd928bc65188eb8613130021`. Its GitHub blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb` exactly matches `git hash-object` on the local canonical file. The obsolete `.pre_...J1_reconcile.xlsx` backup was not uploaded. Current J1 purchasing state remains HOLD pending plated-slot geometry correction and full DRC; workbook synchronization does not approve purchasing or fabrication.
