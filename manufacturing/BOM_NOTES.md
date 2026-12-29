@@ -174,3 +174,12 @@ The canonical PCBKit workbook's current copy has the corrected PJ-202AH / C74353
 ## Canonical workbook synchronization — 29 December 2026, 14:21 SGT
 
 The GitHub canonical workbook at `release/05_purchasing/6502_RevP_Order_and_Inventory_CANONICAL_2026-12-28_1212_SGT.xlsx` was stale versus the authoritative PCBKit workbook. The verified seven-sheet local workbook was synchronized in commit `32eed9a29b905881bd928bc65188eb8613130021`. Its GitHub blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb` exactly matches `git hash-object` on the local canonical file. The obsolete `.pre_...J1_reconcile.xlsx` backup was not uploaded. Current J1 purchasing state remains HOLD pending plated-slot geometry correction and full DRC; workbook synchronization does not approve purchasing or fabrication.
+
+
+## Fresh sourcing and J1 verification — 29 December 2026, 16:12 SGT
+
+- Reopened active PCBKit Rev P source files; PCB and schematic hashes remain `b3192b4f…` and `bf033066…`. Native check still has one hard J1 plated-hole/lead-envelope error, zero PCB warnings, zero schematic electrical findings and 68 component-card coverage items unresolved. No active electrical file changed.
+- J1 remains Same Sky PJ-202AH / C7435395 / CP-202AH-ND. DigiKey Singapore currently lists S$1.18 ex-GST at quantity 1 and a 17-week standard lead time; stock is a page snapshot, not reserved. Keep purchase HOLD until a pin-mapped layout trial and full copper-aware DRC pass.
+- AMPUL AM4262 listing: €5.86 ex-VAT, 8 V DC / 1 A, centre-positive 5.5 × 2.1 mm, 100–240 V AC input, 1 m cable, IP22. Ripple/loaded regulation, applicable safety evidence and Singapore landed cost remain unqualified; candidate only.
+- Yuzu homepage currently says no minimum, while FAQ says custom sets are made from 10 keys; the required 20 keys qualify either way. FAQ confirms standard MX cross compatibility and KAM profile availability. Do not carry forward US$22 as a fresh quote: the configured 20-key checkout price must be rechecked. Photo proof and physical clearance remain required.
+- Sources: https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450 ; https://www.sameskydevices.com/product/resource/pj-202ah.pdf ; https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm ; https://yuzukeycaps.com/ ; https://yuzukeycaps.com/faq .
