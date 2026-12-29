@@ -1,3 +1,17 @@
+## User decision — retain the manual power-source jumper (29 December 2026)
+
+The user has confirmed that the existing three-pin JP1 selector after the 5 V regulator is to remain. Do not add automatic source switching and do not connect J1 pin 3 to the USB 5 V path.
+
+- JP1 pin 1 = U10 regulated output (+5V_REG).
+- JP1 pin 2 = common board +5 V rail.
+- JP1 pin 3 = USB-to-TTL adapter 5 V after F2 (+5V_TTL).
+- Fit the shunt on pins 1–2 for regulator power, or 2–3 for USB-to-TTL power. Never bridge both; remove power before moving the shunt.
+- J1 pin 3 remains unused. The 8 V input continues through the existing input protection and L7805 regulator.
+
+This confirms the existing schematic arrangement; no electrical or PCB change is required. Keep this manual selector arrangement in the assembly instructions, BOM and release records.
+
+---
+
 ## Latest verification — 27 December 2026, 06:16 SGT
 
 **FABRICATION HOLD.** Reopened active PCBKit electrical and enclosure projects. PCB/schematic/DESIGN hashes remain `b3192b4f…`, `bf033066…`, `b677a733…`; PCBKit native check exited 0 with 0 semantic errors and 0 native warnings, but 68 parts-set MPN coverage notices remain, including Y2 without an MPN. This is not a clean configured-library KiCad DRC/ERC sign-off.
