@@ -183,3 +183,11 @@ The GitHub canonical workbook at `release/05_purchasing/6502_RevP_Order_and_Inve
 - AMPUL AM4262 listing: €5.86 ex-VAT, 8 V DC / 1 A, centre-positive 5.5 × 2.1 mm, 100–240 V AC input, 1 m cable, IP22. Ripple/loaded regulation, applicable safety evidence and Singapore landed cost remain unqualified; candidate only.
 - Yuzu homepage currently says no minimum, while FAQ says custom sets are made from 10 keys; the required 20 keys qualify either way. FAQ confirms standard MX cross compatibility and KAM profile availability. Do not carry forward US$22 as a fresh quote: the configured 20-key checkout price must be rechecked. Photo proof and physical clearance remain required.
 - Sources: https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450 ; https://www.sameskydevices.com/product/resource/pj-202ah.pdf ; https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm ; https://yuzukeycaps.com/ ; https://yuzukeycaps.com/faq .
+
+
+## 29 December 2026 — 19:20 sourcing revalidation
+
+- Fresh public lookup confirms DigiKey Singapore lists Same Sky PJ-202AH at S$1.18 before GST, with a 17-week manufacturer lead time; displayed stock is a non-reserved snapshot. JLCPCB C7435395 is listed at US$1.306 for qty 1, but its page explicitly says parts are held for PCBA and cannot be shipped separately. Do not use the JLCPCB figure as a standalone loose-part quote.
+- AMPUL AM4262 current product page lists €5.86 excluding VAT/in stock and specifies 8 V DC / 1 A, centre-positive, 5.5 × 2.1 mm and 1 m cable. Ripple, loaded regulation and Singapore landed cost remain unqualified. Keep bench-supply bring-up.
+- Yuzu custom page lists US$1.10 per 1u below 45u (20u arithmetic = US$22 before shipping/import); FAQ says custom sets start at 10 keys, so 20 qualifies. Shipping page lists US$15 to most destinations; confirm Singapore checkout and local import treatment before any order. KAM remains provisional pending exact legend proof, photo approval, MX stem and enclosure-clearance checks.
+- Source: `documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1920_SGT.md`. No BOM quantities or supplier selections changed.
