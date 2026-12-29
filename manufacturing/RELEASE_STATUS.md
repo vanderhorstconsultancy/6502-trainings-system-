@@ -725,3 +725,15 @@ See [16:12 Rev P source and manufacturing verification](../documentation/REV_P_S
 - AMPUL AM4262 is listed at €5.86 ex-VAT, nominal 8 V/1 A centre-positive 5.5×2.1 mm; regulation/ripple, safety evidence and Singapore landed cost remain unqualified. Yuzu's homepage says no minimum while FAQ says 10-key minimum; 20 keys qualify. FAQ confirms MX cross compatibility and KAM availability, but a fresh configured 20-key price, photo proof and physical clearance remain open.
 - Enclosure remains CAD-only at 28/28; U10 model hotspot 91.8°C versus 70°C PETG reference. Do not print. Placement reviews, H1–H4, Y2 and KiCad custom-library warning resolution remain open. Canonical workbook unchanged and remains byte-synchronized at Git blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`.
 - **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
+
+
+## Fresh scheduled verification — 29 December 2026, 18:11 SGT
+
+See [18:11 Rev P electrical, sourcing and enclosure verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1811_SGT.md).
+
+- Reopened the active PCBKit Rev P project and enclosure project. PCB/schematic hashes remain `b3192b4f…` / `bf033066…`. Native PCBKit check: one hard J1 plated-hole/lead-geometry error, zero PCB warnings, zero schematic electrical findings, and 68 unresolved component-card coverage items. KiCad 10.0.9: 22 DRC / 23 ERC library-configuration warnings, zero unconnected pads. No electrical source changed.
+- Freshly fetched Same Sky PJ-202AH datasheet rev 1.05. The parts-set suggested footprint is not a drop-in replacement; active J1 geometry remains held pending a separately mapped trial and full copper/mask/edge/enclosure DRC.
+- AMPUL AM4262 is currently listed at €5.86 ex-VAT/in stock, nominally 8 V/1 A centre-positive 5.5×2.1 mm. Regulation/ripple and Singapore landed cost remain unqualified. Yuzu homepage and FAQ differ on minimum wording; FAQ specifies 10 keys, so 20 qualify. Current homepage shows about US$64 for a standard 65% custom set; this run did not verify a 20-key cart price, so the older US$22 figure is not a current quote. KAM/MX remain the preferred technical candidate pending proof, exact checkout and fit.
+- Dated enclosure STEP/GLB/STL/3MF set remains PETG and its CAD report is marked OK, with keycap/plug/access checks. This does not establish physical fit or thermal qualification; U10 model hotspot 91.8°C versus PETG 70°C reference remains a print hold.
+- Canonical seven-sheet workbook remains byte-synchronized at Git blob SHA `5293ed3bfa8216a475e2bf203694a7f32ace15cb`; no workbook cells or BOM quantities changed. 69 placement previews, H1–H4 manufacturing treatment, Y2 physical 1 MHz verification and KiCad custom-library configuration remain open.
+- **ENGINEERING CANDIDATE — FABRICATION HOLD.** No purchases, payments, supplier contact, factory upload, manufacturing submission or printing.
