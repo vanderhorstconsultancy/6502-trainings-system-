@@ -151,3 +151,10 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 - Fresh B3F-1000 listings: element14 S$0.397 ex-GST at MOQ 10 (880 SG stock), Mouser S$0.462 (28,002), DigiKey S$0.480 (23,859). Keep current BOM selection pending SW21 physical mapping.
 - TruConnect 22-1727 remains the U5 socket drawing-qualified candidate, five-unit MOQ at £1.12 each ex-VAT; landed Singapore cost/body clearance remain open. Ktechs S$35 143-key set still lacks a key-by-key proof for 20 × 1U MX keys. Yuzu custom is US$22 for 20 × 1U plus typical US$15 shipping; exact artwork/checkout and local charges remain open. Exact 8 V / ≥1 A / centre-positive 5.5 × 2.00 mm adapter remains unlocated; 2.1/2.5 mm options rejected.
 - No BOM quantities, purchasing rows, inventory ownership or workbook data changed because no new component substitution was qualified or approved. No order/payment.
+
+
+## J1 electrical mapping and mechanical hold — 29 December 2026, 13:17 SGT
+
+Fresh PCB inspection and KiCad schematic netlist confirm the intended PJ-202AH wiring: pad 1 is VIN_RAW, pad 2 is GND, and pad 3 is the intentionally unused normally-closed switched contact (netlist name `unconnected-(J1-Pad3)`). The active PCB's present plated drills remain undersized versus the manufacturer's recommended slots. This pin map is not a footprint approval. Keep J1 on HOLD; do not use the PCBKit suggested footprint as a direct drop-in (measured comparison was 0/3 matching lands/holes). A separate pin-mapped layout trial, copper/mask/edge/enclosure review and full DRC are required.
+
+The canonical PCBKit workbook's current copy has the corrected PJ-202AH / C7435395 / CP-202AH-ND identity in its BOM/search/inventory sheets; its older pre-reconciliation backup still contains PJ-102A and must not be used for purchasing. GitHub XLSX synchronization remains unverified. H1–H4 remain mechanical-only holes and must stay separate from electronic BOM quantities.
