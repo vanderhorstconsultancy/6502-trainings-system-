@@ -1,3 +1,17 @@
+## J1 footprint recheck — 30 December 2026, 05:18 SGT
+
+A fresh native PCBKit check of the authoritative active root still reports one hard PCB error at J1. The selected Same Sky PJ-202AH requires a 1.00 × 3.50 mm plated slot for terminal 1 and 1.00 × 3.00 mm slots for terminals 2 and 3 (manufacturer datasheet rev 1.05, 24 July 2025, page 2). The active footprint instead has 1.60 × 1.00 mm drills on pads 1 and 2 and 1.00 × 1.60 mm on pad 3. Electrical net/terminal-centre mapping is not being changed.
+
+A non-destructive comparison against the separate 0.20 mm TTL candidate found its J1 footprint is named `BarrelJack_Pin2mm_PJ-102A` and has the same undersized drill geometry. Its otherwise reported zero copper/design DRC violations do not qualify it for the PJ-202AH. That candidate also uses a different clock architecture (2.000 MHz Y2 divided by two) and is not a drop-in replacement for the active direct 1.000 MHz CPU oscillator design.
+
+Active schematic and PCB hashes are unchanged: `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8` and `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`. Native check: one J1 footprint-hole error; schematic ERC zero errors; 68 component-card coverage checks remain unresolved and one current-dependent VIN_PROTECTED track-width check is partial. This is not configured-library KiCad sign-off.
+
+Next: redesign J1 in a temporary board copy from the manufacturer recommended layout, preserving terminal centres and nets, then resolve copper, hole-clearance and solder-mask conflicts before any active-board change. Fabrication remains on hold. No BOM, workbook, Gerbers, enclosure geometry or order records changed; no purchase or manufacturing submission was made.
+
+Sources: [Same Sky PJ-202AH datasheet](https://www.sameskydevices.com/product/resource/pj-202ah.pdf) · [PCBKit PJ-202AH record](https://pcbkit.io/parts/pj_202ah) · [DigiKey Singapore](https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450)
+
+---
+
 ## Sourcing and qualification refresh — 30 December 2026, 02:17 SGT
 
 Fresh public-source check; no hardware or purchasing quantities changed.
