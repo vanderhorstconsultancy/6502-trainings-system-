@@ -1,3 +1,18 @@
+## Sourcing and qualification refresh — 30 December 2026, 02:17 SGT
+
+Fresh public-source check; no hardware or purchasing quantities changed.
+
+- **J1:** DigiKey Singapore lists Same Sky PJ-202AH at S$1.18 ex-GST (S$1.2862 with displayed GST), 33,547 shown in stock, and 17-week manufacturer standard lead time. The current Same Sky datasheet (24 July 2025) specifies plated slots 1.00 × 3.50 mm for terminal 1 and 1.00 × 3.00 mm for terminals 2 and 3. The active PCB still has one hard PCBKit design error at J1. A canonical-footprint trial preserved pad centres/nets but produced 17 errors; do not use it as a drop-in replacement.
+- **Adapter:** AMPUL AM4262 listing: €5.86 ex-VAT, 8 V DC / 1 A, centre-positive 5.5 × 2.1 mm, 1 m cable. Loaded regulation/ripple and Singapore landed cost remain unverified; use a current-limited 8.0 V bench supply for first bring-up.
+- **Keycaps:** Yuzu custom 20 × 1U set is US$22 base at US$1.10/u. Production may take up to 9 working days, then photo approval. Shipping guide says US$15 to most destinations and 4–18 days after dispatch; Singapore is usually under a week, but exact checkout/import charges remain open. Artwork and physical MX-stem/plate clearance remain unapproved.
+- **Enclosure:** PETG model remains 28/28 CAD checks but U10 hotspot is modelled at 91.8°C at 50°C ambient versus 70°C PETG reference. Do not print pending thermal and physical validation.
+
+References: [Same Sky datasheet](https://www.sameskydevices.com/product/resource/pj-202ah.pdf) · [DigiKey Singapore](https://www.digikey.sg/en/products/detail/same-sky-formerly-cui-devices/PJ-202AH/408450) · [AMPUL AM4262](https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm) · [Yuzu custom pricing](https://yuzukeycaps.com/custom-keycaps) · [Yuzu shipping](https://yuzukeycaps.com/guides/orders/shipping)
+
+Disposition remains **ENGINEERING CANDIDATE — FABRICATION HOLD**. No BOM, order list, inventory checklist, workbook, Gerber, schematic, PCB or enclosure geometry was changed. No orders, payments or manufacturing submissions were made.
+
+---
+
 ## User decision — retain the manual power-source jumper (29 December 2026)
 
 The user has confirmed that the existing three-pin JP1 selector after the 5 V regulator is to remain. Do not add automatic source switching and do not connect J1 pin 3 to the USB 5 V path.
