@@ -1,3 +1,15 @@
+# Fresh purchasing evidence — 31 December 2026, 19:15 SGT
+
+See [dated verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-31_1915_SGT.md).
+
+- Electrical input remains regulated **8.0 V DC** for first bring-up; the active PCBKit `DESIGN.md` confirms this. First test uses a current-limited bench supply, not an unqualified adapter.
+- J1 remains Same Sky PJ-202AH / C7435395. DigiKey Singapore's current page snapshot displays S$1.18 ex-GST (S$1.2862 with displayed GST), 33,487 listed stock and 17-week manufacturer standard lead time. Its active PCB footprint still has one native `footprint_holes` error; stock/price do not qualify the footprint.
+- AMPUL AM4262 is listed at €5.86 ex-VAT, in stock, 8 V DC / 1 A, centre-positive, 5.5 × 2.1 mm. Its plug class is compatible with PJ-202AH. Loaded regulation/ripple, compliance evidence and Singapore landed cost remain unverified; candidate only.
+- Yuzu custom pricing is currently US$1.10 per 1U below 45U, so 20 custom 1U caps calculate to US$22 base. KAM is available as a profile. Exact shipping/tax/import total, artwork/photo proof and physical clearance remain unapproved.
+- No BOM, order-list, inventory-checklist or workbook quantities were changed. Do not use these prices as a purchase order or confirmed cart.
+
+---
+
 # Rev P purchasing files — current reconciliation status 25 December 2026
 
 **Do not treat these CSVs or workbooks as an approved purchase order.** Prices and stock are snapshots; exact adapter, J1 mechanical fit, keycap artwork/clearance, manual THT assembly and first-article testing remain open. No purchases or supplier submissions have been made.
