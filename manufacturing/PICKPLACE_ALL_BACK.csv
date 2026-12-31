@@ -1,0 +1,5 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C14","100nF","CAP-TH_L3.6-W2.3-P2.50-D0.5",225.000000,-65.000000,0.000000,bottom
+"C31","330nF 50V THT local 7805 input bypass","C_Disc_D5.0mm_W2.5mm_P5.00mm",193.000000,-170.000000,0.000000,bottom
+"C32","100nF 50V THT local 7805 output bypass","C_Disc_D5.0mm_W2.5mm_P5.00mm",205.000000,-165.000000,0.000000,bottom
+[exit 0, 0.1 s]
