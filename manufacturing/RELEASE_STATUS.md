@@ -1,3 +1,18 @@
+## Fresh scheduled verification — 1 January 2027, 01:15 SGT
+
+See [01:15 native electrical, sourcing and enclosure audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2027-01-01_0115_SGT.md).
+
+- Reopened active PCBKit Single Board Rev P and enclosure projects. Active PCB/schematic hashes remain `b3192b4f…` and `bf033066…`; neither electrical source changed.
+- Fresh native PCBKit check: one hard `footprint_holes` error at J1, zero PCB warnings, all 41 enabled DRC rules evaluated. VIN_PROTECTED track-width check remains partial because design current is unspecified; 68 component-card/pinout checks remain unresolved.
+- Corrected stale 9 V barrel-input text in active electrical DESIGN.md and stale 9 V bring-up instructions in enclosure PRINT_NOTES.md and PROGRESS.md. Current first-bring-up supply is regulated 8.0 V DC; 9 V is not approved. No schematic or PCB edits.
+- Enclosure saved report: 28/28 CAD geometry checks passed; output remains PETG. Thermal model remains a hold (U10 board hotspot 91.8 °C at 50 °C ambient; PETG base 63 °C vs 70 °C reference). Electrical design notes still describe ASA, so material decision and physical thermal/fit testing remain open.
+- Current official sources reconfirm AMPUL AM4262 nominal 8 V/1 A centre-positive 5.5 × 2.1 mm and Yuzu custom keycaps at US$1.10/1U below 45U (20 keys = US$22 before shipping/tax). Adapter loaded regulation/ripple and Singapore landed cost remain unqualified; keycap proof, MX fit and exact checkout shipping/import costs remain open.
+- No verified new component price/substitution justified BOM, order-list, inventory or workbook edits. J1 remains unqualified; no footprint replacement made.
+
+**ENGINEERING CANDIDATE — FABRICATION HOLD.** No orders, payments, supplier communications, factory uploads, manufacturing submissions or print jobs.
+
+---
+
 ## Fresh scheduled verification — 31 December 2026, 19:15 SGT
 
 See [19:15 native electrical, enclosure provenance and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-31_1915_SGT.md).
