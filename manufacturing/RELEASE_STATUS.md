@@ -1,3 +1,19 @@
+## Fresh scheduled verification — 31 December 2026, 19:15 SGT
+
+See [19:15 native electrical, enclosure provenance and sourcing audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-31_1915_SGT.md).
+
+- Active PCBKit electrical `DESIGN.md` confirms regulated **8.0 V DC** for first bring-up; the earlier claim of an active 9 V requirement was incorrect and is withdrawn. Use the documented current-limited 8.0 V bench-supply procedure.
+- Fresh PCBKit native check: one PCB `footprint_holes` error at J1, zero PCB warnings; DRC coverage 41/41. The VIN_PROTECTED current-dependent track-width check remains partial because design current is unspecified; 68 component-card evidence gaps remain.
+- KiCad 10.0.9: zero unconnected pads and zero footprint errors; 22 DRC and 23 ERC custom `parts` library-configuration warnings; zero ERC electrical errors. Configured-library sign-off remains open.
+- Active PCB/schematic hashes remain `b3192b4f…` and `bf033066…`. J1 drill geometry remains unqualified; do not edit or fabricate until manufacturer CAD or a physical sample is verified.
+- The dated enclosure output manifest exactly matches the active PCB hash and current enclosure-program hash; 28/28 geometry checks passed. This corrects the earlier stale-provenance claim. It is PETG, and its modelled U10/heatsink temperatures remain a thermal hold; physical testing and enclosure-note reconciliation remain required.
+- AMPUL AM4262 is nominally compatible with the active 8 V requirement and PJ-202AH mating plug, but loaded regulation/ripple, compliance evidence and Singapore landed cost are unqualified. Yuzu custom 20 × 1U caps calculate to US$22 base at current pricing; KAM remains a profile candidate pending artwork proof, fit and checkout shipping/import costs.
+- BOM quantities, order lists, inventory checklist and workbook were not changed because no verified source-field correction or complete workbook reconciliation was established in this run.
+
+**ENGINEERING CANDIDATE — FABRICATION HOLD.** No orders, payments, supplier communications, factory uploads, manufacturing submissions or print jobs.
+
+---
+
 
 
 ## Fresh scheduled verification — 29 December 2026, 05:13 SGT
