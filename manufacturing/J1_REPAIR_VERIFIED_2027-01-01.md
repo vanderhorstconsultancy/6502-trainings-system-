@@ -24,7 +24,7 @@ The active Single Board Rev P PCB now uses the Same Sky PJ-202AH manufacturer-re
 
 ## Procurement snapshot
 
-DigiKey Singapore listing checked 1 January 2027: CP-202AH-ND / PJ-202AH, USD 0.86 at quantity 1, 31,003 shown in stock, 17-week manufacturer standard lead time. Price is shown in USD and excludes shipping/GST; Singapore landed SGD cost is not confirmed. JLCPCB C7435395 is a PCBA-only alternate, not a separately shipped part. No component was purchased.
+DigiKey Singapore page snapshot (crawled 3 months ago): S$1.18 ex-GST / S$1.2862 incl. GST, 33,259 shown in stock, 17-week manufacturer standard lead time. Not a live quote; recheck checkout price/stock, shipping and Singapore landed cost. The USD 0.86 listing is a separate USD-region page, not Singapore pricing. No order placed. JLCPCB C7435395 is a PCBA-only alternate, not a separately shipped part.
 
 ## Remaining limits
 
