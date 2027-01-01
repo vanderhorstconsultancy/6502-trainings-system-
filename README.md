@@ -240,3 +240,13 @@ A separate legacy guard script, `scripts/verify_rev_p.py`, was run as a cross-ch
 **Adapter:** AMPUL AM4262 page still specifies 8 V DC / 1 A, centre-positive 5.5 × 2.1 mm, 100–240 V AC input and €5.86 ex-VAT. The page now exposes an EU responsible-person/product-safety contact and IP22, but no verified ripple/load-regulation report or complete Singapore compliance/landed-cost evidence. It remains unqualified; use current-limited 8.0 V bench power for first bring-up. [AMPUL AM4262](https://ampul.eu/en/plug-in-power-adapters/3857-power-supply-socket-8v-1a-55x21mm).
 
 The canonical BOM, procurement addendum, order lists, inventory checklist and seven-sheet workbook were not changed; the complete landed project total below S$250 remains unproven. Enclosure project remains the PETG variant with modelled U10 hotspot 91.8 °C at 50 °C ambient, above its 85 °C model limit and inconsistent with ASA references. No factory package was regenerated. Release remains **ENGINEERING CANDIDATE — FABRICATION HOLD**. No orders, payments, factory uploads or print jobs.
+
+
+### Exact verified artifact hashes — 1 January 2027
+
+- Active PCB: 2fcd7493a73f66b056b4a8533d7c3fd1c31d3c19a64379705928dbab45b43b92
+- Active schematic: bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8
+- DESIGN.md: 1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce
+- Bare-board Gerber ZIP: 736e5847e86daae1fd33af146ae01dc74176d914f1efdfcbffc7d0061230891a
+- Complete order package ZIP: 726c9a5613217c227084f433fa59a2812bb0a7040eb7c28e71af9eaac1811516
+- Seven-sheet order/inventory workbook: c6616c6973aa72b4930cf2128cbc3adab4965b722619226d494cbefa32ebe23b

@@ -31,3 +31,13 @@ DigiKey Singapore listing checked 1 January 2027: CP-202AH-ND / PJ-202AH, USD 0.
 This is a bare-board prototype candidate, not a production or PCBA release. 45 references still lack factory numbers and 9 catalogue stock entries are zero; factory PCBA preview/quote was not run. VIN_PROTECTED continuous-current bound remains unspecified. Adapter loaded regulation/ripple and Singapore landed cost remain unqualified. The separate enclosure still needs physical fit and thermal sign-off (U10 model hotspot 91.8°C at 50°C ambient; PETG/ASA assumptions remain inconsistent). The total landed project cost below S$250 is not yet demonstrated.
 
 No order, payment, factory upload or manufacturing submission was made.
+
+
+### Exact verified artifact hashes — 1 January 2027
+
+- Active PCB: 2fcd7493a73f66b056b4a8533d7c3fd1c31d3c19a64379705928dbab45b43b92
+- Active schematic: bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8
+- DESIGN.md: 1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce
+- Bare-board Gerber ZIP: 736e5847e86daae1fd33af146ae01dc74176d914f1efdfcbffc7d0061230891a
+- Complete order package ZIP: 726c9a5613217c227084f433fa59a2812bb0a7040eb7c28e71af9eaac1811516
+- Seven-sheet order/inventory workbook: c6616c6973aa72b4930cf2128cbc3adab4965b722619226d494cbefa32ebe23b
