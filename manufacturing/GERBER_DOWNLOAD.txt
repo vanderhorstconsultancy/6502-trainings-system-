@@ -17,5 +17,5 @@ The Gerber ZIP contains the current 2-layer PCB copper, mask, silkscreen, outlin
 - Active schematic: bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8
 - DESIGN.md: 1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce
 - Bare-board Gerber ZIP: 736e5847e86daae1fd33af146ae01dc74176d914f1efdfcbffc7d0061230891a
-- Complete order package ZIP: 146d4e5a9738df673906be00132852feeb7b0d299ada3b439bd689391445e91a
-- Seven-sheet order/inventory workbook: a2684c2ddc2d5e4d0c21c935e1e2cbc3073db1273664dcb9bf054261bc40857f
+- Complete order package ZIP: 77b5c1370f6808123da6da863ba856a26d718dd5ba25d3110031f7535f3a5a1c
+- Seven-sheet order/inventory workbook: 0e3e2a03e8c3ff8d7d9ee673e1067d1fe7c72d8528c9eda9dcd0edb4d5b01b9f
