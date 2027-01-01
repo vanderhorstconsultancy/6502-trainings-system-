@@ -1,3 +1,9 @@
+# Current J1 status — 1 January 2027
+
+**J1 is now repaired and verified.** The active board uses the Same Sky PJ-202AH manufacturer plated slots and the local VIN_RAW route; PCBKit native DRC is 0 errors/0 warnings, and KiCad error-level DRC/ERC report 0 errors. The current bare-board Gerber package is available via manufacturing/GERBER_DOWNLOAD.txt. All J1 HOLD/undersized-slot statements dated before 1 January 2027 in the historical notes below are superseded; retain them for audit history only.
+
+---
+
 # Rev P BOM and sourcing notes — 7 December 2026
 
 **Use the BOM generated from the active root KiCad schematic.** This file supersedes earlier notes that describe an older USB-C/buck-converter or different fuse/clock arrangement.
@@ -153,7 +159,7 @@ The JLCPCB Gerber preview must be checked for outline, copper, mask, silkscreen 
 - No BOM quantities, purchasing rows, inventory ownership or workbook data changed because no new component substitution was qualified or approved. No order/payment.
 
 
-## J1 electrical mapping and mechanical hold — 29 December 2026, 13:17 SGT
+## HISTORICAL — J1 electrical mapping and mechanical hold — 29 December 2026 (superseded 1 January 2027)
 
 Fresh PCB inspection and KiCad schematic netlist confirm the intended PJ-202AH wiring: pad 1 is VIN_RAW, pad 2 is GND, and pad 3 is the intentionally unused normally-closed switched contact (netlist name `unconnected-(J1-Pad3)`). The active PCB's present plated drills remain undersized versus the manufacturer's recommended slots. This pin map is not a footprint approval. Keep J1 on HOLD; do not use the PCBKit suggested footprint as a direct drop-in (measured comparison was 0/3 matching lands/holes). A separate pin-mapped layout trial, copper/mask/edge/enclosure review and full DRC are required.
 

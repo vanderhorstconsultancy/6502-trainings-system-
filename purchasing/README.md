@@ -1,3 +1,9 @@
+# Current purchasing status — 1 January 2027
+
+J1 footprint hold is cleared. **All dated J1 HOLD / footprint_holes statements further down this file are historical and superseded by the verified 1 January 2027 repair.** Current source and Gerber links are in manufacturing/GERBER_DOWNLOAD.txt. The Singapore DigiKey price is only a three-month-old indexed snapshot (S$1.18 ex-GST); recheck checkout, stock, shipping and landed cost before purchasing. No order has been placed.
+
+---
+
 # Rev P purchasing records — current status 1 January 2027
 
 J1 is no longer on mechanical footprint hold. The active PCB now uses the Same Sky PJ-202AH manufacturer plated slots and the local VIN_RAW routing passes PCBKit native checks (0 errors/0 warnings) and KiCad error-level DRC. The preferred separate-purchase route is DigiKey Singapore CP-202AH-ND; last indexed Singapore page snapshot (crawled 3 months ago) S$1.18 ex-GST / S$1.2862 incl. GST, 33,259 shown in stock, 17-week manufacturer standard lead time. This is not a live quote; recheck checkout, shipping and landed cost. The USD 0.86 / 31,003 stock result is a separate USD-region page, not Singapore pricing. JLCPCB C7435395 is PCBA-only, not separately shipped. No order placed.

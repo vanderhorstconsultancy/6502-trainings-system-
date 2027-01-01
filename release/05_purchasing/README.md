@@ -2,7 +2,7 @@
 
 The purchasing CSVs in this folder now mirror the current canonical purchasing records in the purchasing/ directory. The J1 row is the correct Same Sky PJ-202AH / DigiKey CP-202AH-ND part; the manufacturer land pattern and local routing were verified on 1 Jan 2027. Last indexed DigiKey Singapore page snapshot (crawled 3 months ago): S$1.18 ex-GST / S$1.2862 incl. GST, 33,259 shown in stock, 17-week standard lead time. Not a live quote; recheck checkout, shipping and landed cost. The USD 0.86 / 31,003 stock result is a separate USD-region page, not Singapore pricing. No order has been placed.
 
-Current canonical seven-sheet workbook: 6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx. The 28 Dec dated workbook is retained as a historical snapshot and is superseded for current J1 status. The generic workbook in this folder is being synchronized to the current version.
+Current canonical seven-sheet workbook: 6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx. The 28 Dec dated workbook is retained as a historical snapshot and is superseded for current J1 status. The generic workbook in this folder is synchronized to the current version; the six repository workbook copies have identical SHA/blob content (38,155 bytes).
 
 This is a bare-board prototype candidate only; PCBA assembly remains blocked by 45 references without factory numbers and 9 zero-stock catalogue entries. Adapter qualification, enclosure thermal/fit checks and the strict below-S$250 landed-cost reconciliation remain open.
 
