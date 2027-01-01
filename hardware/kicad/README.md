@@ -15,7 +15,7 @@
 
 **Release boundary:** this is a bare-board prototype candidate, not a production or PCBA release. No order, payment, factory upload or manufacturing submission has been made. PCBA is not ready: 45 references lack factory numbers and 9 catalogue stock entries are zero. VIN_PROTECTED continuous-current bound remains unspecified. Adapter regulation/ripple and Singapore landed cost remain unqualified. Enclosure thermal model still has a 91.8°C U10 hotspot at 50°C ambient; PETG/ASA documentation and physical fit remain unresolved. Total landed project cost below S$250 is not yet proven.
 
-The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification.
+The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification. All entries below this 1 January 2027 section are historical snapshots; the current bare-board prototype package supersedes older J1 and no-fabrication holds. PCBA/production remains on hold.
 
 PCBKit project: https://pcbkit.io/p/pvooy7m2oxmlqdp6v
 Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah.pdf
@@ -26,6 +26,6 @@ Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah
 
 The active editable KiCad PCB, schematic and design notes are in PCBKit project `pvooy7m2oxmlqdp6v`.
 
-The GitHub multipart XZ source archive under `hardware/kicad/source/` was last refreshed on 8 December 2026 and remains **STALE as of 27 December 2026**. Do not use that archive for fabrication. Active PCBKit hashes verified 27 December 2026: PCB `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; DESIGN.md `b677a7334068ff9997dbfb5cfcf7edcb28415aae65fd669aca5ee5d7657bf580`.
+The GitHub multipart XZ source archive under `hardware/kicad/source/` was last refreshed on 8 December 2026 and remains **STALE as of 27 December 2026**. Do not use that archive for fabrication. Active PCBKit hashes verified 1 January 2027: PCB `2fcd7493a73f66b056b4a8533d7c3fd1c31d3c19a64379705928dbab45b43b92`; schematic `bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8`; DESIGN.md `1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce`. The GitHub multipart source archive remains historical; use the current PCB source/order package links above.
 
 See `hardware/kicad/audits/2026-12-27_0520_SGT.md`, `hardware/kicad/REV_P_STATUS.md` and `manufacturing/RELEASE_STATUS.md`. Rev P remains a first-prototype engineering candidate, not a production approval.

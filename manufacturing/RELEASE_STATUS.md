@@ -15,7 +15,7 @@
 
 **Release boundary:** this is a bare-board prototype candidate, not a production or PCBA release. No order, payment, factory upload or manufacturing submission has been made. PCBA is not ready: 45 references lack factory numbers and 9 catalogue stock entries are zero. VIN_PROTECTED continuous-current bound remains unspecified. Adapter regulation/ripple and Singapore landed cost remain unqualified. Enclosure thermal model still has a 91.8°C U10 hotspot at 50°C ambient; PETG/ASA documentation and physical fit remain unresolved. Total landed project cost below S$250 is not yet proven.
 
-The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification.
+The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification. All entries below this 1 January 2027 section are historical snapshots; the current bare-board prototype package supersedes older J1 and no-fabrication holds. PCBA/production remains on hold.
 
 PCBKit project: https://pcbkit.io/p/pvooy7m2oxmlqdp6v
 Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah.pdf
@@ -33,7 +33,7 @@ See [01:15 native electrical, sourcing and enclosure audit](../documentation/REV
 - Current official sources reconfirm AMPUL AM4262 nominal 8 V/1 A centre-positive 5.5 × 2.1 mm and Yuzu custom keycaps at US$1.10/1U below 45U (20 keys = US$22 before shipping/tax). Adapter loaded regulation/ripple and Singapore landed cost remain unqualified; keycap proof, MX fit and exact checkout shipping/import costs remain open.
 - No verified new component price/substitution justified BOM, order-list, inventory or workbook edits. J1 remains unqualified; no footprint replacement made.
 
-**ENGINEERING CANDIDATE — FABRICATION HOLD.** No orders, payments, supplier communications, factory uploads, manufacturing submissions or print jobs.
+**HISTORICAL DISPOSITION — superseded for bare-board prototype fabrication by the 1 January 2027 J1-fixed package. PCBA/production remains on hold.** No orders, payments, supplier communications, factory uploads, manufacturing submissions or print jobs.
 
 ---
 
@@ -218,7 +218,7 @@ See [current engineering audit](../documentation/REV_P_CURRENT_AUDIT_2026-12-27_
 
 # Rev P release and order status — refreshed 25 December 2026, 19:15 SGT
 
-**Current disposition: HOLD — first-prototype engineering candidate only; not approved for fabrication or production.** Latest explicit active-root PCBKit check: 0 errors and four warnings, all intentional board-only mounting-hole footprints H1–H4. KiCad DRC: 0 unconnected pads and no reported copper-clearance violations; 22 custom-library configuration warnings. ERC: no errors and 23 custom-library configuration warnings. SW21 is retained with pads 1+3 = RESET_N and pads 2+4 = GND for external momentary switch wiring. This current check supersedes older historical SW21 error counts below.
+**Current disposition: BARE-BOARD PROTOTYPE ORDER CANDIDATE — the 1 January 2027 J1-fixed Gerber ZIP may be used for a first prototype PCB order after the user reviews the layer/drill mapping. Not approved for PCBA assembly or production.** Latest explicit active-root PCBKit check: 0 errors and four warnings, all intentional board-only mounting-hole footprints H1–H4. KiCad DRC: 0 unconnected pads and no reported copper-clearance violations; 22 custom-library configuration warnings. ERC: no errors and 23 custom-library configuration warnings. SW21 is retained with pads 1+3 = RESET_N and pads 2+4 = GND for external momentary switch wiring. This current check supersedes older historical SW21 error counts below.
 
 The active PCBKit root is still not synchronized to the GitHub KiCad source archive. The current local PCBKit J1 source identifies Same Sky PJ-202AH; manufacturing BOM and placement records have been updated, but the compressed KiCad archive remains stale. J1 terminal orientation is now confirmed to match the manufacturer drawing; the existing oval drills and lands do not match the specified elongated plated slots. Enclosure source remains stale relative to the active PCB and cannot be freshly rebuilt in the current case-project environment because OCP and CadQuery are unavailable. The previous placement review still has 74 of 116 entries flagged. AMPUL AM4262 is a candidate adapter only; regulation/ripple and Singapore delivery are unverified. Yuzu custom keycap proof and physical fit remain pending. See [21:15 scheduled audit](../documentation/REV_P_SCHEDULED_REFRESH_2026-12-23_2115_SGT.md).
 

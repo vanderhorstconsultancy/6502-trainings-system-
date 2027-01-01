@@ -15,7 +15,7 @@
 
 **Release boundary:** this is a bare-board prototype candidate, not a production or PCBA release. No order, payment, factory upload or manufacturing submission has been made. PCBA is not ready: 45 references lack factory numbers and 9 catalogue stock entries are zero. VIN_PROTECTED continuous-current bound remains unspecified. Adapter regulation/ripple and Singapore landed cost remain unqualified. Enclosure thermal model still has a 91.8°C U10 hotspot at 50°C ambient; PETG/ASA documentation and physical fit remain unresolved. Total landed project cost below S$250 is not yet proven.
 
-The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification.
+The full unfiltered KiCad reports retain local-library configuration warnings and warning-level parity findings for intentional no-connect pads/mechanical mounting holes; there are no error-level DRC/ERC findings. Earlier J1 HOLD notes below are superseded by this dated verification. All entries below this 1 January 2027 section are historical snapshots; the current bare-board prototype package supersedes older J1 and no-fabrication holds. PCBA/production remains on hold.
 
 PCBKit project: https://pcbkit.io/p/pvooy7m2oxmlqdp6v
 Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah.pdf
@@ -24,7 +24,7 @@ Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah
 
 # Rev P manufacturing records
 
-**FABRICATION HOLD — the existing manufacturing export is not approved for ordering.** Its linked Gerber package is from the 8 December 2026 source snapshot and predates the 25 December active PCBKit PJ-202AH source. The live active PCB SHA-256 is `b3192b4f94b8a2668e24fae9b9d55e2ff1f2d84f5d1ee61320d606884d0c42d1`; no current synchronized Gerber archive is published here. Re-export only after J1 plated-slot geometry is qualified and the active KiCad source archive is synchronized. Inspect the factory preview and review all 116 THT placements before any submission. See [the 25 Dec audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-25_2311_SGT.md).
+**HISTORICAL 8 Dec/25 Dec note — the old manufacturing export linked below is not approved for ordering.** It is superseded by the 1 January 2027 J1-fixed Gerber ZIP linked in the current status above and in GERBER_DOWNLOAD.txt. Use only that current package for a bare-board prototype order. The GitHub multipart KiCad source archive remains historical; the current board source is available in the linked PCBKit handoff package.
 
 # Rev P manufacturing records
 
