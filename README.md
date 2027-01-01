@@ -9,9 +9,9 @@
 
 **Downloads (temporary links expire 8 January 2027):**
 - [Bare-board Gerber and drill ZIP](https://pcbkit.io/api/download/gerbers.zip?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6ImJ1aWxkL2ZhY3RvcnlfajFfdmVyaWZpZWQvZ2VyYmVycy56aXAiLCJleHAiOjE3OTk0MjAxOTd9.cBPZEn_FPYrWH9uog6MiUeQeKD1iK_3UkoGFVmn9B6U)
-- [Complete J1-fixed KiCad + Gerber + BOM/placement + workbook package](https://pcbkit.io/api/download/RevP_J1_FIXED_ORDER_PACKAGE_2027-01-01.zip?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6ImJ1aWxkL1JldlBfSjFfRklYRURfT1JERVJfUEFDS0FHRV8yMDI3LTAxLTAxLnppcCIsImV4cCI6MTc5OTQyMDIwNX0.iQOnDjPQWUTkZuRPmK-llFEIdY7iqciDGH7DB_7O_c4)
+- [Complete J1-fixed KiCad + Gerber + BOM/placement + workbook package](https://pcbkit.io/api/download/RevP_J1_FIXED_ORDER_PACKAGE_2027-01-01.zip?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6ImJ1aWxkL1JldlBfSjFfRklYRURfT1JERVJfUEFDS0FHRV8yMDI3LTAxLTAxLnppcCIsImV4cCI6MTc5OTQyMTE2N30.9N87PEKSj9p4_czk8JRIyBfv8skGLrlnrCiAKeMlVB0)
 - [Active KiCad PCB source](https://pcbkit.io/api/download/board.kicad_pcb?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6ImJvYXJkLmtpY2FkX3BjYiIsImV4cCI6MTc5OTQyMDIwMX0.yE0-RJG6euOl0_7QYusRjfs7mlaZY0jFtkT7hsclumc)
-- [Updated order and inventory workbook](https://pcbkit.io/api/download/6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6InJlbGVhc2UvMDVfcHVyY2hhc2luZy82NTAyX1JldlBfT3JkZXJfYW5kX0ludmVudG9yeV9DQU5PTklDQUxfMjAyNy0wMS0wMV9KMV9GSVhFRC54bHN4IiwiZXhwIjoxNzk5NDIwMjA5fQ.LGIrWKgHGTEQjCjDACzeO-oCwcqDNyvHPb-nxip8fpI)
+- [Updated order and inventory workbook](https://pcbkit.io/api/download/6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx?ticket=eyJraW5kIjoiZG93bmxvYWQiLCJ1c2VyIjoiNzcwMDU4ZmEtNGExZS00MzM1LTk0NzQtMjQ1MzAyY2I5YTQ2IiwicHJvamVjdCI6InB2b295N20yb3htbHFkcDZ2IiwicGF0aCI6InJlbGVhc2UvMDVfcHVyY2hhc2luZy82NTAyX1JldlBfT3JkZXJfYW5kX0ludmVudG9yeV9DQU5PTklDQUxfMjAyNy0wMS0wMV9KMV9GSVhFRC54bHN4IiwiZXhwIjoxNzk5NDIxMTcxfQ.IkPfXihNak_DzIywtXNhC7SEmc5H418Fzi8KwKh-ozE)
 
 **Release boundary:** this is a bare-board prototype candidate, not a production or PCBA release. No order, payment, factory upload or manufacturing submission has been made. PCBA is not ready: 45 references lack factory numbers and 9 catalogue stock entries are zero. VIN_PROTECTED continuous-current bound remains unspecified. Adapter regulation/ripple and Singapore landed cost remain unqualified. Enclosure thermal model still has a 91.8°C U10 hotspot at 50°C ambient; PETG/ASA documentation and physical fit remain unresolved. Total landed project cost below S$250 is not yet proven.
 
@@ -248,5 +248,5 @@ The canonical BOM, procurement addendum, order lists, inventory checklist and se
 - Active schematic: bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8
 - DESIGN.md: 1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce
 - Bare-board Gerber ZIP: 736e5847e86daae1fd33af146ae01dc74176d914f1efdfcbffc7d0061230891a
-- Complete order package ZIP: 726c9a5613217c227084f433fa59a2812bb0a7040eb7c28e71af9eaac1811516
-- Seven-sheet order/inventory workbook: c6616c6973aa72b4930cf2128cbc3adab4965b722619226d494cbefa32ebe23b
+- Complete order package ZIP: fdb724ecfba78255be551a944c348327b7485aba2d7041030327eed2b13d5af0
+- Seven-sheet order/inventory workbook: 55fa33f2306b5ffb03187292f964fddb8f29add382612e058bf5fb271ecd8af8

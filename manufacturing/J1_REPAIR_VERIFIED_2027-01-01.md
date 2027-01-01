@@ -39,5 +39,5 @@ No order, payment, factory upload or manufacturing submission was made.
 - Active schematic: bf033066faba014465c290d1facb69e90345a60f03bc9e676d98d172c6c877a8
 - DESIGN.md: 1bfa577eeb32da6e957ad6269135affd5cb851862c93f89286f925083cdaa3ce
 - Bare-board Gerber ZIP: 736e5847e86daae1fd33af146ae01dc74176d914f1efdfcbffc7d0061230891a
-- Complete order package ZIP: 726c9a5613217c227084f433fa59a2812bb0a7040eb7c28e71af9eaac1811516
-- Seven-sheet order/inventory workbook: c6616c6973aa72b4930cf2128cbc3adab4965b722619226d494cbefa32ebe23b
+- Complete order package ZIP: fdb724ecfba78255be551a944c348327b7485aba2d7041030327eed2b13d5af0
+- Seven-sheet order/inventory workbook: 55fa33f2306b5ffb03187292f964fddb8f29add382612e058bf5fb271ecd8af8
