@@ -1,3 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "WARNING: this legacy script reconstructs the historical pre-1-Jan-2027 board snapshot. It does NOT contain the J1-fixed active board and must NOT be used to generate manufacturing files. Use the current PCBKit project/download links in the repository README and manufacturing/GERBER_DOWNLOAD.txt."
 #!/bin/sh
 set -eu
 ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/../../.." && pwd)

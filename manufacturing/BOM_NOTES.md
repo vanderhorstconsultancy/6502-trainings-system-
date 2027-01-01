@@ -191,3 +191,8 @@ The GitHub canonical workbook at `release/05_purchasing/6502_RevP_Order_and_Inve
 - AMPUL AM4262 current product page lists €5.86 excluding VAT/in stock and specifies 8 V DC / 1 A, centre-positive, 5.5 × 2.1 mm and 1 m cable. Ripple, loaded regulation and Singapore landed cost remain unqualified. Keep bench-supply bring-up.
 - Yuzu custom page lists US$1.10 per 1u below 45u (20u arithmetic = US$22 before shipping/import); FAQ says custom sets start at 10 keys, so 20 qualifies. Shipping page lists US$15 to most destinations; confirm Singapore checkout and local import treatment before any order. KAM remains provisional pending exact legend proof, photo approval, MX stem and enclosure-clearance checks.
 - Source: `documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-29_1920_SGT.md`. No BOM quantities or supplier selections changed.
+
+
+## J1 land-pattern verification — 1 January 2027
+
+The Same Sky PJ-202AH MPN, DigiKey CP-202AH-ND, LCSC C7435395 alternate and quantity 1 remain the same; the preferred separate-purchase supplier is DigiKey Singapore. The manufacturer plated-slot footprint and local VIN_RAW routing are now verified. The active front pick-and-place origin/rotation changed to X=211.300 mm, Y=-175.000 mm, rotation 90°; the physical jack centre remains unchanged. DigiKey listing on 1 Jan 2027: USD 0.86 at qty 1, 31,003 shown in stock, 17-week manufacturer lead time; shipping/GST and Singapore landed cost not confirmed. No purchase was made.

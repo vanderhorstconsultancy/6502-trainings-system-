@@ -56,7 +56,7 @@ DK19,1N4148 key isolation,1,PLAN TO BUY / VERIFY,1N4148 — LCSC / JLCPCB C25818
 DK20,1N4148 key isolation,1,PLAN TO BUY / VERIFY,1N4148 — LCSC / JLCPCB C258182; verify live price/stock and package
 F1,"Littelfuse RXEF110 72V PTC, 1.1A hold / 2.2A trip, radial THT",1,PLAN TO BUY / VERIFY,RXEF110 — DigiKey Singapore RXEF110-ND; verify live price/stock and package
 F2,"Littelfuse RXEF090 72V PTC, 900mA hold / 1.8A trip, radial THT",1,PLAN TO BUY / VERIFY,RXEF090 — DigiKey Singapore RXEF090HF-ND; verify live price/stock and package
-J1,"CUI PJ-102A 5.5mm OD / 2.0mm ID DC jack, 2.5A, 24V; pin 3 switched contact unused",1,PLAN TO BUY / VERIFY,PJ-102A — LCSC / JLCPCB C20518877; verify live price/stock and package
+J1,"Same Sky PJ-202AH 5.5mm OD / 2.1mm mating-standard DC jack, 5A, 24V; pin 3 switched contact unused",1,PLAN TO BUY / VERIFY,PJ-202AH — DigiKey Singapore CP-202AH-ND; SGD 1.18 at qty 1 / SGD 1.001 at qty 10; verify live price/stock and exact land pattern, orientation and enclosure fit
 JP1,2.54mm 3-pin power-source selector; shunt centre-to-one-side only,1,PLAN TO BUY / VERIFY,PZ254V-11-03P — LCSC / JLCPCB C2937625; verify live price/stock and package
 J3,TTL UART GND TX RX — no VCC,1,PLAN TO BUY / VERIFY,PZ254V-11-03P — LCSC / JLCPCB C2937625; verify live price/stock and package
 J4,"5V input from USB-to-TTL adapter: pin 1 +5V, pin 2 GND",1,PLAN TO BUY / VERIFY,PZ254V-11-02P — LCSC / JLCPCB C492401; verify live price/stock and package
@@ -93,7 +93,7 @@ SW17,Key R,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW18,Key G,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW19,Key S,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
 SW20,Key X,1,KEYPAD SWITCH — outside Mouser,Source from keyboard specialist
-SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,B3F-1000 — LCSC / JLCPCB C93157; verify live price/stock and package
+SW21,"Omron B3F-1000 6x6mm reset switch, 1N, 1M cycles",1,PLAN TO BUY / VERIFY,"Fresh 21 Dec 2026 supplier check: Mouser Singapore S$0.462 each qty 1, 28,002 listed stock; DigiKey Singapore S$0.480 each qty 1, 23,859 listed stock (26-week manufacturer lead time); RS Singapore bag 5 S$1.67 ex GST / S$1.82 inc GST, in stock; element14 Singapore order 176432 MOQ 10, S$0.397 each ex GST, 880 next-business-day stock. Existing LCSC C93157 remains BOM candidate. Supplier alternatives only. Factory footprint mapping remains HOLD pending physical orientation/continuity verification."
 U1,R65C02P3 6502 CPU,1,CONFIRMED OWNED,User-owned 6502 CPU LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 U2,HM62256ALP-10 32K SRAM,1,CONFIRMED OWNED,User-owned 32K SRAM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
 U3,AT28C256E 32K EEPROM,1,CONFIRMED OWNED,User-owned 32K EEPROM LOOSE IC ONLY — not for assembly; owner inserts into fitted socket after power/polarity/clock checks.
@@ -115,7 +115,7 @@ U3 SOCKET,28-pin DIP-28 ZIF socket,1,CONFIRMED OWNED,User previously confirmed t
 U1 SOCKET,DIP-40 wide socket for CPU position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include CPU IC.
 U2 SOCKET,DIP-28 wide socket for SRAM position,1,PLAN TO BUY / VERIFY,TE 1-2199299-2 — DigiKey A120354-ND; assembly socket only; do not include SRAM IC.
 U4 SOCKET,DIP-40 wide socket for VIA position,1,PLAN TO BUY / VERIFY,TE 1-2199299-5 — DigiKey A120355-ND; assembly socket only; do not include VIA IC.
-U5 SOCKET,DIP-24 wide socket for ACIA position,1,CANDIDATE — DRAWING QUALIFIED; PROCUREMENT HOLD,"TruConnect 22-1727 / Rapid Electronics 22-1727; 24-pin wide DIP, 15.24 mm row spacing, 2.54 mm pitch. Drawing: Ø0.50±0.05 mm solder pins; recommended PCB holes Ø0.80±0.03 mm, matching active board. Rapid checked 21 Dec 2026: 6 listed in stock; MOQ/order multiple 5; £1.12 each at 5+ (£5.60 ex VAT minimum); additional quantity lead time 5 months. Supplier order quantity 5 (1 required + 4 spares). Confirm Singapore shipping/landed cost and inspect sample/body clearance. Do not change PCB drill."
+U5 SOCKET,DIP-24 wide low-profile turned-pin socket for owner-owned MC68B50CP ACIA,1,CANDIDATE — DRAWING QUALIFIED; PROCUREMENT HOLD,TruConnect 22-1727 / Rapid Electronics 22-1727; £1.12 each at 5+ ex VAT; MOQ 5 (£5.60 ex VAT); six listed in stock. Drawing specifies Ø0.50±0.05 mm solder pins and recommended Ø0.80±0.03 mm PCB holes, 15.24 mm row spacing, 2.54 mm pitch. Confirm Singapore landed cost and inspect sample/clearance before approval; do not change PCB footprint. Original E-TEC LOP-624-S083-95 remains preferred if genuine stock found.
 U6 SOCKET,DIP-24 narrow socket for MAX7219 position,1,PLAN TO BUY / VERIFY,TE 1-2199298-8 — Mouser 571-1-2199298-8; assembly socket only; no MAX7219 IC.
 U7 SOCKET,DIP-16 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-4 — DigiKey A120349-ND; assembly socket only.
 U8 SOCKET,DIP-14 narrow socket,1,PLAN TO BUY / VERIFY,TE 1-2199298-3 — DigiKey A120348-ND; assembly socket only.

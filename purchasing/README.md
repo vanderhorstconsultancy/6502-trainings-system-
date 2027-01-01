@@ -1,3 +1,15 @@
+# Rev P purchasing records — current status 1 January 2027
+
+J1 is no longer on mechanical footprint hold. The active PCB now uses the Same Sky PJ-202AH manufacturer plated slots and the local VIN_RAW routing passes PCBKit native checks (0 errors/0 warnings) and KiCad error-level DRC. The preferred separate-purchase route is DigiKey Singapore CP-202AH-ND; current listing checked 1 Jan 2027 is USD 0.86 at quantity 1, 31,003 shown in stock, 17-week manufacturer standard lead time. Shipping/GST and Singapore landed SGD cost remain unconfirmed. JLCPCB C7435395 is PCBA-only, not separately shipped. No order placed.
+
+Current canonical seven-sheet workbook: purchasing/6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx (also mirrored under release/05_purchasing). The older dated 28 Dec workbook is retained as history. The J1 BOM MPN and quantity remain PJ-202AH × 1; pick-and-place origin/rotation was regenerated after the footprint origin change.
+
+Bare-board Gerber ZIP and complete handoff package are available from the PCBKit project; see manufacturing/GERBER_DOWNLOAD.txt. Temporary download links expire 8 January 2027.
+
+This remains a bare-board prototype candidate, not a PCBA or production release. 45 references lack factory numbers, 9 stock entries are zero, VIN_PROTECTED current bound is open, adapter qualification and enclosure thermal/fit checks remain outstanding, and total landed project cost below S$250 is not yet proven. No orders or payments have been made.
+
+---
+
 # Fresh purchasing evidence — 31 December 2026, 19:15 SGT
 
 See [dated verification audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2026-12-31_1915_SGT.md).

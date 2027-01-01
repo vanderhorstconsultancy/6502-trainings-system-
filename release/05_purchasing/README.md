@@ -1,3 +1,13 @@
+# Release purchasing mirror — updated 1 January 2027
+
+The purchasing CSVs in this folder now mirror the current canonical purchasing records in the purchasing/ directory. The J1 row is the correct Same Sky PJ-202AH / DigiKey CP-202AH-ND part; the manufacturer land pattern and local routing were verified on 1 Jan 2027. Current DigiKey listing: USD 0.86 at qty 1, 31,003 shown in stock, 17-week standard lead time; shipping/GST and Singapore landed cost are not included. No order has been placed.
+
+Current canonical seven-sheet workbook: 6502_RevP_Order_and_Inventory_CANONICAL_2027-01-01_J1_FIXED.xlsx. The 28 Dec dated workbook is retained as a historical snapshot and is superseded for current J1 status. The generic workbook in this folder is being synchronized to the current version.
+
+This is a bare-board prototype candidate only; PCBA assembly remains blocked by 45 references without factory numbers and 9 zero-stock catalogue entries. Adapter qualification, enclosure thermal/fit checks and the strict below-S$250 landed-cost reconciliation remain open.
+
+---
+
 # Rev P purchasing release — reconciled 14 December 2026
 
 This folder mirrors the current purchasing source files in [`purchasing/`](../../purchasing/). The five CSVs below were synchronized from that source set on 14 December 2026; use `purchasing/` as the canonical editable baseline.
