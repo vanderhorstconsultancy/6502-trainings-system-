@@ -20,6 +20,10 @@ The full unfiltered KiCad reports retain local-library configuration warnings an
 PCBKit project: https://pcbkit.io/p/pvooy7m2oxmlqdp6v
 Manufacturer reference: https://www.sameskydevices.com/product/resource/pj-202ah.pdf
 
+
+**Historical record notice:** All dated entries below this 1 January 2027 status block are historical snapshots. Older J1 footprint, no-fabrication and no-workbook-sync holds are superseded for the bare-board prototype by the current J1-fixed Gerber package and synchronized BOM/placement/workbook records. PCBA assembly and production remain on hold; the current status block at the top governs.
+
+
 ---
 
 # 6502 Hex Trainer Rev P — live status (8 Dec 2026)
