@@ -1,3 +1,14 @@
+## 3 January 2027, 02:12 SGT — factory placement regeneration and C1 mapping correction
+
+See [02:12 factory and C1 sourcing verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2027-01-03_0212_SGT.md).
+
+- Active source hashes after metadata-only correction: schematic `677f061d…`; PCB `71482f6c…`. PCBKit native check remains 0 errors / 2 warnings. No nets, pads, copper or footprint geometry changed.
+- Removed incorrect C1 LCSC C106522 from schematic and PCB because the factory checker identified it as ERF1EM681G16OT, not the specified Panasonic EEU-FR1E681. MPN, manufacturer and DigiKey supplier details are preserved. Canonical BOM and workbook already contain the correct identity.
+- Regenerated factory package with `--through-hole`: no factory blocks; 112 BOM references / 81 groups; 112 placement rows; 46 references without factory codes; nine zero-stock entries (R3 and DS1–DS8). 43 placements have factory orientation and 69 need preview inspection. Gerber ZIP integrity passes with 12 members. This is not PCBA sign-off.
+- Exact C1 MPN listing snapshots: DigiKey Singapore S$1.58 ex-GST (2,341 shown in stock; 37-week standard lead); element14 Singapore S$1.52 ex-GST (3,217 shown; 32-week lead). Recheck checkout and delivery; no order placed.
+
+**Disposition: BARE-BOARD PROTOTYPE CANDIDATE — PCBA AND ENCLOSURE HOLD.** No purchase, payment, quote upload, factory submission or printing.
+
 ## 3 January 2027, 01:15 SGT — VIN_PROTECTED copper and J1 adapter clarification
 
 See [01:15 VIN copper and adapter fit verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2027-01-03_0115_SGT.md).
