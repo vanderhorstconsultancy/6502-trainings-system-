@@ -1,3 +1,15 @@
+## 3 January 2027, 01:15 SGT — VIN_PROTECTED copper and J1 adapter clarification
+
+See [01:15 VIN copper and adapter fit verification](../documentation/REV_P_SCHEDULED_VERIFICATION_2027-01-03_0115_SGT.md).
+
+- Reopened the active PCBKit Single Board Rev P project. PCB/schematic/DESIGN SHA-256 remain `2fcd7493…`, `bf033066…`, `1bfa577e…`. Fresh native check: 0 errors / 2 warnings; standard DRC 41/41. The warnings remain U8/C17 bypass distance and 35 retained parts-set footprint differences. VIN_PROTECTED automatic track-width coverage remains partial (no declared current in check metadata); 66 component proximity checks remain unresolved due to missing cards.
+- New explicit copper solver results on active VIN_PROTECTED from D1 pin 1 to U10 pin 1: at the documented 192 mA modelled 8 V input current, 2.46 mV drop / 12.8 mΩ / 472 µW loss; at the documented 400 mA conservative bench-test ceiling, 5.12 mV / 12.8 mΩ / 2.05 mW. Narrowest segment is 0.8 mm B.Cu for 21 mm; IPC-2221 solver estimate at 400 mA is 0.0849 mm under its stated assumptions. This is a modelled path result, not measured current or a full power-system qualification. Keep the documented 400 mA initial full-board bench ceiling; do not raise it on the strength of this copper result.
+- J1 terminology corrected: PJ-202AH has a Ø2.0 mm internal centre contact, but its distributor mating classification is 5.5 mm OD × 2.1 mm ID. The 2.0 mm figure is not the required plug ID. AMPUL AM4262's centre-positive 5.5 × 2.1 mm plug is nominally the correct mating standard. This does not qualify adapter ripple, loaded regulation, safety/compliance or Singapore landed cost, nor replace physical insertion check.
+- Fresh AMPUL listing: AM4262 €5.86 ex-VAT, marked in stock, 8 V DC / 1 A, centre-positive, 1 m cable, IP22; shipping from €2.05 shown for some destinations, not a Singapore landed quote. Fresh Yuzu custom pricing: US$1.10/1U below 45U (20U = US$22); shipping US$15 to most countries, Singapore usually under a week after dispatch; exact checkout/import charges and artwork/physical fit remain open. Production up to nine working days and photo approval before dispatch.
+- No PCB, schematic, BOM, workbook, inventory or order quantities changed. Factory evidence remains 112 references / 81 grouped BOM lines, 45 missing assembly codes, nine zero-stock entries. Enclosure remains CAD-only; current-board thermal and physical tests remain outstanding.
+
+**Disposition: BARE-BOARD PROTOTYPE CANDIDATE — FULL ASSEMBLY AND ENCLOSURE HOLD.** No purchases, payments, factory submission or printing.
+
 ## 1 January 2027 — J1 repaired; bare-board prototype package available
 
 **The J1 plated-slot blocker is resolved on the active PCBKit board.** The board now uses the Same Sky PJ-202AH manufacturer slot geometry (pin 1: 3.50 × 1.00 mm; pin 2: 3.00 × 1.00 mm; pin 3: 1.00 × 3.00 mm). Pad centres, connector body position and electrical mapping are preserved: pin 1 VIN_RAW, pin 2 GND, pin 3 unused switched contact. A 0.60 mm local VIN_RAW B.Cu dogleg clears pad 2. The front native pick-and-place export was regenerated for the new footprint origin.
