@@ -846,3 +846,15 @@ See [19:20 source and release revalidation](../documentation/REV_P_SCHEDULED_VER
 - GitHub's multipart KiCad source archive remains a historical pre-J1-repair snapshot and must not be used for fabrication. The current editable board and complete package remain in PCBKit Single Board Rev P; regenerate the multipart archive before treating the repository archive as current.
 
 **Disposition: BARE-BOARD PROTOTYPE CANDIDATE ONLY — NOT PRODUCTION OR PCBA READY.** No order, payment, manufacturing submission or enclosure print was made.
+
+
+## 3 January 2027, 03:11 SGT — native source and factory status revalidation
+
+See [03:11 current-source and factory status audit](../documentation/REV_P_SCHEDULED_VERIFICATION_2027-01-03_0311_SGT.md).
+
+- Active schematic/PCB hashes match the 02:12 report. Native PCBKit check: 0 errors, 0 blocks, 2 warnings; all 41 enabled DRC checks evaluated. C17/U8 bypass and retained maker-footprint comparisons remain warnings. KiCad CLI's 22 DRC / 23 ERC warnings are local custom-library configuration warnings; zero unconnected pads, zero footprint errors and zero ERC electrical errors.
+- The legacy `scripts/verify_rev_p.py` exits FAIL because its hard-coded checks describe older clock/pin mapping and 235 × 205 mm outline assumptions, not the current Rev P design. It is not a valid current release gate. SW21 contact mapping and U3 pin 27 need independent datasheet review; no pin/net changes made.
+- Local factory package status reports current, with 112 placements (109 front, 3 back), 112 references / 81 BOM groups, 46 without factory codes, and 9 zero-stock entries (R3, DS1–DS8). Fresh status reports 42 factory-oriented / 70 requiring preview inspection; the 02:12 report recorded 43/69. Factory preview remains unreviewed.
+- Current public Yuzu custom pricing remains US$1.10/1U below 45U (20U = US$22) before shipping/tax; shipping guide lists US$15 to most destinations, Singapore usually under a week after dispatch, with possible import charges. AMPUL AM4262 page confirms nominal 8 V/1 A centre-positive 5.5 × 2.1 mm specification, but this run did not establish a new Singapore landed price or loaded electrical qualification. DigiKey's Panasonic EEU-FR1E681 listing shows S$1.58 ex-GST and 37-week standard lead time.
+
+**Disposition: BARE-BOARD PROTOTYPE CANDIDATE — PCBA AND ENCLOSURE HOLD.** No BOM/workbook/order quantities changed; no purchase, payment, quote upload, factory submission or printing.
